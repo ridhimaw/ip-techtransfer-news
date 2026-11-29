@@ -1,7 +1,7 @@
 {
  "title": "IP & Tech Transfer Pulse",
  "tagline": "Auto-updated news on patents, licensing, innovation policy and technology transfer",
- "updated": "2026-11-29T07:32:45.236978+00:00",
+ "updated": "2026-11-29T20:35:30.399357+00:00",
  "tags": [
   "Patents",
   "Licensing",
@@ -12,6 +12,91 @@
  ],
  "items": [
   {
+   "title": "HMD halts smartphone sales in Europe following patent ruling",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWF9qaU51ZWQzZnR3V3lXQVhhOGVTRVVscEpYcDJ5RHViVjduckpfTUw3SVFTR0JCaF84VjV3eE9lNHZDWXE4Wng0a0tIZDdyXzhpQmFMSlJZLUc5ekg2MGNrZUJlUTZoYmdNa1Y1V01JdDZEbnp5aTYzcjFzeUpWSm5iZFAtZVpLc0NWSmdjbHZuQnlISmpjZw?oc=5",
+   "source": "Nokiamob",
+   "snippet": "",
+   "date": "2026-11-29T19:57:25+00:00",
+   "tags": [
+    "Patents",
+    "Policy"
+   ]
+  },
+  {
+   "title": "One Year After Ex parte Desjardins at the PTAB: Did Squires’ Power Move Have Any Impact?",
+   "link": "https://ipwatchdog.com/2026/11/29/one-year-after-ex-parte-desjardins-at-the-ptab-did-squires-power-move-have-any-impact/",
+   "source": "IPWatchdog",
+   "snippet": "U.S. Patent and Trademark Office (USPTO) Directors often make moves that are over-celebrated or over-criticized. Patent nerds hail them as breakthroughs or trash them as catastrophes. Their significant others endure…",
+   "date": "2026-11-29T17:15:31+00:00",
+   "tags": [
+    "Patents",
+    "Trademarks & Copyright"
+   ]
+  },
+  {
+   "title": "Sunday Surprises",
+   "link": "http://ipkitten.blogspot.com/2026/11/sunday-surprises.html",
+   "source": "IPKat",
+   "snippet": "Here is your weekly summary of IP news and event to brighten up a dreary November weekend. EPO puts G 1/25 into practice: when “may” has to goThe EPO has published a notice dated 10 November 2026 setting out how G…",
+   "date": "2026-11-29T16:28:28.744000+00:00",
+   "tags": [
+    "Patents"
+   ]
+  },
+  {
+   "title": "Morocco seeks WIPO support over Algeria’s UNESCO bid to register Zellij craft - HESPRESS English",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkwtaW42dW5JX0RRV0hxZkJFM0JCQnBDTGJEYXpfcG9QQmExNW1XMnlzNUF2clEtaWJoNjZPZHJmV0hXeU1lSElaeGxEYTdGQ3N1UXdvaGczTVpjclRWSW5heEpWeWhRTGJuU1djRFpVbWJ4S1ZFZHNsWTBKYnFxemtDUGlmaW1WaVRxUEp5cUtWaVJVSWxUai13NVJFZk5sY3FsOXFTNE91QWJtRUlnbnN3?oc=5",
+   "source": "HESPRESS English - Morocco News",
+   "snippet": "",
+   "date": "2026-11-29T14:19:45+00:00",
+   "tags": [
+    "Patents",
+    "Policy"
+   ]
+  },
+  {
+   "title": "Federal Circuit Docket Tracker: Appellant Odds After Oral Argument",
+   "link": "https://patentlyo.com/patent/2026/11/federal-circuit-docket-tracker-appellant-odds-after-oral-argument.html",
+   "source": "Patently-O",
+   "snippet": "The Federal Circuit Docket Tracker now gives odds of reversal from each oral argument itself, and shows results for lawyers and law firms. Continue reading this post on Patently-O.",
+   "date": "2026-11-29T14:01:03+00:00",
+   "tags": [
+    "Patents",
+    "Policy"
+   ]
+  },
+  {
+   "title": "DPIIT Launches 6th Edition of National Startup Awards to Recognise Innovation and Entrepreneurship",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTktPdWpobGJvR3k1b0NVT0daX1JCcjN0Wkxta1IzWFlYY3ZWd1EwZmtRNXExY0VLTlg2Z0lEd08zTXl4OFdCcFpZX3p2MXBGUkRkaHlUQnNiYUVzdGlrTE9Za1d1aDYxUWtPRWZkZDdXMl84Slp1ajhHSmtrX2lGRA?oc=5",
+   "source": "pib.gov.in",
+   "snippet": "",
+   "date": "2026-11-29T10:18:00+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "WIPO Maps How Wastewater Monitoring and Treatment Could Help Curb Drug Resistance",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNanhVa3hyU0thZHl2VWF1dXRwbURCbnlQamlCZjVDMjJfM21scnIwWTNxTFBONm9MQ08weTNoM3hQcVNWNTdBZUJGekZJdkE3RkFXR3k0R2RoTWt5U0l1bFF6aTFjNElVNEdwS1FybUFjQ2tPX19BNGt3cVUzQkd1TF9Kc200MHcwTHZyQ1p2ck1PYzc3d1UwU3ByMXVWVDR0VXVQRHkxSEwxZmZJUHc?oc=5",
+   "source": "The Policy Edge",
+   "snippet": "",
+   "date": "2026-11-29T09:24:56+00:00",
+   "tags": [
+    "Patents",
+    "Policy"
+   ]
+  },
+  {
+   "title": "India must shift from electronics manufacturing to owning products and intellectual property: CII",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOXzlmcXc3NzhiSU5DbUx0WGlwbFdKQkJaaGE4SGk5ZWV4eGxlTVpRbXJOVzFyZzZxU0VUNkM0R1EwTDZHMmlLZlNScXpqT0RmX3BKUnVJdElGUXptSUlwTFNnNFhuV0tSQktwM1JUcUd2NjRkRkVhVTEwOS1OY1pWN3JBYkdXUEotQzZtZExqNWRuM0FmX2kyUVpvbXRQWnAtUlFaVlZXZGJzWkdoOVhRYUNMcEhWZDE3RmFGakYtX0NXNWRhLXNWUGtxYUl0YU9MbXAxTG5DZVBjY1VtRkdDd1BmWm1uRDlWWXhwMnByQ2lfRDhCT1FKM1ZrTi0zSmhibVdYZlZCTDAxdzjSAYQCQVVfeXFMTkM5MkVzM2ItdGoyTnV3b2NucXJKVnl4VjlQSFdpUEdRYjMxdkh2ZmlUNlpkRnBtbzVsdEptbU5JUlFXX2l6YXRNQ242djFKaFBsUG8xZy1XRUEzNVRzQU9mWlVfS3MzSjdmaXpOSF9fdi1iVno2VzcxZ3dwczN0WkFZNzdHNzVjZ1ZLZ3FJYkZZbmVWRzl3aXp2OFR4RXdCMDlVUjFXWGdtYVlKa3N2UDFYbF9wVkRrTlAxRE1JWlNNUi1xbGNkRWlrZzZCbXpGekN3c0dqak9tS2w0Nmd1VnliWGxwdE9uUWdSbGhNTEdoWUlaanVYYU50dHhSYWpXM3p5X2Y?oc=5",
+   "source": "The Economic Times",
+   "snippet": "",
+   "date": "2026-11-29T07:49:36+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
    "title": "Summit adopts Nairobi declaration on intellectual property",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNWhDbFhFbl9IXzhQLWpZR2N5UFBqSFdRdjVLZUwxWUkxZGpEX3BtQWxkSWxsd1ZTcU1iWHRMeDJncUgtNDRCY21JLUV0V2ZTM3dmeE43bVhHYU1LVDhjR3NXT2xWX09JelZmLURQeGxkZWF4VW10MloxWmtkeFZaeGNSU18yU2lUbUZmRFJMVms1VVXSAZgBQVVfeXFMUG1rOFFvS1FxdnRnQjVzM0x2N29TLVVqb3gya0VRc0dzTkxDR2IxNThzM1JUWkN2TkRWNEJiZHFfbHc3ZnlZcEhSUWU2VUphQVV4aUVpdTdGREFYaGxQdjZUZW1JdGI3MEJubXNJRDgtOXpndDJ2TnZiSWduU0NqT0hqZjVRdE5oRlFoTXRBcGs1WHlPajYxd3A?oc=5",
    "source": "The Nation Newspaper",
@@ -19,6 +104,27 @@
    "date": "2026-11-29T04:18:45+00:00",
    "tags": [
     "General"
+   ]
+  },
+  {
+   "title": "India, Norway sign five major science and innovation agreements during PM Modi’s Oslo visit",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ3NpSUNpaF84eWJzZUFEa0xmWVNnMC1fN0dxempvbkp3bU9QMUpWZ1dNWHB4elNTUjdNdUpQeFV4b3owSU9YVGJxcE9qUGNDVWY4WDJMNmg0OWlTZ1ZKemcxRklBbXh5S1JyVWszZlZuS2xaN1UxMThWRnZfbDBzSHlNbzFOVlh3bzR5SmFxQm5IczBWRm5QenBRbmVkUW9IUHhRVHZEUmowQzMtOGxzLXB2N0wxZw?oc=5",
+   "source": "DD News",
+   "snippet": "",
+   "date": "2026-11-29T03:50:41+00:00",
+   "tags": [
+    "Licensing",
+    "India"
+   ]
+  },
+  {
+   "title": "GIMS adopts startup policy to help doctors build medical devices",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYWtXbmc3dm1kaU1jcFZfemRkM0d4OVBsN0dpd1VBNGZmV2NtbW1UdmJCZGZMc2hXVDlsVXVYSjdud1lxYnRoVkVzNEYyMnBDeUpKVlUtMDNnRmt5U1IwMFlENERyVmZONXV2NGJDcm1ZWGszRWJ0MGNWUkxUTTByQWVEb3hrNGdEdXdYOXdlTXllTHFBdERtTkZvcVh4Q2kxU1VDcTBURFh0TGI1MVBJSkZITldHTHM1QkZvLXBoTzRzd0xLM2VDT0ZDcDVyRUNWWmFN0gHYAUFVX3lxTE9fU0VkaGF3enl5dkw4X2JkdVpmWGF1YnBWNzBGZ2xndGtCWnp1Q1dGMUFWSVo1VkxtU0dYQ0ZKZ05wTTFFLU9TQjNrSzU5WUxuVjE4alN2cUdKSnRTNWZMWnJ1SG9GVnMzSXd2aEl1djROTEU2RWZiNnVneE5HNWVTR3pIX2xmR1lDd05zLVhPQnRPSzFLZTI5VmJEMDR6cUIxTHVtVWpVbHJIR0U4VjY4dFdCcEVSY0Y4dDViWjJOWHlxZjR2LVhGcGhQZ29WRkdEUVdpdzEzbg?oc=5",
+   "source": "The Times of India",
+   "snippet": "",
+   "date": "2026-11-29T01:59:00+00:00",
+   "tags": [
+    "Policy"
    ]
   },
   {
@@ -63,7 +169,7 @@
   },
   {
    "title": "India Transforming into a Global Healthcare Powerhouse Through Indigenous Research, Innovation and Affordable Advanced Treatment; Dr. Jitendra Singh Calls for Judicious Balance Between Clinical Medicine and Technology-Driven Practices",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tRzNHT2VQXzZYSjJPaUl0dzlxWUU3cER1c29zMHlEYTBPekpvUlIzeFZoOVIzdGNIQjAxUXZjLXpmS0F6ckNIMTVKYm02QjVJNXBGaWVPQ3lreHdYWlhjUDdBbG1kZ0VR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfM25lOG5vRkhRVWc0ZVc0QUFQNWIwNzYzN0xsZFNVdy1XUnZuY1BVR3dMZWZTOW9lRmM4bzNFa0FZa3pQdm1NajNGS2dfQzh6RlgtOGZWZ2N5anhaNG1KSFFEOGtKYThoTHp4YXJiRF9kZV9xY0hSOU5idzQ?oc=5",
    "source": "www.pib.gov.in",
    "snippet": "",
    "date": "2026-11-28T10:21:00+00:00",
@@ -99,6 +205,16 @@
    "date": "2026-11-28T07:20:22+00:00",
    "tags": [
     "Policy"
+   ]
+  },
+  {
+   "title": "EPO And IEA Release Hydrogen Patent Report Showing Automotive Sector Plays A Key Role In Innovation",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS0pBVFRiLWd2cFNORXdRTmZvV0pXQ0lmRU5jT0JONzhYQ00wQTNlY085Sk5xMmZ0Tm5EZS14UE1uZ2RaUW9RUmpFTHNwMkZQUC01MlZkWFZpdURpYmY1TzlCV3ZGOHFacElKQkJ1OHJXOEZieEEwQlU3VzlYb0RrWVgzR0hfUWE1NWhHTmxkSDQ2LVZkcHRJOGdRNXEtZ0NHT2VVSjVjUjRNSlhZMjIxZkllZDR2ZWdRRE94NDJGOEs3QlVUZS1DbTBBQ3dxWGViaVV4UHltWXNCenducG84dlQ2SFBUQTJQVDR5MTIwSUIycjBLdDdxREZR?oc=5",
+   "source": "Legal 500",
+   "snippet": "",
+   "date": "2026-11-28T07:10:50+00:00",
+   "tags": [
+    "Patents"
    ]
   },
   {
@@ -140,6 +256,16 @@
    "date": "2026-11-28T05:32:40+00:00",
    "tags": [
     "General"
+   ]
+  },
+  {
+   "title": "Innovation and regulatory compliance must go hand in hand to build competitive IP in regulated industries",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQb2VsYTV5NGZvRUY5RTBJdXA1Qzg5d2k5M2dIMzhXNlJ4T0ktQjZKQWY5cUkzOHhsQWpkWURDS0ROZ2JoN1VfVnRqakNISzJOYnZlQU9aVm9FVHBFQjFISU5zbGNCTXBBbGE2ZjFuQTIzNWV5dTBRQUJ0VTRVTkRqOTRnVlB1RTh2WERKUFNYRm9PczR2N210ckZRWEhreXRjX29udjh4ZGg5NkpHeFpzc0I1ekFxV3g2U2EzeTl4S0xpZV9GbG9OZ1ZHUUpNYTZOTkVTN2hCM19mUThaVzIyc2NGUnF4MGZYS2hiMkN5Sjh4Y1k4V3VBa05VT3hOd3Flb3BlX1djT2RsYWpITWRFbVpObUXSAZQCQVVfeXFMUG9lbGE1eTRmb0VGOUUwSXVwNUM4OXdpOTNnSDM4VzZSeE9JLUI2SkFmOXFJMzh4bEFqZFlEQ0tETmdiaDdVX1Z0ampDSEsyTmJ2ZUFPWlZvRVRwRUIxSElOc2xjQk1wQWxhNmYxbkEyMzVleXUwUUFCdFU0VU5Eajk0Z1ZQdUU4dlhESlBTWEZvT3M0djdtdHJGUVhIa3l0Y19vbnY4eGRoOTZKR3hac3NCNXpBcVd4NlNhM3k5eEtMaWVfRmxvTmdWR1FKTWE2Tk5FUzdoQjNfZlE4WlcyMnNjRlJxeDBmWEtoYjJDeUo4eGNZOFd1QWtOVU94TndxZW9wZV9XY09kbGFqSE1kRW1aTm1F?oc=5",
+   "source": "ETLegalWorld",
+   "snippet": "",
+   "date": "2026-11-28T04:52:07+00:00",
+   "tags": [
+    "Policy"
    ]
   },
   {
@@ -216,6 +342,17 @@
    ]
   },
   {
+   "title": "WIPO IP Finance Dialogue Shows How Businesses Use IP to Secure Financing - WIPO",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFM4QkxSNnF3MG5sdVRlcVdTMnpENFdxRmRoT3VIWFpXQlBLTjRSZ1VJMDd0azBjOWt6UzAtdXdtemlRSjFCdi1WcFQybEp6YzdneHZGbVVxN2VRQ0lpTnlQbHRlX0FLRFlFQjFnY2JLNjlMV3NJbzhaMEN6SkRzcllxdUpjeEVRM3FUMUM0OWo2c04zY1FacG1DNTVGN0pROXZyaEQtTmF5WHdaQXJ0RjhzcDZ3emRsTVdyQWhWMnRmbW8?oc=5",
+   "source": "WIPO - World Intellectual Property Organization",
+   "snippet": "",
+   "date": "2026-11-27T18:43:22+00:00",
+   "tags": [
+    "Patents",
+    "Policy"
+   ]
+  },
+  {
    "title": "Kasidih High School Students Visit CSIR-NML, Explore Research and Scientific Innovations",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNei1FNG1pZEtsNDlPWHN3LWplOThOc2VEcy04M0JEbHkzTmFWS21mTk1XYzE1c3hxQzVxTTZxekhHdzBvb25SRE1Yd3JwX3haVVZLQmlGbXdyaFB5anFzV3psc1pSOGVqWFB2NVNTWFkwLUhvQUJZUFNfRGc1M2pfRUlpNGlBTlE0SHNEVGduZU9DekM0eFlQd0lNRUI5eFdreGtvZk9tWEQxQmh3QzZ4ODRfdmdLbG9FUmtzWXljcnI4SnlQeW1rX9IByAFBVV95cUxNei1FNG1pZEtsNDlPWHN3LWplOThOc2VEcy04M0JEbHkzTmFWS21mTk1XYzE1c3hxQzVxTTZxekhHdzBvb25SRE1Yd3JwX3haVVZLQmlGbXdyaFB5anFzV3psc1pSOGVqWFB2NVNTWFkwLUhvQUJZUFNfRGc1M2pfRUlpNGlBTlE0SHNEVGduZU9DekM0eFlQd0lNRUI5eFdreGtvZk9tWEQxQmh3QzZ4ODRfdmdLbG9FUmtzWXljcnI4SnlQeW1rXw?oc=5",
    "source": "Udit Vani",
@@ -226,13 +363,13 @@
    ]
   },
   {
-   "title": "DPIIT Launches 6th Edition of National Startup Awards to Recognise Innovation and Entrepreneurship",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTktPdWpobGJvR3k1b0NVT0daX1JCcjN0Wkxta1IzWFlYY3ZWd1EwZmtRNXExY0VLTlg2Z0lEd08zTXl4OFdCcFpZX3p2MXBGUkRkaHlUQnNiYUVzdGlrTE9Za1d1aDYxUWtPRWZkZDdXMl84Slp1ajhHSmtrX2lGRA?oc=5",
-   "source": "pib.gov.in",
+   "title": "More Time to Apply for National Startup Awards 6.0: 12 New Categories Added; Is Your Startup Eligible?",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTVwU2FtbF9yZnVGNndNX2RpcjFVVnZDU3BQUHhaMFdyT1Q4V09lbk9lOWNiTjhhZG9ldWtrcDFod0tiRkRXZV9POTJubEtuZXhjSWptYk82ZVJQVzB6Z3p5RlFiVTVCbUpETFR3bDgxbzEzOXNtYjl6OXVoWi1wQUJR?oc=5",
+   "source": "Sahyadri Startups",
    "snippet": "",
-   "date": "2026-11-27T17:20:00+00:00",
+   "date": "2026-11-27T17:16:21+00:00",
    "tags": [
-    "India"
+    "General"
    ]
   },
   {
@@ -298,6 +435,17 @@
    "tags": [
     "Patents",
     "Policy"
+   ]
+  },
+  {
+   "title": "NHRC, India takes suo motu cognizance of the reported suicide of two prisoners within a span of seven days at two jails in Lucknow, Uttar Pradesh",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlOUFsSXN1WlpvWjFKMzUwX0M3SlB3N1c5V0hJNTZRRFJ0cmgyZGlCaDB3ZHpMOC15bWtaUE85d3I0MEY3UGZyakJYNzBhdXdUcV9ZXzRXeV9OcHVLVkZ5b2phazRxVVJ5RlNV?oc=5",
+   "source": "www.pib.gov.in",
+   "snippet": "",
+   "date": "2026-11-27T14:35:00+00:00",
+   "tags": [
+    "Patents",
+    "India"
    ]
   },
   {
@@ -379,6 +527,16 @@
    "date": "2026-11-27T10:49:27+00:00",
    "tags": [
     "India"
+   ]
+  },
+  {
+   "title": "Why the world’s most innovative biotechs are choosing to expand in Asia-Pacific",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQi1ETEVidFpKUE9lOU5WLXQzNWhpZk5MVnQ3RWlFN2dmS2Q1NUp4V3pZcm9lYU5GQ1Z4SEgxSkZ5Q0NvWlFZbGpkTjU5MnNVZ1RXRU5sdjVQelFzbDFZajRpdzh4Qi1TZkxVdy1BZkp1WnVRdmJ2bHBRajlWR1Y5WWJmVkl0a0s3dmNPSUdaNTNFbENya2JHWUx3SzQ1YkdyR0hpVEE5VFpaY0VaRDJxXzRmOWNYUFluSnRR?oc=5",
+   "source": "Singapore Economic Development Board (EDB)",
+   "snippet": "",
+   "date": "2026-11-27T10:39:38+00:00",
+   "tags": [
+    "General"
    ]
   },
   {
@@ -483,7 +641,7 @@
   },
   {
    "title": "DPIIT Startup Advisory Council gets founders of Zoho, Lenskart, OYO, Groww, Zepto, Minimalist on board",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXB6TVJ6U0d2Y3JQelBMYnZ3aVpET2p6eFpWM3RSTk5QZE9BRzlaWUhoVmhwVnJ3LXk3R2YycEY4YWpqQ1NzSHA1cDBlVGhwSWluT3l6X0prQ3Y2NE1RSFl4UHVnT3A4V2lGWFQ0N2x3cGZtWTA1WXMzUTBXd01TTktVbFpWbXc0SVprVHkwVTdjVGtnWmtpbmZsYmFOMnNRUXFzSHVnc1g3VmJ3UmV2TkU2bXF5MzVRTksxM1NBdGM2ZDRlWE1tNzUzRFhtQdIB0wFBVV95cUxOUWVCc2ZYZ25xVXkxTFJqTHE0dzBFSEhRX2ZPOG5wNnhERXlua0JXYWhxajJTZkFua01lQl9DbG1JMTY2djZOckVEUlFpcmYwVWJMRlJzX2pubmtOYnpVUVRwcGNkU3FWWVdlMVA4b3JQOUhvNGhhRTVqd3NKaTF5ME5jOUpMOURNazJTYm85TlFsSnlCSlNDY21vRW80RlVEU0w3R1NaYzRyeWJvbVR3ODZYdzBnUlVPdlpLbi1EMmlKd0hja2JrcDdEa2ZUYmwydTdr?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUWVCc2ZYZ25xVXkxTFJqTHE0dzBFSEhRX2ZPOG5wNnhERXlua0JXYWhxajJTZkFua01lQl9DbG1JMTY2djZOckVEUlFpcmYwVWJMRlJzX2pubmtOYnpVUVRwcGNkU3FWWVdlMVA4b3JQOUhvNGhhRTVqd3NKaTF5ME5jOUpMOURNazJTYm85TlFsSnlCSlNDY21vRW80RlVEU0w3R1NaYzRyeWJvbVR3ODZYdzBnUlVPdlpLbi1EMmlKd0hja2JrcDdEa2ZUYmwydTdr0gHTAUFVX3lxTE5RZUJzZlhnbnFVeTFMUmpMcTR3MEVISFFfZk84bnA2eERFeW5rQldhaHFqMlNmQW5rTWVCX0NsbUkxNjZ2Nk5yRURSUWlyZjBVYkxGUnNfam5ua05ielVRVHBwY2RTcVZZV2UxUDhvclA5SG80aGFFNWp3c0ppMXkwTmM5Skw5RE1rMlNibzlOUWxKeUJKU0NjbW9FbzRGVURTTDdHU1pjNHJ5Ym9tVHc4Nlh3MGdSVU92WktuLUQyaUp3SGNrYmtwN0RrZlRibDJ1N2s?oc=5",
    "source": "Storyboard18",
    "snippet": "",
    "date": "2026-11-27T05:21:36+00:00",
@@ -504,7 +662,7 @@
   },
   {
    "title": "STPI Inaugurates its 75th Centre in Bareilly to Strengthen Uttar Pradesh’s IT/ITeS and Startup Ecosystem",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmb0NZZUtHTXZlQ1NSYmlzM2w5ZXNjSG4xU2F2MlZFcFFfajFiUGZTaEpFbmNmR0xSeHpIWG1oX2F6Z1pxMmkwY3ZNVHVaZWJiOEM5WVU1dEFyVHM3Z0tTQ3h4TTBvR0Na?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FaFJTWEFHRVNoZnlUUGI2VUZRQWgweGsyNW1GaGoxVG8xS1FZTkw3Ql9VcGlldE1ySFNkR09UajN5bE9Oak9YMnBsdTN5V2JFclR1T0NxWUxJY3otVl9iUkdVcXdfUzJPM1o0?oc=5",
    "source": "www.pib.gov.in",
    "snippet": "",
    "date": "2026-11-27T04:22:00+00:00",
@@ -831,10 +989,10 @@
   },
   {
    "title": "AIC IIT Delhi Joins India Mining Week 2027 as National Startup Outreach & Ecosystem Partner",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xaUtGZWNNamFBN0VRaUxVbVZmSW9GSm4ta01XcmlWOFRPQ1loUndITTUyQzFEMUh1cHlENm01eXA1aWItR2w5WXJ0UGJiTkpNc1BnSEhDR0pGeVh6cW9LRm9rbGFpaER2LTdSNlJ3WEJOZlkzdklTUmhpV0Q1UQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kRWZndnhxSko0UHJrTTdhdG1RSWQzdUgwM3E0a21ZTUVzekV4R3dNSlVqY2tGMDNPa0xtamliT0tQLVhNQ1RCRzgwN21pX19OaklVRXBQUTUtdlh5ay1mYkJ0ZEtERWNVNnlwTFE5X1B6aF9qRnhUVHZneExmZw?oc=5",
    "source": "pib.gov.in",
    "snippet": "",
-   "date": "2026-11-26T12:02:00+00:00",
+   "date": "2026-11-26T11:55:00+00:00",
    "tags": [
     "India"
    ]
@@ -852,7 +1010,7 @@
   },
   {
    "title": "AIIMS Nagpur Successfully Hosts the 7th National Science Conclave (NBRCOM 2026), Celebrating Biomedical Innovation and Research Excellence",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MHd0TTlGbENxYVZlQUQzSWlyak9YcVFPQ2JvaW1NdVRIRlNUNHhqM0pnZUMwc2tXU3drejgtd1RDOUpUTHZYQ2pkN3hNVklXeTNNUmJiRzJ2ZVBzd2plY2FPUGs2YUFERzJfWjNOTjZBbF8tZEl2YzVSUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeGNDdVRJaUtZdElZVmRaTjlRNVRqWFpyM3NJcW1YdFZMNVN3UU5ZaUpWRG5MSW9XUGt1S3pmN25GbzNmWUJkZVVZVDJ5Tkd3NGI0RXk4SUwxVU5xakVEUjF5QQ?oc=5",
    "source": "pib.gov.in",
    "snippet": "",
    "date": "2026-11-26T11:18:00+00:00",
@@ -1427,7 +1585,7 @@
   },
   {
    "title": "Telecom Industry Body Backs Patent Term Adjustment For Unexplained Patent Office Delays In Supreme Court",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZkQyZlB1LW5VbzRDSmo1RWVpVmFzeHJxZFRPbTh1NTRqZk9CWVdZTmJHVXg1SFdDb3FxWUoxcmExdy1aRXN3ZDV1SGk1ZzlFMmpwVHd6eGpUR0owVVNiR2phSUlkTGxBckNZNUVQT0dacVQyb2k0UjdJUFIxZ19xNEVDUDVWMFpCXzJkeEZOcndaSXlYWGRad09VcmRka18zV2tvUjJ4aEFfM29IQldDb3lQR3hnUEpFQzdyYmdEcVJ6QW5MNU1UMjNxV1ZSajdoSWFVb0xuRmpzMVRTNl9ZWnhFUdIB4wFBVV95cUxOZkQyZlB1LW5VbzRDSmo1RWVpVmFzeHJxZFRPbTh1NTRqZk9CWVdZTmJHVXg1SFdDb3FxWUoxcmExdy1aRXN3ZDV1SGk1ZzlFMmpwVHd6eGpUR0owVVNiR2phSUlkTGxBckNZNUVQT0dacVQyb2k0UjdJUFIxZ19xNEVDUDVWMFpCXzJkeEZOcndaSXlYWGRad09VcmRka18zV2tvUjJ4aEFfM29IQldDb3lQR3hnUEpFQzdyYmdEcVJ6QW5MNU1UMjNxV1ZSajdoSWFVb0xuRmpzMVRTNl9ZWnhFUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTk9hVnZfMDA2R2tYQlZTVE9pOGtrdTcxVjIyMWZNZXhtbXNGT0loQ0hBWmNRcy1DOGh1UnVoeEJuT0tHWGtSNjVyZUhrZV80YkVJYVgxM05ISzN6VEpBaWhySUxrbl9qY3h5OUZPNk1tSFR3aVRrVFF3S2ZKTEdZMEVnaUp4VjRlVkFXMnMzR0NYOS1PdFNVUHg4UUlVbzRReHBOTnBXQzBuNm05RTlmSUtva1lEUEdHTGNELXBuYnlCb3FpVzNXU0FNY3hSb21YVEdYajJ2endYZTFUbUHSAeMBQVVfeXFMTmZEMmZQdS1uVW80Q0pqNUVlaVZhc3hycWRUT204dTU0amZPQllXWU5iR1V4NUhXQ29xcVlKMXJhMXctWkVzd2Q1dUhpNWc5RTJqcFR3enhqVEdKMFVTYkdqYUlJZExsQXJDWTVFUE9HWnFUMm9pNFI3SVBSMWdfcTRFQ1A1VjBaQl8yZHhGTnJ3Wkl5WFhkWndPVXJkZGtfM1drb1IyeGhBXzNvSEJXQ295UEd4Z1BKRUM3cmJnRHFSekFuTDVNVDIzcVdWUmo3aElhVW9MbkZqczFUUzZfWVp4RVE?oc=5",
    "source": "LiveLawBiz",
    "snippet": "",
    "date": "2026-11-25T14:10:13+00:00",
@@ -1479,8 +1637,8 @@
   },
   {
    "title": "Union Minister Dr. Jitendra Singh Addresses HealthX Elevate 2026, Highlights India’s Growing Healthcare Innovation Ecosystem",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX21qQVZfbUdUN1REcHU2MWdJUDM2RktLOW84RmtIcF9tNXpTaGJjalJWU21iMmZSOTJaMUVrdTVubTVERlhDSWpoZjNHREhPUGQ0SmZXSk9LbTh0WWJuQlRhU1oxOVlCNnl5LW5xSGtjeWVzVHJvTnRtSlg?oc=5",
-   "source": "pib.gov.in",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VX3JLQzF4clpsZzY5TVBhdkZlVkNpLUpWVjNYcEkyVVl5NE9rZ0daSEdlbUxpS1hvV0VtMlpHc1pGSW11WTRWUFJDWWRlZTJhbmM3TW1LRV9QT3BoT2Jkd0MxYVNqMDQ2eFlITmkwdEF5X0MxcG5EUGdn?oc=5",
+   "source": "www.pib.gov.in",
    "snippet": "",
    "date": "2026-11-25T13:24:00+00:00",
    "tags": [
@@ -1495,16 +1653,6 @@
    "date": "2026-11-25T12:51:32+00:00",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "STARMING facial aesthetic filler-implant receives notice of allowance from USPTO; GNCorp to present it and Festigel, cell delivery scaffold in MD&M, West, 2027, Anaheim, USA",
-   "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNTGJxR1FwRDhzQUdjRWtFTmVEUnlKYmxDMlJZb1VGVGd2cEVMVy00NUxyUDJnU2pudVhVQkNaVHJ3UkNwVHhzaHpabEMyeU5tRktvbDVndkVaaFk1akc1RWJvZFJsTDhNSDAyNG9QMHc1STNIeENVREFydzhMbmZuQWlTNDJBMjA4dkVYRmpIVjBBd09FeU5LY0h1LUVnQmNsR245V3h2OVllOG9XVmc4QXBUZTE1UUlZM1VpNjl5VVNJSGloV2xzWXBRdDAzQkh2YUhXSGhXOENHazAtVUg2UnIwejVHUXdHOElYUkpQOWs5ZWc2V2dIV3hwb25ZZHJKTWpoN3hFT0J1RzZhdktueWZuVWNhSmlpWlhOZWhXdzE1d2ljdFA3b284SGdZUl9KdmpBcFAtY1hVWFVsWUczUkJ2OHk0aENhT20zZmRQMmRJaWdzNS1hSnhFU25nMWxZenNXWHY4TDh5emc?oc=5",
-   "source": "StreetInsider",
-   "snippet": "",
-   "date": "2026-11-25T12:32:12+00:00",
-   "tags": [
-    "Patents"
    ]
   },
   {
@@ -1602,12 +1750,22 @@
   },
   {
    "title": "India’s Bio-Economy Set to Reach 300 million Dollars by 2030; Dr. Jitendra Singh Urges Industry to Seize Opportunities in Next Biotechnology Revolution",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10QWlmakxacFNTRmhJLUp3TzdwRjJFRFZuQWFuZ1NIRkpqVWxYRW9wdHBreUF3OHhMMi15ZkdINHJrcnViRnZDNERyZVE5c1VpOERZV3A1bVZRT1JMUmVTcWF1MEFlTnFTRXZaQk9QQXl0aGFadXdObGpNMUc?oc=5",
-   "source": "www.pib.gov.in",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HdnZEVHRpTWpYMzlYLWw1M2p0elFJUlR1Y3FaSDFuQnZuYnNGMjJZZTFROG9xNlZNUUR1UUlCLWRNMU1WZ216U3N6OURrRDkwRVVhRzRrRWU3WDRMYnBQMWlMNFJuSU5GcEx3?oc=5",
+   "source": "pib.gov.in",
    "snippet": "",
    "date": "2026-11-25T09:58:00+00:00",
    "tags": [
     "India"
+   ]
+  },
+  {
+   "title": "STARMING facial aesthetic filler-implant receives notice of allowance from USPTO; GNCorp to present it and Festigel, cell delivery scaffold in MD&M, West, 2027, Anaheim, USA",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPUkZxZ2lHNmlIdzJtUWpGYVlrN3lVU3NDUkRXVHBneXJMeXVkUU9ncExyRVBMWDZrQ1hCZE4wbEh6RERiTnhYQWt4ZC1pejlMREh2UFk4NHc5WTZzMEx0QUtseFhjbF9NYldKU2VlLU1xSEZ1Q2VLenNsR2RRQldrWlB1SHNLTld3TG9JRlpQaHIwVFBOamVoR1JsNWZ1cDE4OU1ERnl5Q0FkaEY1LWVwLTM2UERyeEQ5a3MtNWlaV3FYMHhlV1cyY1VpdVdKYkczU3FKdTE3TWFHZzlRTWl0dFhOWTFMM2RLaDdQakRWR1Z1NVlUT2p1RFRqSXFJOXlLdzZ2a3VySklKelZIOEJ1WFVhU3NkNTBiY3ZuNHY3cVVIbjJTalZwWVc3c3J6aFNpbXZkbHdvLVdRRWFSZnh3czhaRHZMdw?oc=5",
+   "source": "Business Wire",
+   "snippet": "",
+   "date": "2026-11-25T09:56:00+00:00",
+   "tags": [
+    "Patents"
    ]
   },
   {
@@ -1713,6 +1871,16 @@
    "date": "2026-11-25T07:59:42+00:00",
    "tags": [
     "Patents"
+   ]
+  },
+  {
+   "title": "Hamburg: DESY Innovation Factory opens in the Altona Innovation Park",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDdmeC1OazM3RXFjRjNlMWNaX0FLV0oxSENzRmFNcU9PZjNMdjBqVlBLWVJDaUhqVE5GRWRiVDBaOEJ2OUdIVXI2UlVqSUNHX2k4TzNZYWlzWF9FaUlZbWlqR2J5ZDBjR1ZlU0o5S3RHcFZtcm4xeTNXN0tlaHp0TlQxSGNUZ01OUFFYYUE2VHN3cENDTmNZ?oc=5",
+   "source": "ASSETPHYSICS",
+   "snippet": "",
+   "date": "2026-11-25T07:44:26+00:00",
+   "tags": [
+    "General"
    ]
   },
   {
@@ -2016,10 +2184,10 @@
   },
   {
    "title": "Code of Nature's Moss-Based Soil Restoration Solution Featured in WIPO Green Technology Book, Presented at COP31",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQbGNNb282MVNTek5QTmZDN2plNUdjWm1qSzhDamtLWDJHbHhyZ2phc2U1OHM1dkxqYy1tV3R3ZjZDOXVqUlVmNFptQ2ZBcVNieHFHaE1KVi1KX1lXaURyQXU4cER6dm85ODg0NXZLRU1VSVVXT2FOaXVPelo3TVB3bGN4YlRaNXY0azJJQnYxRkJMRmlBdXFVbF9ITVN3ZmNKb3Qybzc5bWNaMWxzam0wNDRTT29QckVlenlRQ3dheURoNXUwR05zY3hoZjZhMi1POG9EeXk1bF93WXlOX0RtWEN1WWJKT3Z6blgzUE5ZMWFrbW5fcGYteVJkSUJuYVFVVGNhSm9qeGtQYlVDVjU1bks0a0x4bTJKM3FUM3kwaWQwVTd4OTlaSVdqMko?oc=5",
-   "source": "The Joplin Globe",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd3N3RXlNbjJwamhSNEN5c1VRRWxXQVJNMFowWkNsaWlvYjNEOGtNczh5Y3VlTFR4OVQ2VWtGOHFHZkRfQUpFRlJ4aGFoLXJXZzZhbUlzZ0k5N3VoaHVCRVQ3WVV3SjNhb1dqZ3Ewc1ROblF0Z0Q5X2RiZHAzbW5YbGRRbkd1VUhlZVFEbmFYNlNtMy01OU5EOTN1c2FsVmtSc1hmbFpPcmtuUTYzN3MzMjdrdTd4c1ZYTmtILUZ1NUJta2U5RVo4WmFEMzlYQ3lvZmx2d2xIZktLMTRaLXBkcEZLNnE5dGVyMTU0UVAwclRQYzJ6d0JtRXlQYw?oc=5",
+   "source": "Business Wire",
    "snippet": "",
-   "date": "2026-11-24T14:00:43+00:00",
+   "date": "2026-11-24T14:00:00+00:00",
    "tags": [
     "Patents",
     "Policy"
@@ -2071,7 +2239,7 @@
   },
   {
    "title": "Union Minister Shri Jyotiraditya M. Scindia Chairs Telecom Startups and MSME Conclave 2026; Calls for Strengthening Indigenous Telecom Innovation and Entrepreneurship",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHWEtkbUxCcnFfS1lsQzl4N3lOem85cE8wZVpnTHo4ZC1kZl9zNWJKZ0t6QTB5NmNOUUNrUFdrdlJWNGROR0VDeGVnMi1ncFFEakJLQ0R2M0I1bEJsLVFZczVPZmplVDFWeDVV?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04WXJkRlhzdHd3TTg5ZmR4TGNoVUZ5MHpHUjdQcXhhS3ZXS3hGcVNCbTdvU3NTSDNvSWFiWGNMQUoxMF8xbjIxNEpYbktncmkwMUM0UnhIZ013LXpIa2JZU01JY3BteEZC?oc=5",
    "source": "www.pib.gov.in",
    "snippet": "",
    "date": "2026-11-24T11:42:00+00:00",
@@ -2210,6 +2378,16 @@
    "tags": [
     "Patents",
     "Policy"
+   ]
+  },
+  {
+   "title": "Korea Institute of Intellectual Property Visits CODA for Exchange of Views",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5Y0dFYmxMdXB4REVxRHNmQ3ZtOUNiVXNOUm5oM055WUVocl9BcnZuTlM4c25kMTNYQmJDbkdRTTBRc2pjOHc?oc=5",
+   "source": "一般社団法人コンテンツ海外流通促進機構",
+   "snippet": "",
+   "date": "2026-11-24T08:00:00+00:00",
+   "tags": [
+    "General"
    ]
   },
   {
@@ -2759,6 +2937,17 @@
    ]
   },
   {
+   "title": "Trademark Lawyers Malaysia: Your 2026 Guide to MyIPO's VA1-2026 Rules",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHpFd3N5d3BoREFVdGVxR0RWd29tOUNaVUdhdWJ2NzRIXzlZWmMzc2toTnFITEN4bFpTZ3ltek9pdmk3RUJrOEJpRlZ3YkxYb3lJZ0t3SjJUNmVnT3gwU05uRUNpWjNWU1hLaTJjNUZhZlhIVTJzYTAyRVFCQ3JFRlo2M2JfV2NwUFhtelpvZw?oc=5",
+   "source": "Global Advisory Experts",
+   "snippet": "",
+   "date": "2026-11-23T06:50:06+00:00",
+   "tags": [
+    "Policy",
+    "Trademarks & Copyright"
+   ]
+  },
+  {
    "title": "Inventage Lab secures evidence for once-monthly dosing of 'IVL4002,' pursuing technology transfer discussions based on U.S. patent",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFRlo5bDhqZ0ZoaERkVkdESGF6OGdNNElKNWhJWDBvWWtJZzJZc3o5VEpxQ29RUDNHTTRKZWNJZWhIcC1rSlhzVnlYOEFoTmhCdUlNTWIycTd6SFd2SjFmamxqVFhKcUhVYTdrStIBcEFVX3lxTE1xdVhZcGJ2emhKOFNxNGM4bU5mTk85ZG5adUVQY3NiX05qS200Rl9vNXM2cGwyN3VvbFZ0Q3JXdHNjUEFnWXh1OE9yQm1CcnhYS1hzMWRwNnAtTE5sMXVLakxEd1U5UmpNOUQ0RmphVHc?oc=5",
    "source": "더바이오",
@@ -2800,16 +2989,6 @@
    ]
   },
   {
-   "title": "Beyond publications, Nigeria pushes university research commercialisation",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOajZKWmcxWWJQWTN6SkJJWm1YRzJZNlpMLS1nbXlMZzB5T0lCY2ZsRTNUSEphUVJKQVpVT2JJb1ZOQXNJQmI1eHFjRWlMWjFaZVFHdzhXaGxRWTN4Q1RKS3JOTEtuaHc1ZzRwTV9Xb3RQelZxcFBUTUdzQzJMRVhnS0RTSVpEaGFmQTJ0Y0NSeElUVmlOYmFYNnB3eVJKQQ?oc=5",
-   "source": "Punch Newspapers",
-   "snippet": "",
-   "date": "2026-11-23T02:48:45+00:00",
-   "tags": [
-    "Tech Transfer"
-   ]
-  },
-  {
    "title": "International Framework For Protection Of Intellectual Property In Space",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeTNteENZaHFQUlNGN1p3b0xuc2w5MzVWdjI4cDl3OERQbGlUZWlmSGtieXYzMUV6TnRGYWZtUjlOd2dHTHpKTWRLNU9FTTIyN2pBVmUzZHJ0ZG5sMlE5NFdUNzBnaVpBTHpCaXNPTWlCeUs4MXhuNDFQdVJlUTNvS1ZlYUxwR2pJX3VUMjY1SHp5WmZXcWtSU1BTdTNEd2owX1Jtc3VseUZ6Z1pSdU1MY2h0SUoxbXluOUZLdU8wQkYwUmRrQ1R4N2Y5TThSRXlGNjBNMA?oc=5",
    "source": "Legal 500",
@@ -2845,6 +3024,16 @@
    "source": "Newswav",
    "snippet": "",
    "date": "2026-11-23T00:42:05+00:00",
+   "tags": [
+    "Tech Transfer"
+   ]
+  },
+  {
+   "title": "Beyond publications, Nigeria pushes university research commercialisation",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUQzeEtVb2I5c2lIMnZ3Y0hvd3k5ZlFKck5jYlg2NDQtUjZDcmo2YzJHRHFnMGlRQk80YjgwWDI3NlZXanlLd1JOcU9LRTNYdFdtT2dnRl9abmlXVU9FTVJKNFI4Zk8wcUZSWWdPWXBGa18weHhhTnRaYXZzUWYzVm1Sbi1tMF9nZ3FEREsyM1NFejVzejNEVA?oc=5",
+   "source": "Punch Newspapers",
+   "snippet": "",
+   "date": "2026-11-23T00:40:23+00:00",
    "tags": [
     "Tech Transfer"
    ]
@@ -2937,7 +3126,7 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ2VYRE85VEtfOF9oQlRIbzNxODUwSElicEhCZ2FuX3VDa2VZbE9YTExrY3lvczJKSE9WN3ozZC1GR05ibWVwOGRsampJb3YtVm4ycFNucXk3ZUx2ODlFdHNvZ3pUS1A2ZnN0R0lWYkVQTkhsY2tBZ1BQcVlfazB5dEpuOHJydU40Slo4YlVQcmJhck1VZ0E?oc=5",
    "source": "CASRAI",
    "snippet": "",
-   "date": "2026-11-22T08:04:39+00:00",
+   "date": "2026-11-22T08:09:02+00:00",
    "tags": [
     "Patents",
     "Tech Transfer"
@@ -4988,191 +5177,6 @@
    "tags": [
     "Tech Transfer",
     "India"
-   ]
-  },
-  {
-   "title": "REIGNING WORLD AND FORMER OLYMPIC MARATHON CHAMPION PERES JEPCHIRCHIR BANNED FOR THREE YEARS OVER EPO USE - ATHLETICS INTEGRITY UNIT STATEMENT",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xdklSN1ZVWUNBMGdLNUl5MWE1Rkt4NXJvTFhIV1p0T1MyRG05dWdWZml0TjI5VXhjeFhfR0NlV3Ntb3YzZVYxSnRuRzBBNkQybU56VEQweHpncHFSZl9MUDM3NmtEbjBwYnZsYXFn?oc=5",
-   "source": "CGTN",
-   "snippet": "",
-   "date": "2026-11-19T06:06:54+00:00",
-   "tags": [
-    "Patents"
-   ]
-  },
-  {
-   "title": "CSIR-Traditional Knowledge Digital Library and Indian Knowledge Systems Division, Ministry of Education, Sign MoU to Strengthen Collaboration on Traditional Knowledge and Intellectual Property Rights",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uamc0QlpYcXhwZ1Q0aVNnT0tBc1VRSWRuLUhoUTB5WXdqZ2FJcmVYTlpRQW41RUhoRElDSkRPTTgyNVBYX1p2d0NBNlBETFE5SEVNTE04RXpyZjBvUFpQcGtMd0phUnQyOXhvR18tRks?oc=5",
-   "source": "www.pib.gov.in",
-   "snippet": "",
-   "date": "2026-11-19T05:39:00+00:00",
-   "tags": [
-    "Policy",
-    "India"
-   ]
-  },
-  {
-   "title": "Council of Scientific and Industrial Research Transfers Indigenous Technologies to Industry to Accelerate Commercialisation and Promote Sustainable Development",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MMWgyajdmOWlMVHlsbjlpemtzWERGNFp6WWp4THdRRVJETGZ4SkRVWlpZYV9tOHVwc2hqX2c3MklyVF9kZlRDVElrT2podVB6dUhSaXp4TV9vdS01OEF4MUY5T3dMdlJYSk11aGg2eS0?oc=5",
-   "source": "www.pib.gov.in",
-   "snippet": "",
-   "date": "2026-11-19T05:38:00+00:00",
-   "tags": [
-    "Tech Transfer"
-   ]
-  },
-  {
-   "title": "WIPO Director General Tours the Grand Egyptian Museum",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN244MEs4S2ExT1VYYjh0RlVTUU01YVFhQ3ZGUEM1cnNDMkJPcGtaME1jczVVdW11UDlRNFZyeTR0bUswYndlWFZTdUcwSXRxa2tOOW11eVlxTnhHMkdfVVRWb0RrcFNYb2psdmpNaEZ4b1ZzQWtDTGRodjI2Q2Q1M0JCc1R4Zw?oc=5",
-   "source": "Sada Elbalad English",
-   "snippet": "",
-   "date": "2026-11-19T05:17:56+00:00",
-   "tags": [
-    "Patents",
-    "Policy"
-   ]
-  },
-  {
-   "title": "WIPO Director General Visits the Grand Egyptian Museum in Giza",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN244MEs4S2ExT1VYYjh0RlVTUU01YVFhQ3ZGUEM1cnNDMkJPcGtaME1jczVVdW11UDlRNFZyeTR0bUswYndlWFZTdUcwSXRxa2tOOW11eVlxTnhHMkdfVVRWb0RrcFNYb2psdmpNaEZ4b1ZzQWtDTGRodjI2Q2Q1M0JCc1R4Zw?oc=5",
-   "source": "Sada Elbalad English",
-   "snippet": "",
-   "date": "2026-11-19T05:17:56+00:00",
-   "tags": [
-    "Patents",
-    "Policy"
-   ]
-  },
-  {
-   "title": "Global Intellectual Property Protection: Structural Challenges And The Shifting Paradigm Of Cross-Border Enforcement",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWTNVODUtNG1MX0J0Z2dhRE0tSEFNbDhkV0p3amZKX09PSk9zUE1NcFBkX2JvMUtPRjR0dUk0bGVna1lMQzZqTlFZUkluV1RFQ2piay1XNXhNZ3FNd3pHaWpCbDU1QmxaaWxSekl1bmpVOTN4SFlTRWZDbzZLOUpPZUlMVFBzbW5EXzIxY1JkX1BhSS1ja2xSVHhmMDE3YkkzNEpZQ2xuU0VrWmgwSjlXaXUwVFJDXzFnX1ltYTQ3Z29fOVFRSE9fTEM4YlVkWTluSkJmM1VvVmh1QUowWWgzbkpVdmpyMTFyMG56MkQ0Yjh2MnZycUNCTzlBcndmRjJjVlVZU3NrMjl0clhpV3c?oc=5",
-   "source": "Legal 500",
-   "snippet": "",
-   "date": "2026-11-19T04:19:41+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "MSD and VNVC step towards technology transfer, manufacturing, and localisation of vaccine technology - Vietnam Investment Review",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOGF0TG82WTV3ZWlvTHZ3Z0VqWG5ybFpZdzVIZm04VHB0dlpPeGkzV1JyeVNoaS1JcmtiY1dkM2IxWmFFZ05kZDlyTjg0bHZzMVVqa2JNRVRKNDBDNmhHWnJ3REFub19mRU1Db0pfQ3VsUEhNZDN1R2lOcEtpTzdJOXdCS0Y0bkZ6TFVYWTI0V1BEalRYclo1dDVILUFxelBLREF1WXRPb2NQenZRdlRjNWdUdy1NbFJfZWhuRjBBajAwd2Nwa1RUeg?oc=5",
-   "source": "Vietnam Investment Review - VIR",
-   "snippet": "",
-   "date": "2026-11-19T04:12:33+00:00",
-   "tags": [
-    "Tech Transfer"
-   ]
-  },
-  {
-   "title": "Vietnam encourages vaccine technology transfer",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPanhsYk00ZjhJcWpmODRyRlplX2tDd0JnMlVJRThtU2NhRzdxTW0zelROamhtLV95bDYtWUJXUEwxSDFSeS1zTWJMa0VWLURFdFpQZ1VMUWFXQnBzaXVhU1RNM1M1V3NXb0lnY3BENl9MOVczV29EVWhZUjM3T2R2eGMtTGNOcFZiOWxIdFhadFI?oc=5",
-   "source": "Vietnam+ (VietnamPlus)",
-   "snippet": "",
-   "date": "2026-11-19T03:50:57+00:00",
-   "tags": [
-    "Tech Transfer"
-   ]
-  },
-  {
-   "title": "Managing Intellectual Property Rights In Indian Pharmaceutical Companies -Innovative Techniques For In‑House Legal Teams",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQWVR6ZE5ZSkEtR3pjbS1oQ2phcUgwcWZ1NWxxMXVjcUk1SUx6LU1taEtIYjRhQW5LLUtSMzBTWEVvMFZSRThub1Fqa09nMUZNTmE0TFc2VEdoYTNTcloxOFhQejNGaUp2a0NHTGZTQXctU2xvTHY0UklsdC01cTdSLV94S05LRmRkV3c1VlpaNjBfQ2Q3Uk9ScXVacXZqd3BKdFo4S2NDbWtVbVh4WHZtMzdDRFJVNlZUa1hWSnlYc3JTbHhBN3Z2SjdwaDU4WGtXUkkyQzRoOFN2dFNueng1eVFncFpqcFNGdVBvTjQyWnFVa21sOEJWMjBZQ0pTY0ttbHpESzVvN3hPSHd4M2JTVWctNlBLbS0xZlBOT1F3?oc=5",
-   "source": "Legal 500",
-   "snippet": "",
-   "date": "2026-11-19T03:35:04+00:00",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "VNVC and leading global corporation MSD announce a strategic technology transfer plan for vaccine production in Vietnam.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd0xoQzZqTVpRVVg2a056c2FmbjFRY1oxaWFOb3VBcXpKWW5GUHdnZWFJdGVSVDBiTkEteVFJcVR5YkJoSWFqTUNkelpWZEJURzNlQzVzV3ZFSlFxZTc0US1BRS13bUpxZFZjcWdPcXpMcjBUTFhIeEMzZzBIX1A1RjZLdGFYWFlvOGxDRHFHVmIwUTNSamF4M2xlZ3FHc2tOdWdCOUxLY1RFaHp6TjUtbEtqRWJwdFZKLUpfUTdPS2M5QTZCbDZkNERxNFVVNkcwaG5JamxWcU56UHQ0?oc=5",
-   "source": "Vietnam.vn",
-   "snippet": "",
-   "date": "2026-11-19T02:50:01+00:00",
-   "tags": [
-    "Tech Transfer"
-   ]
-  },
-  {
-   "title": "Japan's Maxell Says 'Samsung Alone Refuses Patent Licensing Deal,' Seeks U.S. Import Ban on Galaxy Devices...Samsung Hits Back by Seeking Testimony From Maxell Employees in Tokyo",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yb3otbWl0cTJaaUpUNlZMMWYzRnFpclRhMzFBeE1nUGI3eE5Tb3pzZ1M3OHFCSmU2dldhMGhFbU5UVlQtY1hOS0NWQmc?oc=5",
-   "source": "뉴스필드",
-   "snippet": "",
-   "date": "2026-11-19T02:37:21+00:00",
-   "tags": [
-    "Patents",
-    "Licensing"
-   ]
-  },
-  {
-   "title": "MSD and VNVC collaborate on technology transfer, production, and vaccine manufacturing.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0haeEZQTzBKQTU1UUVvRWIzbU5TTWozSHRVdWRrNmdteXNncWs5UnVFbnVNWUluUXQwM2RKT2JwcmgtRkpyeFRQZEo2NVlnZnZxdnM2dWpScGpTU0xlMnZ6QTdlb3dBd2tjZVlSNDRJVXlUVVJ6MFk2RHNiMkJ5ZXUtRDNQbkpUMXRadA?oc=5",
-   "source": "Vietnam.vn",
-   "snippet": "",
-   "date": "2026-11-19T02:34:05+00:00",
-   "tags": [
-    "Tech Transfer"
-   ]
-  },
-  {
-   "title": "Vietnam's healthcare sector continues to reach milestones in receiving strategic technology transfer for vaccine production.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc043SjZtOVFtU1RpeDV5dlQ1aUVuMlUxVHBJOENhTEU5eWJnRWVDclpTZHhEajRWbE95SjRPZ0VhbmlBSmt6TFZhb1d3VDFFX2xlVlNhVWt5OXZIb05ZekVnRl9hVVlqVEs4d2Q4bWI3NUgteHppTmthUGFBb1NMRzAzelNaMWZWYzNSZnhHRzFxRFNyaTRmSUtFWHZVTEkwTU83Mkt5N0hwZ3VYdjA0SFNYaW0xQ1JLS1FYc2NBbEc?oc=5",
-   "source": "Vietnam.vn",
-   "snippet": "",
-   "date": "2026-11-19T02:34:02+00:00",
-   "tags": [
-    "Tech Transfer"
-   ]
-  },
-  {
-   "title": "KeifeRx to Headline Partner Spotlight on Brain Health Innovation at The Third Line Summit, November 19 in Washington, DC",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVkpsVlcwR19jTDRlSDdrQUxMbmFrNlc4d3ZtS2hIbXRxa3E5VGVBdHJNNlRHajlVYnFCM1dBRDc4UE9hVFY5OEhZeXJBUmZfNXVDWTVselBpd3d4TjMyOE56R3UxMEozRFkwR0FUUXR4Q1VUUkhpTldWY1dpMktlYWlBbF9qckRUQTgxa0ZIREpRTTdTZG96VmJ2NGtfa2FKdkVVQXRmYnlURGN2aWlGM0Zzam1KT0lodzd5MmFETHlyY0piNU1wRGp4bHZHQ1I2VDhfam52RWhKOXhQUkZwT29WMUF2Q2k4VlVXWF9ZYw?oc=5",
-   "source": "BioSpace",
-   "snippet": "",
-   "date": "2026-11-19T01:52:09+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Toyota drives away from patent suit with licence victory",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWk14eUxwWGdZZFExakw4eUUwVmxhbkdlZTJsZm9zWVpCa0dGSkZ1TkxOYWNYQ0wxTndUQTZZbkQ5dDVwbE1mZXFISE9NdHRmendaS0JBSFpLSklXRmZsN3lzRFlOTDNSZzZLSWVCdjdMdngyV09ZYWRxck9tTnNneWMzYUtsTWhfeWU5RU1hb3Y4UU1Qb2xHSEJR?oc=5",
-   "source": "World IP Review",
-   "snippet": "",
-   "date": "2026-11-19T01:21:11+00:00",
-   "tags": [
-    "Patents"
-   ]
-  },
-  {
-   "title": "Technology transfer, bringing knowledge into life - Final part: Maintaining effectiveness after transfer.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVMzelpUUVFjbVBINTg0SWE4NE9GNUZObk9iT2puNGtsel83VGlBSlNWRHNSRjdBSW0yVTdIYlh2YW9mNE9iY0ZQSnlsR2RCSmlfY3p5UGhMS29INXg0LVgzb2JXMXlqVzhIckQyMkdRcEtqR1lLSWxjVGltbEdKQzZWNVVUdmlpbnhmZklHVFpNOW5SelBXVUxTOXE0VkZHQnVXd3FXTXEycHJqVjgxa2EzWmE?oc=5",
-   "source": "Vietnam.vn",
-   "snippet": "",
-   "date": "2026-11-19T01:09:38+00:00",
-   "tags": [
-    "Tech Transfer"
-   ]
-  },
-  {
-   "title": "Creating momentum for the development of the innovation ecosystem in the Capital City.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWdubmFmeDc5NVlMU3lLM2Z4a1hYQnc5ZjVVclpTTGx6Q0I1WWJoOTBzamNCWVdGZ1I0VjJFZVQxVE5FRVVra1I5Mm5ndWc3R2VzSHJPRHRiSGRMQ2RzVmV4NjdhNjlxcWI4Y1NqNFJQVXAwYW94MzVWbi05bWFJUGVCdV9sRWw0VE80aEljSFM3dWM2?oc=5",
-   "source": "Vietnam.vn",
-   "snippet": "",
-   "date": "2026-11-19T00:43:23+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Trademark/ Copyright And Patents Suits/ Civil Proceedings: Why Non-Uniformity In Jurisdictions Available To Plaintiffs?",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOR3hJeGVPNE1wWnY1ak1mOWlETWVvNC1lYUNFUVhPUlpzMTR6TDBOM29RNXMxSmZZd2pSQWVMOU1fYkNVWDZCRXZhSjJqSDN1NGYzZldNZjAyQnAxYmFPbWhWcVdkS2lJRkNQR3JIOXBNc1doZ1dBb1dNY3F6Q2lQRndPRnVBZGxGMTNiU1R5NHBrelI5RjluYWhzSG9NTllhLUZaNWU5R3RlVkY3Xzl0b2duZWwtNUZOWnVyaV9KVjc1bVNFWTViRjBIbnZGNW16ZnhkbG9DWUs1aWVvS1dNTGgtRGJuTmp5b1pxcW1ta0toZHhIX3VNU2RiN1ZTY1c5MjFLc0hHSl80dk9RX3c?oc=5",
-   "source": "Legal 500",
-   "snippet": "",
-   "date": "2026-11-19T00:35:15+00:00",
-   "tags": [
-    "Patents",
-    "Trademarks & Copyright"
    ]
   }
  ]
