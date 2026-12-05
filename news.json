@@ -1,7 +1,7 @@
 {
  "title": "IP & Tech Transfer Pulse",
  "tagline": "Auto-updated news on patents, licensing, innovation policy and technology transfer",
- "updated": "2026-12-04T20:54:59.656082+00:00",
+ "updated": "2026-12-05T07:53:14.708190+00:00",
  "tags": [
   "Patents",
   "Licensing",
@@ -12,15 +12,76 @@
  ],
  "items": [
   {
-   "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
-   "link": "https://ipwatchdog.com/2026/12/04/bites-barks-research-security-act-would-require-safeguards-for-federally-funded-ip-and-uspto-rfi-seek/",
-   "source": "IPWatchdog",
-   "snippet": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar…",
-   "date": "2026-12-04T19:15:31+00:00",
+   "title": "CIPET and IIT Jammu Sign MoU to Strengthen Collaboration in Research, Innovation and Skill Development",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aUjlUTmRKR3dTWEJJZHBXQ1F2ODVPVXJlUTNpNjJ4ZF94OGdMX1E0M2M1Zk5PSGdSUDR3Q1JwTXpGQ0MxU1Z6dW1maV80R1lTQmZGLVJXLUJiRkY5VjVDZUpxR3NTMEd6eGY4?oc=5",
+   "source": "www.pib.gov.in",
+   "snippet": "",
+   "date": "2026-12-05T07:04:00+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Hanoi promotes innovation ecosystem with HANOVATION",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRllGOTMwakJKRGkxdVhweHp2bnFmZlZaaGtQMWV1czR1eWlLSkR5M0dDS3BCbGFReE11UkpaaHMxZ0xpWTVVUWp6cUl6U3A3SzZ1cFFaLVhwZUtYdE5HOWdSclVuMEoxY3NIcDREbEJZUTZhNmU2ajJzY3JqSm9YMjNkVmlIT2trSDdYbHNac2FNVW8?oc=5",
+   "source": "Báo VietNamNet",
+   "snippet": "",
+   "date": "2026-12-04T22:29:00+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "IPR Petitioner Motive and Sanctions: Federal Circuit Protects a Meritorious Petition Filed for Money (VLSI v. OpenSky)",
+   "link": "https://patentlyo.com/patent/2026/12/ipr-petitioner-motive-and-sanctions-federal-circuit-protects-a-meritorious-petition-filed-for-money-vlsi-v-opensky.html",
+   "source": "Patently-O",
+   "snippet": "The Federal Circuit held that VLSI could not end the OpenSky and PQA IPRs over the petitioners' motives and affirmed cancellation of the claims behind its $2+ billion Intel verdict. Continue reading this post on…",
+   "date": "2026-12-04T22:02:47+00:00",
+   "tags": [
+    "Patents",
+    "Policy"
+   ]
+  },
+  {
+   "title": "WIPO: India Leads Its Income Group in Deep-Science Patents, but Startups File Later Than Global Peers",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLVRWN0xsbnFiNkthUVZsSUFxeEQ0WnNJblE5dFVLdkZlakd6MVFGLWx5ZlVjbm9nX0RlUDNwSDFERVk1SXFLOWJsbG43cHVnS09FdENTNTZiRUlmZ3Y1SmQ1UzdRQzE3WnlkU3F5T1VhQ0JKTGJlYmk5emxINTFVekR4OXFaV0ZLUDJIdWJyUXNyY2dnTXZ4QmRMeWVtWU5ZWGJZLVF2ODYxam1EZnB5ZlB3MUtNak53Y1g4Um5oWE1wSlp0Y0E?oc=5",
+   "source": "The Policy Edge",
+   "snippet": "",
+   "date": "2026-12-04T20:35:07+00:00",
    "tags": [
     "Patents",
     "Policy",
-    "Trademarks & Copyright"
+    "India"
+   ]
+  },
+  {
+   "title": "House Committee to Examine Intellectual Property Protection",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0k3ek10Rjc5OURYRFNwdndubnp5cDg0VFlrd3hkVEZ0TzhWSjY3d0Z5YlJxUlJ4VXI1bTJWbVdiM20wNGtvWGVXbElRUFRsckhsTi0xYTl3NHVyRExGOEp5SUVDLVo3LWtELU9LanBFaG5ROFNSUGFYVE9JMHZ5VzV5aUJDanNWcVYtMmVBSi1qRk9DbUJiWnZTSUJod3h1QmZhV3Jn?oc=5",
+   "source": "Wisevoter",
+   "snippet": "",
+   "date": "2026-12-04T19:40:00+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbFhZTWhjMXRBenN4TlJJWXpWYmNPZlo1RHN6MXhaWnpCTkg3NVY3SHQxR0twaXNMa3BJc1l2UlpnSUo3OXVtbEJPLXRBUWVfTUJUSm1DbnZjOUR2T2xEejhENHdkSy1sb2ZBa3hMWGtPTHprUDNZXy1fNXRSZEJMSUpkUWxWT3FDckY2RXU2SkFnMl9RTmg5OUpwclV5SzlGMTBEM0Q5bjRLdmd4MjAtY2VaakVFUDhSTEstenVFUHVZT2xVR3lMOFRfYkg1NVVXRVE?oc=5",
+   "source": "IPWatchdog",
+   "snippet": "",
+   "date": "2026-12-04T19:06:23+00:00",
+   "tags": [
+    "Patents"
+   ]
+  },
+  {
+   "title": "ANRF selects 10 research centres to boost multidisciplinary innovation",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTUxSakk5NF9mR1V2X25MY3dRVl9XZzI0QUgteFBqMkxwekI2VVVQSWEtT3dkUVd4TjFiOExOQy1ja09IX01oWWN2aUwyZkozZEtFc2hKeWJqMW4yTUxiemZBeExweW9kN19ZNlRYYU4tOFhfT1hCZ05hSjJWb25nVllmUmJBbjRFVElHeEt6VGZ1NXFMNWVfYnRxVVE?oc=5",
+   "source": "DD News",
+   "snippet": "",
+   "date": "2026-12-04T18:16:42+00:00",
+   "tags": [
+    "India"
    ]
   },
   {
@@ -41,18 +102,6 @@
    "date": "2026-12-04T16:30:00+00:00",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "WIPO: India Leads Its Income Group in Deep-Science Patents, but Startups File Later Than Global Peers",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLVRWN0xsbnFiNkthUVZsSUFxeEQ0WnNJblE5dFVLdkZlakd6MVFGLWx5ZlVjbm9nX0RlUDNwSDFERVk1SXFLOWJsbG43cHVnS09FdENTNTZiRUlmZ3Y1SmQ1UzdRQzE3WnlkU3F5T1VhQ0JKTGJlYmk5emxINTFVekR4OXFaV0ZLUDJIdWJyUXNyY2dnTXZ4QmRMeWVtWU5ZWGJZLVF2ODYxam1EZnB5ZlB3MUtNak53Y1g4Um5oWE1wSlp0Y0E?oc=5",
-   "source": "The Policy Edge",
-   "snippet": "",
-   "date": "2026-12-04T16:03:53+00:00",
-   "tags": [
-    "Patents",
-    "Policy",
-    "India"
    ]
   },
   {
@@ -168,16 +217,6 @@
    ]
   },
   {
-   "title": "Hanoi promotes innovation ecosystem with HANOVATION",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUNheHBCZmlRX01lNWZyU1RlcFo1LUFHaXphLVFLU1AyNGFaYVpZMVE0VzZYeWRLaXRYMmdMOTFuLTMtRGkteGlsUHZCTUprQkd6MlhsTVlENWxYeEgtRnlLYWxacEFuWHJFVkF2TTExV0xHMzVjWmlyTzJHY3hDWFZLYmxWN3J3Uk1xdlVpY0F4eU1oaE9B?oc=5",
-   "source": "Vietnam+ (VietnamPlus)",
-   "snippet": "",
-   "date": "2026-12-04T09:55:24+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
    "title": "From Financial Constraints to Research Excellence",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nd1RUM0pscDl6UjJqRzFqV3BMdjR3VmRReUxPTFJlUlphdDV3SFlsYnltX0s5d2JRaWtpeWY4eGFseUd4Y2hjN05Oamo3TjVMSld2bjRYcmU0QzMtZmNTMHA3VQ?oc=5",
    "source": "pib.gov.in",
@@ -204,6 +243,17 @@
    "snippet": "",
    "date": "2026-12-04T08:21:10+00:00",
    "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "BIRAC Commits INR 485.20 Cr to Five Biotech Firms Under India’s RDI Initiative",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ19EQ3pib080ODFROW44b0o0MG43TG9GLTVEODZFbE50bGtJWlJzMHRjTzZVb2N5b2tlRmE3bTFKUkNOQUZFX1VGWE5TRjNUVjNnc3F1c0tSUkVqVEtQNEVpWVdsQmd3VzBOT0VnSUgtbGJGbWZPQ3BOT0xMOXY5bU5HSXhZLXB0Rnd1bnJLSWJjUXJBOG5rUFdsUUpEUTVKczdrRGtIU0RpY1hSNTFkNmxn?oc=5",
+   "source": "Digital Health News",
+   "snippet": "",
+   "date": "2026-12-04T07:55:00+00:00",
+   "tags": [
+    "Tech Transfer",
     "India"
    ]
   },
@@ -281,6 +331,16 @@
    ]
   },
   {
+   "title": "From Financial Challenges to Global Research Opportunities",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnoyZUMtUTJaQlhwa2hKNjdCZ01PaTVsOXllUUFzdnlUaE82NVBVRVJUWXRUdzRkRlFObG91VXM4NWtpR2ctaDhWZ0hjY1JwaXlCYWlyRjlzem5ERThHYXJjYmtkYm4xdFJzMFpfU19TY09URVJTLVNDd3F4SXhUOA?oc=5",
+   "source": "pib.gov.in",
+   "snippet": "",
+   "date": "2026-12-04T03:43:00+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
    "title": "Samsung faces new eSIM patent lawsuit in Germany: Could Galaxy sales take a hit?",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmREaGw4TGtsRlEzc2hrWWdvVy1MUW1MX181WVFDdzk0X2JPYi1HRS1McWNfc1hwa0d1NUtCS3llUURDSHV5a2JzWWVheTJWUGFMZTV5V2JOc0J6Yko5Z0tmeDFqX3F6UHVjWlc4YUZRYmN6TXFiTTlRRWxlRjdBcThRS0VfS3lOY2hkRW5GaFF6akRjVjhSd3dIYVhaWW84a2Y1OHM3cW9SdzZJYUEwWHZGNnBqQ0nSAbwBQVVfeXFMUDNtdUtCRUhCTURsVTNhMW90NFZQNEZId3RoU09TblFiWklleFUtVWV3TEw3azlmOThqV1I0blNGWHhpSTZmd1haZUNiOWxvc1lSN1hja20xdU1rTDdRVzFydi15MUlFbURIeFAwSG14c1VCNDhMMTVKQjRUdlY3Q1RGMGowalBCM2lzZU9PTU5uSUNLMVhDOTc4UHB0dHFTQTZPQXo4QkR2SEItczA2MDB5Q2tOenBKVnMzV1M?oc=5",
    "source": "Sammy Fans",
@@ -340,6 +400,16 @@
    "tags": [
     "Patents",
     "Tech Transfer"
+   ]
+  },
+  {
+   "title": "Lopa kulture - Epo Mwali | MP3 Download",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSEZzQV84THRnTTJWbDY1a2V5TmllXzJ4c25SV0hwVTdvcWI4eUVNaG5IdDFCWmF5bFBkUEVXVkcxSmMzMnhwN2ttcGZBbTZSLUpKZEwyZ0w2dFFqdEEzaTJ3a2RLQQ?oc=5",
+   "source": "Voxtrendy",
+   "snippet": "",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "Patents"
    ]
   },
   {
@@ -439,10 +509,10 @@
   },
   {
    "title": "Five biotech startups secure Rs 485 crore funding under BIRAC initiative",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVh4YU5kV3BLeVBlVkR1NUdRMG5tWDl6TlZlOHNROXc4WHZ6VEdiSWRLRjBDSzhRdEVHSENiSXN0ckoyanlVZi1BSF80aS1IOHk2ZHZqdVpIMUVWS3NIQXczc2lVZXhFRkYyd1AyTmJheEoyUjI4OGloVWhoMmVidEZWTmdBQkJENFVtc1g4SzZrMzZjT05DZVN4VzJzS19fOWZHQ0ZDQnZFMWliY3ZLeXpxT3JyMXVUR2FrTUt30gHDAUFVX3lxTE1BWkpITmRBR0dzSzBERjlCQ2hKaWxDdUlDbGljQ3l4Z0VCTFh2ZXdRLWVBTTRuc2RFajQ0RmpYZkdPZmY3aVlLVWZKVE5SZTF6Unk4RkNuZW15bTg3aUZyc3RWTVJFSmtuT3hXUi13SnRBZTIxaW5iNWZ0ZlgyUGExX0t5ZDBGcDRfMkcyZU44X2ZJR0NyTFRMZVNSVVFocnFWNE42OHZJbnlTZkNDakpaSUFZbmZCTUFtdThCbGFLcGFfTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQVpKSE5kQUdHc0swREY5QkNoSmlsQ3VJQ2xpY0N5eGdFQkxYdmV3US1lQU00bnNkRWo0NEZqWGZHT2ZmN2lZS1VmSlROUmUxelJ5OEZDbmVteW04N2lGcnN0Vk1SRUprbk94V1Itd0p0QWUyMWluYjVmdGZYMlBhMV9LeWQwRnA0XzJHMmVOOF9mSUdDckxUTGVTUlVRaHJxVjRONjh2SW55U2ZDQ2pKWklBWW5mQk1BbXU4QmxhS3BhX03SAcMBQVVfeXFMTUFaSkhOZEFHR3NLMERGOUJDaEppbEN1SUNsaWNDeXhnRUJMWHZld1EtZUFNNG5zZEVqNDRGalhmR09mZjdpWUtVZkpUTlJlMXpSeThGQ25lbXltODdpRnJzdFZNUkVKa25PeFdSLXdKdEFlMjFpbmI1ZnRmWDJQYTFfS3lkMEZwNF8yRzJlTjhfZklHQ3JMVExlU1JVUWhycVY0TjY4dklueVNmQ0NqSlpJQVluZkJNQW11OEJsYUtwYV9N?oc=5",
    "source": "Lokmat Times",
    "snippet": "",
-   "date": "2026-12-03T18:11:15+00:00",
+   "date": "2026-12-03T18:12:34+00:00",
    "tags": [
     "Tech Transfer",
     "India"
@@ -598,6 +668,17 @@
    "source": "Social News XYZ",
    "snippet": "",
    "date": "2026-12-03T14:21:02+00:00",
+   "tags": [
+    "Tech Transfer",
+    "India"
+   ]
+  },
+  {
+   "title": "Sea6 Energy, 4basecare Lead Five Biotech Companies In ₹485.2 Crore BIRAC-RDI Funding",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlRVa09mZndyQVhvdU5xZ3F5M2liX1dMak8zWHM3aTU1SEVpSFZ1UUpfN2tneDJHNWJHdkRxZllrc01RRk9WMVNnQmtKN0RrbVBfUUQ2c1F4WkxmY082RG9hbjlnSzZEWVhtZEpNZTRQLWE4VEpJWUZ6SDBFaWRXY3dVeTNKSFp4Nm9yZFJPWlppZw?oc=5",
+   "source": "Sahyadri Startups",
+   "snippet": "",
+   "date": "2026-12-03T14:12:51+00:00",
    "tags": [
     "Tech Transfer",
     "India"
@@ -1031,6 +1112,16 @@
    ]
   },
   {
+   "title": "MARK IP Expands Global IP Licensing Business Through International Strategic Partnerships",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcEJUb2JDZXMzT2N3ZkxtVXpHN1FHLW9aTFZ2SDNrT1E1SlNZTElZNWpOUDAtd2hzVGFGSThoU1NZZjJUNFRDMlVXbWVVTEI0b0lQNlBKZHE5Y191Sk5VYU9DMTZTUDdVSGVlbVFpU01UbzctLWxrUkE4b0p0VzVmbjhMLTlsSFlkZjhsNnVYVks4UHVwUkNhNVlrS212NDJiNVdHcjFpZ0ZHOFNfcTVDaVdBc3p1Rklac29yR2huT3NMSUxlV2hwTVZKU1VCNVdwNHQ4VFB0YTRXT0ItZFhn?oc=5",
+   "source": "The Northwest Florida Daily News",
+   "snippet": "",
+   "date": "2026-12-02T16:38:47+00:00",
+   "tags": [
+    "Licensing"
+   ]
+  },
+  {
    "title": "Modernization With A Login: What The USPTO's Latest Changes Mean For Life Sciences Innovators",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSzY5TFpPZlpETjFQcjh1aThEYXlpRVp1eVQ1MUZ5aUMzSTh4cWo2cU56LXZDZzlPbXBwUy1zX2QyVU5xQ0JzWm50VEdqUXBJU1dTdzY4SWktVDZlTi1TdVhrbVFTSUx2UThScUk3WmthX3VIOXl6a1V1a2ZEWXZzd0ozaS1fZzBadjVuQzQwYUpSOF92amtBTTJkUllWWlFOSkpSanFzZzRFSXNxaVdiemhnUksxeHlXXzltYW5JX2NHb2ZqU05sNkRKX1BTWVNkUTFzNE9wUzZXNFJSN2ktQzV6OFN4bjFCSmRXTHhjZkhUV2hkUnhMYg?oc=5",
    "source": "Legal 500",
@@ -1050,16 +1141,6 @@
     "Patents",
     "Licensing",
     "Policy"
-   ]
-  },
-  {
-   "title": "India AI Mission and National Cancer Grid launch CATCH 2.0 to accelerate AI-based innovation in cancer care",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdVVldXprY29POVZiRXBFS2Exc2NKVnVybkJhTHoweUJhOVIteUpUVHFyU29XdTEwZVZfSWxwSHNQOWNRMU9sWUh5bU9JMEw0VFNuS0NDQS13RkpVb21KQzMySzJoYmZKcDVqTVVWVTMyWHI5SGRpZXhhMzFaM2VmcFd0RWZsUy1Ccmh5RWYtOVFUVm1udzl2UHg1ZDF5emdkNnRsWDFzb3NHaU8zLU9YSWZ2S0VmdmU1cG8zb3QwSzZtNFBUV0dCU2ZBQ2FtVC03OFpwRklBWEJDT05zOFhOcDhQbHNlY2lOYjBGdTFPS2k?oc=5",
-   "source": "BioSpectrum India",
-   "snippet": "",
-   "date": "2026-12-02T16:08:35+00:00",
-   "tags": [
-    "India"
    ]
   },
   {
@@ -1470,6 +1551,16 @@
    ]
   },
   {
+   "title": "CSIR-IIIM Marks 86th Foundation Day, Showcases Research Progress And Scientific Legacy",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlVtR1NWbHk3eHNZVGJhX3FzV3pFSnlCYTRYbzhhVUxJTy0yN1o2bEFOZ2hpc3V4UTRucFFyT2cyR0I4MkZSOWt5ZmNXTUg1emlSZC1fbk85dTl6Z0NkUVhaS01kTWpzTXVHOHhLQUlBNlhfNUdVSGJITWQ1MTE3Z0xCdmlvWGpxOURLWGRiMXpHOGt3cjNQN21Nekgxa3FvWWtDUmtWbU9nY0Fjd3ZUSTFlTjNnMk9JX2RIUtIBvAFBVV95cUxQTlVtR1NWbHk3eHNZVGJhX3FzV3pFSnlCYTRYbzhhVUxJTy0yN1o2bEFOZ2hpc3V4UTRucFFyT2cyR0I4MkZSOWt5ZmNXTUg1emlSZC1fbk85dTl6Z0NkUVhaS01kTWpzTXVHOHhLQUlBNlhfNUdVSGJITWQ1MTE3Z0xCdmlvWGpxOURLWGRiMXpHOGt3cjNQN21Nekgxa3FvWWtDUmtWbU9nY0Fjd3ZUSTFlTjNnMk9JX2RIUg?oc=5",
+   "source": "Daily Excelsior",
+   "snippet": "",
+   "date": "2026-12-02T05:08:36+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
    "title": "Fake ITV casino sites remain active despite WIPO ruling",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTZ4d1U0VldMR1Y0VG9iSEpRN3g4YWtHbDNsbVoxN1hEeFlWZzRwY3FKY3pTQzQ4V0F0MG5TTGE5elpFbUFUWFpfcnJzNTVqS1NRY3lFOHJaY2FKVmxvQlFVTWgtNkNoNDhoRlVrblFVbGZvcVpPN2J6TEplMjdHT0l5bw?oc=5",
    "source": "NEXT.io",
@@ -1491,16 +1582,6 @@
    ]
   },
   {
-   "title": "CSIR-IIIM Marks 86th Foundation Day, Showcases Research Progress And Scientific Legacy",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2FPaFZ0aGdLNHZBeC1UalZWYV9lRlFZRVBTdFpPWUlRNkMwNGVTY0p4TTFFdDI0THp6NC1pSWdVY3RIa0s1V0xaNTlMZXdVcmRVQWp2NGR3UzNYaGRoZ213VFBScFVUS0ExX1RTTkFQOWh3aWdRYlhZSkhqU0dNVWdWMEZCWE1zUHhCT1VwMldGQkVvVk0xdkNYZC1BR2dSdmYtVVBkZkhPREczdFVDbFNrWnZkYTFS0gG8AUFVX3lxTFBOVW1HU1ZseTd4c1lUYmFfcXNXekVKeUJhNFhvOGFVTElPLTI3WjZsQU5naGlzdXhRNG5wUXJPZzJHQjgyRlI5a3lmY1dNSDV6aVJkLV9uTzl1OXpnQ2RRWFpLTWRNanNNdUc4eEtBSUE2WF81R1VIYkhNZDUxMTdnTEJ2aW9YanE5REtYZGIxekc4a3dyM1A3bU16SDFrcW9Za0NSa1ZtT2djQWN3dlRJMWVOM2cyT0lfZEhS?oc=5",
-   "source": "Daily Excelsior",
-   "snippet": "",
-   "date": "2026-12-02T01:05:39+00:00",
-   "tags": [
-    "India"
-   ]
-  },
-  {
    "title": "Japanese firms urged to expand technology transfer and strategic investments",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTktYTVY3LXphLXk5M2VjanBFc0VwZ2lydTZNd2gyUkR3R2RPNWJfLWlHM0JtU0xXbW1FZGpUUEUtZHNhTnkzODg4ak40NW9Na25CWVh4S19NT2dQN0liSDFXN3gwdGc0X3RqYk9hdVUtLVhjTXFJYkJNZTJwZFRKMmoxbWxaMUtuVlJERnhkNjlCRHFfM3Q4Q1U0RFU5bWltSkh0Qkl0TQ?oc=5",
    "source": "Vietnam Economic Times",
@@ -1514,16 +1595,6 @@
    "title": "Legora partners with Juristat to ground patent prosecution in the USPTO record",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Zck8wdzBLV1RmaVJlN1F1dWpyWHp2cU0yZkZ0V0pxT1BVOVRBX0NyeWh3YlA3d3RyUXBIWEVUSi1nYWNlNzdSbEtmQi11eWF0V3Bld29kdFNyeGNDVlQ1cndod0NtcDJj?oc=5",
    "source": "Legora",
-   "snippet": "",
-   "date": "2026-12-02T00:00:00+00:00",
-   "tags": [
-    "Patents"
-   ]
-  },
-  {
-   "title": "Lopa kulture - Epo Mwali | MP3 Download",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSEZzQV84THRnTTJWbDY1a2V5TmllXzJ4c25SV0hwVTdvcWI4eUVNaG5IdDFCWmF5bFBkUEVXVkcxSmMzMnhwN2ttcGZBbTZSLUpKZEwyZ0w2dFFqdEEzaTJ3a2RLQQ?oc=5",
-   "source": "Voxtrendy",
    "snippet": "",
    "date": "2026-12-02T00:00:00+00:00",
    "tags": [
@@ -1707,16 +1778,6 @@
    ]
   },
   {
-   "title": "From Financial Challenges to Global Research Opportunities",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZaTZtZGNOZjBxelM0UUZJZkU2ejgwTTBEY0c2NUFjQWh3NjhiMG14WklWbFNKZHNUblpsaHl2LUx5WFBUSjZhNlJ6UjZqUXpGV0J5SFRxNkVIc25rUEZUa25DT1d6X2xjWmZRSUtnNlJyei1kMEM0S3N1bU9jVlE?oc=5",
-   "source": "pib.gov.in",
-   "snippet": "",
-   "date": "2026-12-01T15:08:00+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
    "title": "The Department for Promotion of Industry and Internal Trade (DPIIT) has reconstituted the National Startup Advisory Council (NSAC), nominating 29 non-official members, including OYO founder Ritesh Agarwal, Lenskart CEO Peyush Bansal and Zoho founder",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFaFMtbEZyUXZfUDFlQ0pqRXJzaWdMNFdYS2tqbjM1Ni1XVHZHNXdwYUlncXhuZ1dOZDU5bzR1N1RfdDNETTZaNzJya0VlaU9KdkE?oc=5",
    "source": "Instagram",
@@ -1758,7 +1819,7 @@
   },
   {
    "title": "IN-SPACe partners with BISAG-N to promote space and geospatial innovation",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVTZuV3RtNmpYZ2JVMWg3QS16Ql83QUJMbXJISGYweF9ybUdjdXpIeFNzaGVhbjNfRE45bFlHbVJtQXYzM1c3V1Fhb3FOSlNtRzcyTGh3UF9FeXduTFJpZzBLZGZQWm14dy1la2ZmVXFpZFVhQVZrRmNLeV9QeXRtQmFWQ1ZKSTJrNWt6Q1hCYjRGQlFUT1NIaWRjU0VTZkRfdy1yWVVrVldrUVBDb3BJcVlmX0ZWN2l2V0x5UHktUjRQZ1ZmRHJfWUNpTnZwRDA0eUt4RkNhUnN6LU9RcmfSAd4BQVVfeXFMTVU2bld0bTZqWGdiVTFoN0EtekJfN0FCTG1ySEhmMHhfcm1HY3V6SHhTc2hlYW4zX0ROOWxZR21SbUF2MzNXN1dRYW9xTkpTbUc3Mkxod1BfRXl3bkxSaWcwS2RmUFpteHctZWtmZlVxaWRVYUFWa0ZjS3lfUHl0bUJhVkNWSkkyazVrekNYQmI0RkJRVE9TSGlkY1NFU2ZEX3ctcllVa1ZXa1FQQ29wSXFZZl9GVjdpdldMeVB5LVI0UGdWZkRyX1lDaU52cEQwNHlLeEZDYVJzei1PUXJn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcmV2XzR1UVN2ZVlkb29jUlBDUkVDLTluR1J2cEN4dV81eHdBWklzaXQ4ekw4SUxLa0dGSV9VN0tlTVJBQmsybWdYVmJWTnNBTmIxa08tRzFnN2hLTXBEQW5aX3R3NGF0YzB4WVB5Y3l6UmlDai1SNkNteGhPeTBlZkdocHB1a1FmU0htSWJHai1MRGk4VnlOV0xXUVRYc3JySWVHdXJ2VnlDMGloTFprNmgxeDZ2aXhtWllabktOczNYZjducnN3aTc3cEdZQWZHT3FUdzQzTS3SAd4BQVVfeXFMTVU2bld0bTZqWGdiVTFoN0EtekJfN0FCTG1ySEhmMHhfcm1HY3V6SHhTc2hlYW4zX0ROOWxZR21SbUF2MzNXN1dRYW9xTkpTbUc3Mkxod1BfRXl3bkxSaWcwS2RmUFpteHctZWtmZlVxaWRVYUFWa0ZjS3lfUHl0bUJhVkNWSkkyazVrekNYQmI0RkJRVE9TSGlkY1NFU2ZEX3ctcllVa1ZXa1FQQ29wSXFZZl9GVjdpdldMeVB5LVI0UGdWZkRyX1lDaU52cEQwNHlLeEZDYVJzei1PUXJn?oc=5",
    "source": "Business Standard",
    "snippet": "",
    "date": "2026-12-01T12:58:42+00:00",
@@ -1850,8 +1911,18 @@
    ]
   },
   {
+   "title": "PBL Technology extends specialist life science commercialisation expertise to maximise the value of research discoveries",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVU85OTl3dkJUQzNvUzJTcktFcXZPdVVxcGFPY0dvZGNyeTdRUWdxVTRuZnRPQ3hHR3N4SkxSMDFRNlpFVUVNU213WEEzWWltc0ItV1BzaUpmb18yLUNXckpub0xWWG1QTEQ0cS1sYU96X1ZjUnBXSVBncGJhZ3ZFODNHSm5GSzYtLTUzZmE2VkZtNl9wQnBMb3ZQNGJfeDFTX1E4eWcyX0pjZkR4S0lrcmM4YVBDZFRGd3RGNDdNQ2RzcFRyazA4Wg?oc=5",
+   "source": "Cambridge Network",
+   "snippet": "",
+   "date": "2026-12-01T10:44:46+00:00",
+   "tags": [
+    "Tech Transfer"
+   ]
+  },
+  {
    "title": "RARI Patna Organises ‘CCRAS Abhyudaya Darshan 2026’ to Showcase Ayurvedic Research",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92RXNIQV84QnFYT09sVEtZY2IzM2taQjJCeUZjOXZ0Z215WVFTb3M5WVNtaHdQX0lYR1hHam5aaWpRWlVuX0lDRm0xbHFfWWZVRDF2RkFHeTc3ZDRHNGppUUJWWUp3Q09G?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zQl94T2E1QXBZUVBtRERXbkU3Wk5FV2V5RFdLVjROeWZORHR5QUhwR2l2TUJUTFkzQWxIRTk5LTNCUkxoVHJPbF9PWjdPS0xzUUJGelRLajJsbjJjX042NHRQVUNWUTJ1SThr?oc=5",
    "source": "www.pib.gov.in",
    "snippet": "",
    "date": "2026-12-01T10:43:00+00:00",
@@ -1940,6 +2011,16 @@
    ]
   },
   {
+   "title": "India AI Mission and National Cancer Grid launch CATCH 2.0 to accelerate AI-based innovation in cancer care",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ra01EaGJETndGeTRtSWlTWTFZMGswZ0RSNWtDN085Wl9DNFg1eGZ2UDBDYmhsTWNqVGdlX3JzY2ctMEFFS1pkbTFSSFNZVFZQUDBEb2NVTFNXRWRVeTF3c3dVak4yellpMlZTb1VURmtxUQ?oc=5",
+   "source": "BioSpectrum India",
+   "snippet": "",
+   "date": "2026-12-01T08:00:00+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
    "title": "Technology transfer, economic espionage and export controls: Practical compliance lessons for Canadian businesses",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVzYtdmpRTEkzTjV4WmZtakZ4V0dDempjYnZNeERrUVg0OU1UMllwd1dldWtNYjdKSzltb1p3MEhyRWtzejlBd2xVQkNQT0pNaWhVNHVKWE5LX0M1XzJEaFV4Q3hCa3ZlMGRscmdxQkd3aU1FZThUYkZBTnFZR01mLVhHZDRLbVpLQzJWbVc1UkRKN3dlZ29Yc1ZEX0N6ckdTUEFWcGpYWlMwdTBKQWp5ODBKMUg3YVVzSlhiVkJ2QW5jb0U1NEE?oc=5",
    "source": "Borden Ladner Gervais LLP (BLG)",
@@ -1990,16 +2071,6 @@
    ]
   },
   {
-   "title": "\"Copyright in China 2026\" exhibition opens in Geneva",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xRkZrS3YtNHM1WDg3UWVUZ3J1ZERYNk9aVklzS0VFT0p5LW03eTJxMl9jVGdXT0tmS194bklNZHRrY1hOSmNoMG5PemhoNWREa1NGOEJvdmNnS1hlUzc4T2JBaEc?oc=5",
-   "source": "People's Daily Online",
-   "snippet": "",
-   "date": "2026-12-01T07:26:00+00:00",
-   "tags": [
-    "Trademarks & Copyright"
-   ]
-  },
-  {
    "title": "Viet Nam, Japan step up cooperation in core technology transfer",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVnMtR0hORUhyQmZ0a2VaTzN0bE5yODNERTZVQ3RIRm13b0ZaeXFBSzdLVlBxWVpZUE1jUFJWSFQxQTJJR1RqTVphZVlKQ3BKSDNoNGNPUm9TSjFWeTNxVG44T2J3Sy1vbS1WOV9kOFJHS0w1RlVTelVQZHozbkFPcUVTbWFfY0VqXzlMSjZ2MWxydlRHZUtNMDd0b0NnODdBS3JMYkZkM3l0U0hGRVY2Wg?oc=5",
    "source": "en.baochinhphu.vn",
@@ -2027,6 +2098,16 @@
    "date": "2026-12-01T06:31:23+00:00",
    "tags": [
     "India"
+   ]
+  },
+  {
+   "title": "\"Copyright in China 2026\" exhibition opens in Geneva",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TankwY0ZZVWUwQ3Mxbzd0T3ZMWkVtcERmeGpfZmlTWnNfdEVaV2tLNU5sWGJRd2FmWUszOHlyNWV1QkZsVnlfamxmWEQ0VFhmX255aWs1V2JUTkpudm9mZXZn?oc=5",
+   "source": "Global Times",
+   "snippet": "",
+   "date": "2026-12-01T06:11:00+00:00",
+   "tags": [
+    "Trademarks & Copyright"
    ]
   },
   {
@@ -5099,89 +5180,6 @@
    "date": "2026-11-24T10:15:56+00:00",
    "tags": [
     "Patents"
-   ]
-  },
-  {
-   "title": "Mozambique: Government and China's Wanbao strengthen cooperation on rice cultivation technology transfer",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObTMtLWE2NUxfS3hER2pjLU8yNnZqQ2NpekxhaTQ5UUhFbDdqYkNXZ3NmQ056ZnY0LUhRZHVBRmhXRWVCSFV5RVhsaERqNEpCMUpFRDNrMFpMVjRDSUVPcnVaZV8zdmx6V3N1TjBfRVplRmpfaUpmOEVrakd5UkUzTzhHSXRlNVRxb0ljYTBhc2JlczZ0M0hzRHFLdVprVFM5RXlHa2s4MjZSVlZtcndIcUp0djNqN2U4aFloR29aUFR0eGJNN2ItTU1NWFM4M0tXc0tJ?oc=5",
-   "source": "Club of Mozambique",
-   "snippet": "",
-   "date": "2026-11-24T10:07:10+00:00",
-   "tags": [
-    "Tech Transfer",
-    "Policy"
-   ]
-  },
-  {
-   "title": "Egyptian-French workshop to boost technology transfer, link scientific research with industry",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbHRtU1RIbU9obzNYYXVDNjZVUFhuclkwX0tDN0N6ZW9zRHUzLW1nVHZHOEVmSDh0YUtUVVBENE9udWZMRDNsNFVGc20taXBUMWFhUjhCTmpENTNMQ3paZnBDdkxGT1A0QjBWTmVDWHlGQkIzd1pVTk5fQlh2LVJXSkJQUFowdXdVM21vOFd2a2I4Ynp0RGxEMzQ3TnRIbUdQTVVWTTFSdlFCa1BwUVp0NWdaUTRKZTQ1bmNMLXdaRnhoc2sxazF2eFo3LURrQQ?oc=5",
-   "source": "الهيئة العامة للاستعلامات",
-   "snippet": "",
-   "date": "2026-11-24T10:04:55+00:00",
-   "tags": [
-    "Tech Transfer"
-   ]
-  },
-  {
-   "title": "Bolar Goes to Tender: The Hospital Clause That Decides Patent Infringement Before Expiry",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdjcxN2NpSUJmZGR2OFc4UVNZVVBjUnNSWFZBT0RyMnNHeGtiZURDZWdwMzYyaFhTc0NNWnFIN04zVXhTS0JPcWJldVNZMU1lU09ySGhSQVlnZGkyTHhaalBTQ3Y0QUxRekFOWFNwQXpvdFc5ZTYzMGhKVHdnaktFWVd4NVdYNlRQMHByWFQxY3JjUWFPbV9aejZFRmNONDQyUmVIMl9OMFFlTmMtR3lXdTg4SmpEdU84VG5lZ0tfSzBKbWtTM0c3ajNjbktKcm5iT2tz?oc=5",
-   "source": "Wolters Kluwer",
-   "snippet": "",
-   "date": "2026-11-24T09:57:12+00:00",
-   "tags": [
-    "Patents"
-   ]
-  },
-  {
-   "title": "Hanoi University of Science and Technology seeks ways to put research into practice.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeHJYV3FQVU1XX1lXWlR4NExRNVdSaEdNU1hiejYzZDdULTVEYkxrYktNalZRTHNGcFZNamZ1SUtiUUtCM05hc29Cb2VOaFhQU2RnUk1MMUpMZElCbXZRLWVKbXNMMjRTRU42aGJtQkUwZjNnM0xDcTY5b3hsc2w5c3d4R28wa2lneGdVRjNsWE50QzA?oc=5",
-   "source": "Vietnam.vn",
-   "snippet": "",
-   "date": "2026-11-24T09:05:28+00:00",
-   "tags": [
-    "Tech Transfer"
-   ]
-  },
-  {
-   "title": "India Evaluates Japanese Upgraded Mogami-Class Stealth Frigates Domestic Production Offer With Technology Transfer",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMVVLSWRiZm9FSDlTTkNtck9SV1RDT2pvMktsazJUUWJJNURhS1paaHl2b21oWFlWUlAzeEtNYlVHeHdlM2Y0dWROZFh3NEtPMkhBR0xqYnFFV21vVkVwOWJBTUVzZzlCcWZCeFN0VTZPQXoxc2tNczg0b2tYTGdJdG92RlJ4cE1DZVBEUGxqbE14ZFduSGlpM0ZSV3FwX3FvTUp3R01IQThMeGE1UndfX1M3dFBTN2IxZVhpQTY0Vm92dUk3ZVZtUnNoWC1FcmlFNXV1Umd1dE9IeW1FeVV6eExR?oc=5",
-   "source": "Defence.in",
-   "snippet": "",
-   "date": "2026-11-24T08:19:27+00:00",
-   "tags": [
-    "Tech Transfer",
-    "India"
-   ]
-  },
-  {
-   "title": "CPHI India 2026 opens in Delhi, showcasing innovations across pharmaceutical ingredients and formulations",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM0Q3X1JhWG0zeVM2REZTcktZT2prWnlRVWFFNzN4SndoTDhTVFZPRDFNeGh5VDVXX3JicENIMC1OcUZWQWtZRGJxbXBIb2ZOSkh5Z1VtUFNGU2FlTlJoNERUSDAwb1FDSGtkM0FIcXlJenJTZVVnYlBHU0ZJMlNFWmd3TVRWRkpsS0NoMTdIVWVuc1N5cTBwQWdJeWxhTk5UdndVMzZDX09FVnJWaElGNkdrejNtVnI5cWJLYnk5MDFxLTZrdDJTTkR6WW1HT00wZV9IdTBGWUVFemlYc0ozcnBYVWNqNXc?oc=5",
-   "source": "BioSpectrum India",
-   "snippet": "",
-   "date": "2026-11-24T08:00:00+00:00",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "After The Blue Wave: How Patent Policy Could Change",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ2J6V0xzY0VDYmFEeE5uMGhvYUNiVjNiSGNyZmJvTk5QRzlBTzJPMU1VWUxIN1dMZXFnV1lUUEpEMjZiR1M1QTNzM3otNnNMSFN4c3hxTk9tX3NHTFliU2hyRXpEYjUySDI3QkNuQ3JrSXZrZEVIUF94X1g4ZmtWeFpFNXVwWlA3RW8yZ2t3OFJianNSTTZHaTNBWjYyeEhsRVgzQnVDOFVuWnYzU0k1VWMzNUVpeUpOYUEzMWVXbXJPQQ?oc=5",
-   "source": "Legal 500",
-   "snippet": "",
-   "date": "2026-11-24T08:00:00+00:00",
-   "tags": [
-    "Patents",
-    "Policy"
-   ]
-  },
-  {
-   "title": "Korea Institute of Intellectual Property Visits CODA for Exchange of Views",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5Y0dFYmxMdXB4REVxRHNmQ3ZtOUNiVXNOUm5oM055WUVocl9BcnZuTlM4c25kMTNYQmJDbkdRTTBRc2pjOHc?oc=5",
-   "source": "一般社団法人コンテンツ海外流通促進機構",
-   "snippet": "",
-   "date": "2026-11-24T08:00:00+00:00",
-   "tags": [
-    "General"
    ]
   }
  ]
