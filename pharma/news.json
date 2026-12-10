@@ -1,7 +1,7 @@
 {
  "title": "Pharma & Biotech Pulse",
  "tagline": "Auto-updated news on drug patents, licensing deals, biosimilars, regulation and biotech innovation",
- "updated": "2026-12-09T11:31:14.317946+00:00",
+ "updated": "2026-12-10T03:09:55.615515+00:00",
  "tags": [
   "Patents",
   "Licensing & Deals",
@@ -12,24 +12,306 @@
  ],
  "items": [
   {
-   "title": "Waters gets US FDA 510(k) clearance for BD BACTEC Peds Plus/F Culture Vials",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wMmxNRmRYVnNoQjNPeFBQZUQwMG54RVdyR0NodHRyeHN1T0hRNHMzTWlWcG1RbTNQZDktYXl3MzVORVJWUHRlVlRmOUd0S1c1ZENnbUh6ZmVkS0dwdTE4c3BNMThpejhtOW5B?oc=5",
+   "title": "India must invest in manufacturing technologies & capture a greater share of global pharma innovation: Neha Thakore",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTWRkUWZmVTV2MWw5WWJMZTFlelRDeUhuNzJRSTJBMk9WV1dXWFBtV2FISENlcTl5bk9nVnVaMXFGRjZZSzAwSl9zRUx2aWtiSUFPbGZSMG5HMi16Z2d5Nl82OHc5RDBpMEE4?oc=5",
    "source": "Pharmabiz.com",
    "snippet": "",
-   "date": "2026-12-09T10:20:01+00:00",
+   "date": "2026-12-10T02:30:47+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "CDSCO asks Uttarakhand SLA to cancel product permission of diabetes drug after manufacturer surrenders MA",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53UVdLQVNHNkZVaWwzRWNNVDU5YUtpQWdVVXQ3RW02bDVFRFg1MjdaY3lfeVlpRU1oaFlOakFQa0ZOQ01OeWZqcjJHZzJydVQtajczMExrb1FNSk5VcVUtRE5fTU1ycHkwRUhB?oc=5",
+   "source": "Pharmabiz.com",
+   "snippet": "",
+   "date": "2026-12-10T02:30:47+00:00",
+   "tags": [
+    "Regulatory",
+    "India"
+   ]
+  },
+  {
+   "title": "FDA Approves Venglustat for Neurological Symptoms of Type 3 Gaucher",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUG9JT2s1SEFmOWUyTzFDM05IczRKdmNpRm1VR1lVR2Y1U0xrVnVLR3Vlb0dKRVAwRWVOd2NMMnBCTTNKWW5TODVnZEV5MzBOM25jbS1KUjlNUl9YdGNmek91OHVzQW4xZkFuVVVQbkd4OXE1M3lvaGVrc1IzS21ja19RUXdDeUU1dEpBUlg4Ul8xR2FVVGlaXw?oc=5",
+   "source": "AJMC",
+   "snippet": "",
+   "date": "2026-12-09T23:48:34+00:00",
    "tags": [
     "Regulatory"
    ]
   },
   {
-   "title": "\"India can create globally relevant biotechnology companies by solving its own healthcare challenges\"",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUUpJeHdNeUhldE1fN1RyUEM4b21qSS02SEh5TktPbUVOSlBoMnRCWVQ3aTB1WHBfQk82MHpiNUx2bHd6SGJYSjZYLXNVa2d1LXhub1h6S0dGX3p3LVFxQjFhTHhnbG9FajZIdy1WZUI5RWVwTzk5ZEUtOHhHa2JscTE4bklSV1A1bk1tUVE2VHQyUlNXaFdCQVkteEZULTZQYTVqdzdySF9zck5xVmtKelZFaHdabzR0VXNQVjBZUFVnbUlSSi1BSmF6TDJoM3JqREtBV0Jic3IyNzdhMHhZX1dfWlI3c3Fpb29rRmtR?oc=5",
+   "title": "Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses",
+   "link": "https://www.genengnews.com/topics/infectious-diseases/mosaic-nanoparticle-vaccine-shows-broad-protection-against-sars-cov-2-and-related-viruses/",
+   "source": "GEN",
+   "snippet": "A phylogeny-guided mosaic nanoparticle vaccine generated broad antibody responses against SARS-CoV-2 variants and related sarbecoviruses in animal models. The post Mosaic Nanoparticle Vaccine Shows Broad Protection…",
+   "date": "2026-12-09T19:02:34+00:00",
+   "tags": [
+    "Biotech"
+   ]
+  },
+  {
+   "title": "Anti-HIV Antibody Delivered by AAV Prevents Rebound of Simian HIV in Newborn Macaques",
+   "link": "https://www.genengnews.com/topics/drug-discovery/anti-hiv-antibody-delivered-by-aav-prevents-rebound-of-simian-hiv-in-newborn-macaques/",
+   "source": "GEN",
+   "snippet": "A single dose of new antibody regimen for HIV, delivered via adeno-associated virus, prevented rebound of SIV in newborn macaques, pointing to a potential approach to addressing gaps in care for children living with…",
+   "date": "2026-12-09T19:00:30+00:00",
+   "tags": [
+    "Biotech"
+   ]
+  },
+  {
+   "title": "Axiota receives FDA approval for Multimin Selenium Free",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeFFoMGtlWGFRb2lGOEZibC1OYXhrVE5QakhTclNnLW5KUEdnOUZqTjJSUlJ1SUhja1pqYzFzRWpQWFE1cXJETGhhbl90Q1p3WnZ2dFVOZDRlMVo5Q3RDbko2MWFuSXZQbEV4NE9ZeFBpVE10YXprSHNITGg0bzNiWGdoVzFvTWczZlJpczRmbTFqZXAxVUZGYl9RaC1tMzJKZGoyeXV3?oc=5",
+   "source": "Feedstuffs",
+   "snippet": "",
+   "date": "2026-12-09T18:58:47+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
+   "title": "Measuring What Matters in Viral Vector Production",
+   "link": "https://www.genengnews.com/resources/ebooks/measuring-what-matters-in-viral-vector-production/",
+   "source": "GEN",
+   "snippet": "This eBook explores several areas where robust standards, reference materials, and analytical approaches can help address critical challenges in cell and gene therapy development and manufacturing. The post Measuring…",
+   "date": "2026-12-09T18:55:38+00:00",
+   "tags": [
+    "Biosimilars & Generics",
+    "Biotech"
+   ]
+  },
+  {
+   "title": "Anti-neoplastic drug sales decline 10.8% in November; unit growth slips to 1.3%",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1M4Wm9ERlBuLWlVd1F2akdCTEw1b1J6Q0wzZUh5VTFGSTZYNThkXzZpbVhMVEdXMlkyZ3dLc1lVV0VsVXdRaXFvN3FYOGRnaEFwNzZTNmFyLWo4amdGaVN5eF9lR0UyV0F0WjVIcllGeUR0Y3JwbXBsbGtLMldRQU96X2I0bGdPbUFKSlkwanZXUEJUSXMwS1gyVEVSUDdja2VzQXBnSGQ5WFB3WVRiTDlxQTQwTFQwVjczUDF5NVlzbERtX0xZ?oc=5",
    "source": "BioSpectrum India",
    "snippet": "",
-   "date": "2026-12-09T09:23:26+00:00",
+   "date": "2026-12-09T17:56:14+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Semaglutide injectable sales decline in November as generics see sharper correction",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONzA1Nkl2SE5VcFc5R1JDMUhMT2NlN3NxampCTjhWZ2FSRlVIM29VZlVYQjd3MUttVXlMejNVME9DSEFLdm1yVUMzSEpGNFdTMVZSQzRCcW14aGtsajRSTnZORURpMERSYjNoSnRkeGtzNDhxM2FhQUVMZnlSc3JuS0hTQTNpWUhOU2t4NmczT1lRYUVMUkd5eVNxUV8ya2FGWlJrQkJJNmRzY2t3TXNueDNXblVZSnNnOG5FcWZxZXlMQk41TFRYS2xsMHc2UWZh?oc=5",
+   "source": "BioSpectrum India",
+   "snippet": "",
+   "date": "2026-12-09T17:56:13+00:00",
+   "tags": [
+    "Biosimilars & Generics"
+   ]
+  },
+  {
+   "title": "Oncology drug consumption declines in Nov 2026 as key molecules see volume contraction",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVXRrOWhkTFRQejdmYUkxTWU0RlhpZGhSZDBhNEt6ZElFdm1BRk43dTJEazY3bk9PQTFyRnAtYTU2cGhPYWE2cUtLRHl0WnllcXVqN2hMVWRmZmFlRjE4VVdyVy05N3hlQ1FRQzVia24zUkpnY2kzbFZUeHQ3TlpnUzliTkJZeTd4bkNFMHlubkk3YnBUWFIzWkZjYWhvR1JQczY0enZKZG54NzhaRlprelZfQ3FOVHQwd3JMZEVEdlV1MmpzRW1na19QY3JfMEdvQndKNg?oc=5",
+   "source": "BioSpectrum India",
+   "snippet": "",
+   "date": "2026-12-09T17:48:45+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "U.K. Launches Regulatory Support Service for Biomanufacturing Tech Developers",
+   "link": "https://www.genengnews.com/topics/bioprocessing/growing-apart-culture-based-sterility-test-alternatives-2/",
+   "source": "GEN",
+   "snippet": "The U.K. regulator, the Medicines and Healthcare products Regulatory Agency (MHRA), launched a support service for developers working on novel biopharmaceutical manufacturing technologies, citing a desire to bolster…",
+   "date": "2026-12-09T17:00:58+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
+   "title": "Exosome-Based Therapy Pioneer Quests for High Quality",
+   "link": "https://www.genengnews.com/topics/bioprocessing/exosome-based-therapy-pioneer-quests-for-high-quality/",
+   "source": "GEN",
+   "snippet": "A pioneer in exosome-based therapies says it is focusing on promoting high product quality standards in the industry by adopting a master cell bank and patented technology with a packed-bed bioreactor. The post…",
+   "date": "2026-12-09T17:00:46+00:00",
+   "tags": [
+    "Patents",
+    "Biosimilars & Generics"
+   ]
+  },
+  {
+   "title": "Function-First Cytotoxicity Screening Cuts Antibody ID Time",
+   "link": "https://www.genengnews.com/topics/bioprocessing/function-first-cytotoxicity-screening-cuts-antibody-id-time/",
+   "source": "GEN",
+   "snippet": "By bypassing the conventional binding-based preselection process, the researchers reduced the time required for antibody screening from approximately five weeks to two weeks, while allowing more candidates to be…",
+   "date": "2026-12-09T17:00:09+00:00",
+   "tags": [
+    "Biotech"
+   ]
+  },
+  {
+   "title": "What Happens When Manufacturing Meets the Clinic",
+   "link": "https://www.genengnews.com/topics/bioprocessing/what-happens-when-manufacturing-meets-the-clinic/",
+   "source": "GEN",
+   "snippet": "At CTMC, bringing clinicians and manufacturing specialists together changes more than factory timelines. Jason Bock describes how early trial input, simpler biopsies, and coordinated scheduling can get cell therapies…",
+   "date": "2026-12-09T17:00:06+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Datopotamab Deruxtecan Receives CDSCO Approval for Triple-Negative Breast Cancer in India - AstraZeneca",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jUlpXbU9vclNzeUszeElhREE4MUNTRGhKdFJZUmxzZlFCMkhuakh6aFFpc05pMEg3QnF3UF9QOTk0YW1IcXdvbVp2ZVlpWjAwTDc5OERMczFicUlyQzh5My1RYUdhZzZiRXdUR1M5ZVpnZmM1SENCbQ?oc=5",
+   "source": "Oncodaily",
+   "snippet": "",
+   "date": "2026-12-09T16:28:27+00:00",
+   "tags": [
+    "Regulatory",
+    "India"
+   ]
+  },
+  {
+   "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+   "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+   "source": "BioPharma Dive",
+   "snippet": "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
+   "date": "2026-12-09T16:24:00+00:00",
+   "tags": [
+    "Licensing & Deals"
+   ]
+  },
+  {
+   "title": "\"India can create globally relevant biotechnology companies by solving its own healthcare challenges\"",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbERYbmZucTY0YzdEcnhGdmV1THI4MG5yWWtLbHpvM01vRmRLVk4wOGZNTTdtaHM1dG9OSi02bVVINTRuRllSeDR0OHA1TWZPSGxSbEttUk9ielZZZm9HaWlQd0loMEVlWGJtLVFpbDFsMDY2VnVpaW5XOFMzd2EtVzFXd2ZfeUp6ekt6QWpTMGNuQmRRTHM4R2g1U00wRjJKeHNnOUlBLXlTLWRmUmw3N25ZTE9MRnVXS2FTaTBsRzJJSmVxZ1lrUU9nZnotc0xLZ0FPVDBFbm5OcGJaR3RUWTJsSGI5eWtp?oc=5",
+   "source": "BioSpectrum India",
+   "snippet": "",
+   "date": "2026-12-09T15:18:25+00:00",
    "tags": [
     "Biotech",
     "India"
+   ]
+  },
+  {
+   "title": "Co-Diagnostics (CODX) Prepares Phased India Launch After TB Test Receives CDSCO Clearance; Stock Up",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTHpBOUJQN0hOUE9pc0hsaXlxdERUY3A4RVZvTWxDMGxVc0pZX0JIZU5rSFFFQVNpNG1RQlZVM1ppTjhRSThBdG9xY1RUa3YyVUZKR3BuazI5THZhUExIWXZYeHhreHhHRkRsa3A1SzZGblhnQ05rRElES0lyV3JLdFBOUzdHdlJmVWh2MzJLN3BiT1pYdnk2ZmNxRVA2YVR4RHRTbkkwOXJFWlpFNWUza3BlTEtUbm1LTmdJ?oc=5",
+   "source": "Nasdaq",
+   "snippet": "",
+   "date": "2026-12-09T15:10:00+00:00",
+   "tags": [
+    "Regulatory",
+    "India"
+   ]
+  },
+  {
+   "title": "Co-Diagnostics' India Joint Venture Wins CDSCO Clearance for Tuberculosis Test, Marking First Regulatory Approval for PCR Pro Platform",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1amRFWTRLemcyYkJlcFRVdTNndUFGTHNXbHBTRWROVy1YQUtIWlZrTGtWSWE3RnkzMDhIck0tZUpUTnViZmw0VVhzWFVRZ0oxNXFfSVZNbkhvZVRpcUgwZ1hldk1uYVFiZU9HSVU4VVQ5MFNBSlE?oc=5",
+   "source": "BigGo Finance",
+   "snippet": "",
+   "date": "2026-12-09T14:55:00+00:00",
+   "tags": [
+    "Regulatory",
+    "India"
+   ]
+  },
+  {
+   "title": "Co-Diagnostics’ India JV gets CDSCO clearance for TB PCR test",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMXl2OEFoV1Y0WGs3SXpXZV9SRlBYTXNqNVpHWm1xTVNaak9DRDJnQkQ4UmJXa0tfUEEydzZEUGJWVTFEQTNsaXNhSEVkVkRNX1ItbU1nRTVpb1gzczdWbGhDa09PU3JEc2oxOFdKX3JrZnB5QjRtT3kwRWNFMlB6aHIzU0Z3SUZUMDB3cGwzd2syU1VDdXRCWFJiR2NsWm9vRVlQNWNMdVlFMk9KRFZfdVRLMzRUeXJWX25KWQ?oc=5",
+   "source": "Investing.com India",
+   "snippet": "",
+   "date": "2026-12-09T14:33:45+00:00",
+   "tags": [
+    "Regulatory",
+    "India"
+   ]
+  },
+  {
+   "title": "A gene therapy biotech debuts with a MASH-targeting treatment",
+   "link": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+   "source": "BioPharma Dive",
+   "snippet": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies.",
+   "date": "2026-12-09T14:32:00+00:00",
+   "tags": [
+    "Licensing & Deals",
+    "Biotech"
+   ]
+  },
+  {
+   "title": "Co-Diagnostics' Joint Venture CoSara Diagnostics Receives CDSCO Clearance in India for Point-of-Care PCR Tuberculosis Test, Launching a New Chapter in Global Molecular Diagnostics",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNaXN6eFNwV01oRDZNYU9veUtsWkdlSGtIc2w3VUtzU3hvRGtFUHFfVVNxV19iQnZEVTEzSFgwQ2V4ZzliZ2libXg1UjFYTUFDZnBLMXhxcFJENGVfSjRlclpteTF1S1Awc28yWnQwcjVFTm94MW1lRXlPN3VlbVZvQmRRVGVEWDF5eUltQkl3UUtXX0pJT1J2c3hfQ1N2eWJqSHREX3hhaTl5U0RWVV9OejNuSEZJQVd6dDczMGtMblp3WE9uYmJvNUxNeDJRQllhZzR2LWNPT1RDMjRxSEJaQ0lVSXdrR1lqNFBYOWlEY0dkWC1zUTZSa015LTdpaDFlYkdWaHZWNWNZRVhkYmNOUTNaT1BaSmZDUEJwRXpmYzFZQnczRGhlbTJsbGFiUzF4V0gwdWNVa0l4VWFHUDgwbkFtSGtPSjVlamxHV1JuWHdQWFk?oc=5",
+   "source": "PR Newswire",
+   "snippet": "",
+   "date": "2026-12-09T14:15:00+00:00",
+   "tags": [
+    "Regulatory",
+    "India"
+   ]
+  },
+  {
+   "title": "Abbott launches next-gen Alinity Anti-HCV assay to enable early detection of Hepatitis C antibodies in India",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdzRvNTdmQWloVWd6QUtMc2JzNS1BTjNTSlBCR3JzRl9KQXVwaUpVTkNwYjF2XzlrZjhyODhZZWFsNTY1WUh4dXRWV1A0YU8tNGlJQjM3eHg5Z21QNDhQazVVbFllV2NDVm5ubFlqTjdMeEY0MFg4WjR2UGoxSEU5czd1a2xmMjNYUXd0V2R1eE5yckQ0NE1lQlNyTzJiTnNSSzFVSmRvRFBOTThNVG51YVhNSFh6NFFOYXFUWW0zVGlHVUFKYUhrQm9LUFVDUEdQSzJWWnRLMFdRMTR2dzNWc05wd3J0N0M0a19MMEFtR3dkdw?oc=5",
+   "source": "BioSpectrum India",
+   "snippet": "",
+   "date": "2026-12-09T13:28:08+00:00",
+   "tags": [
+    "Biotech",
+    "India"
+   ]
+  },
+  {
+   "title": "Waters gets US FDA 510(k) clearance for BD BACTEC Peds Plus/F Culture Vials",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wMmxNRmRYVnNoQjNPeFBQZUQwMG54RVdyR0NodHRyeHN1T0hRNHMzTWlWcG1RbTNQZDktYXl3MzVORVJWUHRlVlRmOUd0S1c1ZENnbUh6ZmVkS0dwdTE4c3BNMThpejhtOW5B?oc=5",
+   "source": "Pharmabiz.com",
+   "snippet": "",
+   "date": "2026-12-09T13:06:05+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
+   "title": "FDA approves IND for Core Biomedicine’s CORE-1201",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTHU0NUQzU1NNbUZjTWFCem9zTERreWhvbHloaUstU3R1ckswbGZJdnVEY1NhaGh0aFZzdkZYemFMX1hjZFF5cWZlQkhoZlJKcV9NT2tFcThDVDBSOS1teTU2V2Y2UnRtTlY4TGUxenFBSEVZOXRKUjBkVlUweDM4SDUtSFRVMmxJNl9CTUpFbkxHaFE?oc=5",
+   "source": "BioWorld News",
+   "snippet": "",
+   "date": "2026-12-09T13:00:00+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
+   "title": "CDSCO Mandates Blood Centre Registration on ONDLS, e-RaktKosh by Dec 15",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbFBocTNUV3J0RkoyOUY5Y0lPd2VRcjBtLUJxbWZwNFc0QWJEcXM0WWFpY1VZT1J5VUVmQm1rS1RqTjF6SUFCdk5TSjREZy1INll1aGdNakxZQ3MxZFFBMU1VRWFSUjgtNHVTYWFualhxdHBWWWs2MDh2TFRmaVVBNm01eE96Z1dwMENDZkR5ZHFYVnQ3aDBiVWhsQ3FLaFUtN2xsQlZlRUlMSWRPQ3RiLXdQS0I5c1NiMHVNaFVFU19pT3Vy0gHKAUFVX3lxTFA0V2tMbkgyaEdLRF9tSk9MMHdLenoxZHN5NjJfWWZFRl9Lb0cwYm1HOE9TUjFpSGhsRzBsSXhLX0JzcW9JSXJGbXRNYk9zUzhRNDFPYjNpMzQxczFSNHJLQi1ST21ITUgxb1EyTGN6bE1TdXBtZ2tOSTd0RnNrbklWb3NLLU9HM1ZDUGlRN1lCZ1R5TkpZMk5zZE1xNXljMVl2N3hQVGQ0aVdRSUttUjlnVDhFSnE0ZGlLbk0xRkM4QVZ4TXRrUUY2aVE?oc=5",
+   "source": "Medical Dialogues",
+   "snippet": "",
+   "date": "2026-12-09T12:45:09+00:00",
+   "tags": [
+    "Biosimilars & Generics",
+    "Regulatory",
+    "India"
+   ]
+  },
+  {
+   "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+   "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
+   "source": "BioPharma Dive",
+   "snippet": "The Progentos deal, which could be worth up to $1.45 billion, continues a trend of back-half-of-the-year acquisitions for Roche.",
+   "date": "2026-12-09T12:18:00+00:00",
+   "tags": [
+    "Licensing & Deals"
+   ]
+  },
+  {
+   "title": "Is Pfizer (PFE) Above Fair Value After Its Patent Cliff Warning?",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUU9Ib0FUSlZPQVNvYWJ2eVk5c1FfdHUydXRZQ0RMaXQwaDF0RTliZ0NaaEJUUGhVNENJUHpINkRfamZGZDJ2cm1WQkdYZUMyMjZfb3RhV2xmS243ck9kcThhS2ZNVkRzaFdxeUQ0dC02N1pGaU1KdTljWi10ZVUzdFJzVGo4NlN0X0ZZbFFpTFBicGhubXQw?oc=5",
+   "source": "Yahoo Finance",
+   "snippet": "",
+   "date": "2026-12-09T11:08:14+00:00",
+   "tags": [
+    "Patents"
+   ]
+  },
+  {
+   "title": "R1 Therapeutics completes patient enrollment in global phase 2b trial of AP306 for hyperphosphatemia in patients on dialysis",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53UHdOWFlaM18zU2dqYlRkS19yb2t6TEZTUVVMX1V6TFlubXdYZEp2cW5LWWZYRThfVldXMWF1bUhTYy15RlVWNnJkcTRvUWZscnZHXzNBVmtYZVJFbkVXTkRUdUxGbDRta29IRg?oc=5",
+   "source": "Pharmabiz.com",
+   "snippet": "",
+   "date": "2026-12-09T10:45:31+00:00",
+   "tags": [
+    "General"
    ]
   },
   {
@@ -83,6 +365,17 @@
    ]
   },
   {
+   "title": "AstraZeneca Pharma India Receives CDSCO Nod to Import Datopotamab Deruxtecan for Breast Cancer Treatment",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbXNGVmRTQmllSUJvME5YX3R2bXhVMzQzTWlpLUxQUnFQcmN5cEw1b2VFaVNyeFVLMFh5WUFJY0VrRUlYOXJWbktyblktX1VEMFIxSF96eHpDZE9ST1FjQ2tWLWJOTG1fSWlrSEs2Tl8zWnVEWVhZc2hDYnI0RlphbFpUUDltV3JGREZjZHYzZlItLU43NG5YUFYwY2o4LUZOVTRuVHdPdE1NUElSa3NMclhXdW00VkUxa19BQUlYME8wY1h0Z253blJsVWx1cnZJTmdkYkxMNEVWQWJVTUNfcVdLUXZQYnZ5YlJ2eWlYYkcxT1ppTTlEcW1n0gH_AUFVX3lxTFAyZnc4amJPWEtQLVUtVGx4OW9hay1VdkpwTENvM2xMYzliNVd1ZktfQVc4Y3F1Rnh1RHQxT0RRTGotX1F6TGtJV1BkdE5qX1puc3Z3dHpEeFdYZzFFNzcwUDZWNjBCSHFOMmlHU2dTZUpucko4OXdqeUIxTU9zSTVWZmdVNkNwV2lSTmRpdjRZTkdaX0NpU19LYm5JZWZGcnM0MmxTMEc4YkZkeHhEeHp3UXNsWlNHajE0SFpvT3ZabWY2Ym81NDlhTW5mZmVqcEFrTDUyVWozb090cmtTVmVwOXRsaVlWcjNfV3M0OU9JVFRVMU9oQ2NqdHdIbVZ5Yw?oc=5",
+   "source": "Medical Dialogues",
+   "snippet": "",
+   "date": "2026-12-09T06:45:41+00:00",
+   "tags": [
+    "Regulatory",
+    "India"
+   ]
+  },
+  {
    "title": "Pharma patent pressures push PRV prices past $200M",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa1VOdFExYWZvTTE2aVNzbDdfRW1NZlVHYnJVQTlVZy1qSzNWZm1JdlE2d2JmSHZJRVM5MXVjdUpsX1NJMGVqdkFySFlONHVQNXhaMTZ4VFU2M3pZSjg2Zl8xekVkTGR0OHdsbWRiUTZWcnoxd2RPd2RwZWl0dHI3b3JNMGI3UVNwMHM0?oc=5",
    "source": "BioSpace",
@@ -90,6 +383,16 @@
    "date": "2026-12-09T05:39:57+00:00",
    "tags": [
     "Patents"
+   ]
+  },
+  {
+   "title": "FDA Drug Approval Decisions Expected in January 2027",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd0g1Q1RORHlDdEltVW4xQlIyUUEtWElGOFN2UGtmTzRBZVE4ZW9LZEZ4bVpXNzZmdFNrdm1OcHp1STV5YW5ORTJFMl9nMG54b0lST3R5ZE1pemZGMnRVUE5PWWlscmhiNVB1Und2QXlsSWE3R292OXFBRG5XOVRjZzd3?oc=5",
+   "source": "Medical Professionals Reference",
+   "snippet": "",
+   "date": "2026-12-09T05:00:00+00:00",
+   "tags": [
+    "Regulatory"
    ]
   },
   {
@@ -146,7 +449,7 @@
   },
   {
    "title": "Zai Lab Receives US FDA Breakthrough Therapy Designation for Zoci in Advanced or Metastatic Extrapulmonary Neuroendocrine Carcinomas",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONUdMQzdPdHpTZ2haRjB0aDI0dDNzdExWMzF1MDdKQmQyQ2pFVUFWYlpzSUhvYTlCRmlwVjMwZExOeEg1WmktOVltVzZnOWgxODFrcGpXdVJIa2c0R2hrbnE4ajRJeDVJN0paU0RZb214RWt2RlZmbjM5VEdpVURNaVJqOXhKbmF1Q2FJdFZqVDZzZWdMbjdjX0xjRWNYenBjcVpEX0dwNDhxbTl4MmhCMXBQeW9PQmRrRTlEZjZWcmk1VzBKOTdiSjlGSzZ1dmU2ZTF5aVJsYjlObGs2VTlLTE5PM0ZDTHJyYXNyUC1TNzFIREZXeDl1QzBHVUFSdFlUUVV6WG1uOA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVV9hZjJyZWR0SnpjN3BxMGI3RmFZX2I0eVlfRUJNSlowTV9NQ1N1REU1ZnlEQi1vU0p5SlRMdVJJbEVyYlo1TjJwQ0NlZDVVVXpLVk96RmRIMzA4V0hVT0MxQ0NjNzNtdUtkUnYtWF9VQ3ZkSHh1NjBsZ2xCaXdfQ2xmUXVaRlo5b0w0Rk9wdEttSVdrV1dOOWpDZkMxTV84aDZTRS1xVXpROV94THlUcE9rSDVMSXN0bldza1NZcHQxUlZjSzJWcWg0Wm5sYjl4cjFmZVlSREk4ZmI5bXZIam0wc3l3bEN0N1lrZnhQUjZZQ3FxN1NPNFY0MXBUc2tOR0d4Nmx3WVg0c2oz?oc=5",
    "source": "BioPharma APAC",
    "snippet": "",
    "date": "2026-12-09T00:42:11+00:00",
@@ -216,11 +519,31 @@
    ]
   },
   {
+   "title": "Serenity receives US FDA IDE approval for Shepherd SOUND randomised controlled trial",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQXVSeFpoYzkxb1lWTGhfbFZ6a2VsdjJIZnFZaU5DU29GdGZ3RUtOWkxWeDQxRGZETm5jdGVUcU1ndHdPWFBOMlg5UzhSMUlvZGFNbDFpU19GYnZSVkJXaFBLSVo4X0N1bDBBM2JMSjBZUWJjWkI5NnE3Y0VrM2pwSjc5X2RTN0RXU2JhR2NaekVrTTRNSy13Mmpmbk81ck00RFUxRzNNc3pXWE9INWwyaUx3WXdOZVFXb1JDYQ?oc=5",
+   "source": "NeuroNews International",
+   "snippet": "",
+   "date": "2026-12-08T22:18:20+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "Efficacy testing in animals continues long after drugs have received regulatory approval across therapeutic areas",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenBxaTJkX3hOVkNzdmdMS1VxalJHd0piY3BqTmZxRE5fVHc5LXRiOXBqdFdOZWEyNlRPRTBmZDQySk9MVS1QOG5ldmpLdm1aTmdrSy13OW9NQWdhMmJQX04tcFdMYTdMSWoxcG9XaXY3ODM0dkkzYW4yWS1zcnp5eVg2alpuOGtoNnVKT0pn?oc=5",
    "source": "PLOS",
    "snippet": "",
    "date": "2026-12-08T21:28:02+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
+   "title": "FDA clears Getinge's new intra-aortic balloon pump",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQlA4b3lQaExXaVp1MlNvb2RRa1RGU2kzNHpaeGkwUmotRlkwbW5YX25Sd2NjLTRIc082ZmZ4VUJ2OUZ6YTlZbGR0cDhPdTFkYnpBbmhEZ0xBZzdMZGlyclNuQmpYZmlrZlRHQm1QTmg4UjdTVHA3U1ItLUxDc19lS3dmcmhjYXNBcUlqLUk1TXVfc1Nzbjd0WnVRam5ybEN3Mk9PU3NsVjhjTjFWNHdyX1RfWnprNUs5STBKLTBsbnltMV9x?oc=5",
+   "source": "Cardiovascular Business",
+   "snippet": "",
+   "date": "2026-12-08T21:02:38+00:00",
    "tags": [
     "Regulatory"
    ]
@@ -286,6 +609,16 @@
    ]
   },
   {
+   "title": "FDA Grants Priority Review to Applications to Extend Biktarvy Approval to Infants",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPckZ1UThPNWJHVno4MXNvTWJRaHY3Y2R1UEsxeE50QUxlSVJKb2EtNmN6ekVmUXVWN0ZlQmQ5akVaaDF1SzMwUmh5OFRFQXJIOUJUUlhuMEJzOWhxZEpEQTZlb2pJbFZTNUxIcVltVjFzUEFqZU1iWU5tYU5idlI3ZlNKRzMxOXR2Wl9NZ2d5Y0UzZ1B0LWNHOFgzajNlZ2dFd3NoOUhvTXFCdUVkVm1GWXRxTDA5cUM5QmhXX3Nqem1aUzJPbTFhcEZPMA?oc=5",
+   "source": "Infectious Disease Special Edition",
+   "snippet": "",
+   "date": "2026-12-08T16:57:35+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "Will USFDA-Himachal DCA Tie-up Clean Up BBN Pharma Hub's Tainted Image?",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0otSlYtbnpTRmRnWWtwV0cxenpVX01wV3d3TE5hWHdGeU9EXzh6S0NIdXpDZFYxc2ZNTUVLZ2tYY3Nja3BkZERXeHVKZW40NnVZaUpEeWgtaXZ3cm5qWi1RX0hCN18yclY0MXZLaGs3MGFzVEhfUFhUdEYwV2ZVQ3FJY0x4clNYN0E?oc=5",
    "source": "HimbuMail",
@@ -323,6 +656,16 @@
    "source": "CancerNetwork",
    "snippet": "",
    "date": "2026-12-08T16:08:03+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
+   "title": "Waters Receives FDA 510(k) Clearance for BD Bactec Pediatric Culture Vials",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94U0lad0h0NHcwdlhrdHptM2V3SGhScnNjQmMwRWJpdjRUWEUxdDc2VEFUUS1OT3p0cVRZZXR2MVJGZ0NsSnpwTzZsVFRPTjV0Nm5vakxUS1hXaVE1WlRIbkZaOXE4Wi1FS2JScWtYN3ZrZW1pVWRrOXJ3SGI?oc=5",
+   "source": "GenomeWeb",
+   "snippet": "",
+   "date": "2026-12-08T15:42:00+00:00",
    "tags": [
     "Regulatory"
    ]
@@ -431,6 +774,16 @@
    ]
   },
   {
+   "title": "FDA Grants 510(k) Approval For Getinge's Cardiosave II",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREVLMXBZZ3BEMjc2ODR5ZU1ZaEhoMTJMRERISnVvT1cyVU52VURzeGQ1bzBpendsVUFydkk2elEzc0Q4Z0hXa0dnNjVGVkRwSUVucl9ZbWNVOTVSaVR5NWc5S1daU0pNa1BwbjBXSkh5SWRSSnJoZkJrdUh2dHBMbDdpdmlLOEtIN2NJQ2RFTEhKYWY1MFJqN0hJcXFSaHNXc1IzOUN3TWFaeW56THhEZDB2YS1XbFI0RDJIeEs0RUo?oc=5",
+   "source": "TradingView",
+   "snippet": "",
+   "date": "2026-12-08T13:08:49+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "FDA Approved OncoSil Post-Approval Study Protocol for Distal Cholangiocarcinoma in the U.S",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jaTdfcE9JRXN5Tm5UbzNoZERSZkUtLWNHVVdUYUJ0TFZZYW1IUDJOZkltZ2tCR2R3ck5NUGhiR1NsY1R3RUxvblVrVmZwem5WVkZSRkRWNmtLQ1hfNEtvejloQVZybzVLdzkzekxzbl9TMUo1X0VR?oc=5",
    "source": "Oncodaily",
@@ -523,6 +876,16 @@
    "date": "2026-12-08T11:26:39+00:00",
    "tags": [
     "Regulatory"
+   ]
+  },
+  {
+   "title": "FY28 Budget should help Indian pharma move from scale to value through stronger R&D incentives: Ashok Nair",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WZ2xIdnhFXy1yNzFURUs0Ny1JNGZQMV9hbjVxSUNtc3ktTGF4MWF4OUttT3J4enFTLUt6NEZvbGZVNnB5VmdsZkFocVNmUlg3RGxkMmwzemZpS01vRGhGOVF3ZEcxNk1YMHFmOE9WYw?oc=5",
+   "source": "Pharmabiz.com",
+   "snippet": "",
+   "date": "2026-12-08T11:09:02+00:00",
+   "tags": [
+    "India"
    ]
   },
   {
@@ -648,6 +1011,16 @@
    "tags": [
     "Regulatory",
     "India"
+   ]
+  },
+  {
+   "title": "Algorithmic Biologics receives $499k in funding to advance TB drug-resistance diagnostics",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFN3Ti1jQTViSy1HcVo3Si1RMnZselVhNExfWGQtbFgyeUJRZ2xTc1dDREdENzB1a3pfVXkyeUFDT0N4WjVlaGpKV0JpYk9EaVM5djZLREZ3T0lxRDczQmo1YTFuRVNiOWpfc3lsYnZ0WGE0NnhYcVRHZWwzYXZ4eVRNZ083VU8zZkVvUkctRW12OFZkTDRla3hEaDVocy1KMDFuc3c5ZzktMXkxa0FvRU5IZ2thTjN2NF83NENfNzMyUnhFMHR0c2d4VFhJTDZXS2Jv?oc=5",
+   "source": "BioSpectrum India",
+   "snippet": "",
+   "date": "2026-12-08T08:21:30+00:00",
+   "tags": [
+    "General"
    ]
   },
   {
@@ -906,6 +1279,16 @@
    ]
   },
   {
+   "title": "Diogo Rodrigues, Intertek Pharmaceutical Services at TIDES Europe",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUXI0ODZQNW12alltellLUjBvaGtwSUJta0E1QWxYaFhOWHc2d01kRjZSaTFQSHRpTXJEeUd4RUJCOEFBdmdCVldhWk83NEY3cW8yd09qcEl0OFNCMW96ZzNRVGUwejJHQlFpdlVyTWJweE5wN0FPV29FZDc1NFYxSEVZYkgxWFJWUjNmVlVZcnk5RUcwU0xR?oc=5",
+   "source": "BioXconomy",
+   "snippet": "",
+   "date": "2026-12-07T19:33:47+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
    "title": "Zhejiang Peptites Biotech Co., Ltd. at TIDES Europe",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMTJOSDdnVHRORjltbFFScEZVUlhsdTh1TnpaWW9yU0JnSWREVlJsM0V4Tkw5LXk3R3ljMzVLdDlaODR0U3F1MFRJNjhGNDliTXJPcVdLNnJPcHpJZlNaekpydkVSNlJxb1hXN1ZqZlJKUEJtTHZCbWFFamhrdnpwR21ZTnZZS01fUG9EMEdZTGtrd0c1b1E?oc=5",
    "source": "BioXconomy",
@@ -924,6 +1307,17 @@
    "tags": [
     "Biosimilars & Generics",
     "Regulatory"
+   ]
+  },
+  {
+   "title": "Recon: In vivo gene editing approaches FDA decision; China proposes streamlined treatment of innovative medicines",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZlNhMmZFamduY1RieVZscnk1UEloV3hvNDFVaEdmRzk0V3Y2OGxXbzctMU9rTW14anZHUV85YlNJQWVvTk9kVVZ1aXdwOFNKRWxYQXNNTVJsSXlFSloxd3pUQmNiWU43R3g0Q1U2RV9rVk1FYU1IQ2NHcE1VWjZXNE9hUTVteDZNek9taUxWeVR5Vy1BR3QzVWs5a0dXWi1WYml5bjZlb0F5RzJIQjlpWXZfNHNoTEZyMEpneUlROFZaVFBSZzUtUm5hNlJJRWNqQXN5ekhJdjlGTGdDTUpB?oc=5",
+   "source": "RAPS",
+   "snippet": "",
+   "date": "2026-12-07T19:19:00+00:00",
+   "tags": [
+    "Regulatory",
+    "Biotech"
    ]
   },
   {
@@ -988,6 +1382,16 @@
    ]
   },
   {
+   "title": "Medtech company raises $167M to get new heart valve tech closer to FDA approval",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2pWaW5PemxNY3QtR2xfLTFRNHRKdVpZeldTeVRaSzhtTjdQUmpDWm1qbW10Rmc2Z3Btdnhaa3NnMXQ4S05KMGF1Wm41b25Kay1HVThJN09seG02M0plSUVJZ1JBWWVYNEJRXzdzX2podTdYZTZUcXhCNW9zMXdWRjBYcEJaWDZKcWdIOFRBbTNwbmVfS2lRWkcyS09BWGhjTmRPbHlWbEFjaWl3SldEUGJJVTRiSjNUampMdVR5MHFnWjlLRXFZRWJpcGs4dHI1QXRicVpMWGdwUmxiQzlWUjExSQ?oc=5",
+   "source": "Cardiovascular Business",
+   "snippet": "",
+   "date": "2026-12-07T17:27:24+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
    "link": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
    "source": "BioPharma Dive",
@@ -1009,7 +1413,7 @@
   },
   {
    "title": "New computational method to help trace drug dissociation pathways",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc3dybElIYzZGNkFQbXdpRnVSZDFvbFVIeFFNX0ZQUkhodThERWlYYm4zamJuSnl3Zk5NdEllVlMtRnF1VVE1cnEwQktIMURJN1ZTbnU0Q3lYWEU4aHVERnJxLUFBSXVvd2tPczIwUGdCUE9aRGJPcm5BdzZFOWFnSWI2aThBamVQekxaZjU4MFc0TVc4X1lWYzllOHVDbEtZWFFwS2ZTeElwdlJicmFRNnlJZGtlNGFS?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUlFdzY2cHBpSE1lRjYyYVJldHZXMUZtTnZVR0N5Yndla0lnTF9ZSU52OS1nTmwtY1pHcC1iZmNGcThVN1FEeE8zeHhWakNiR1drTmgyZTd5QTl2eERyaUtnT2pTSXk1eWZaQk1MaTZISmVISUZfVTVKMWVNZ2RNdW5LNzQyR2VFWnRZVDJzTWYyUjFyX3JrR0g4VFNuajlya3NubWZrbjlzTU1zV3FVMjVRam9LX2lp?oc=5",
    "source": "BioSpectrum India",
    "snippet": "",
    "date": "2026-12-07T17:07:14+00:00",
@@ -1035,6 +1439,18 @@
    "date": "2026-12-07T16:57:30+00:00",
    "tags": [
     "Regulatory"
+   ]
+  },
+  {
+   "title": "FDA biosimilar approval opens US market for Northway Biotech",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb004NjlyMERYV3lTRmlsdl95STViUU43aUNFMUdpQTZvc1RaUGlLZWNNUlBkSWJNVFFZdlpvbW5NX3JrbmFBQVhmQTREQ0hZUHRreDVpVXp3QkhLa1RtMG1aUTl2cHlOa0lTdzBhYXhMLWFYaXBUajJyQkd1VHhKWUtzYTZrcnN4TmVDWjZTUnZNUGpaNnY4RXZEUEluRV8zQjUtUGhvR19HQWk2WU5yQm13ejlFT0g4cHZ4b3FhWm5kTHFr?oc=5",
+   "source": "European Pharmaceutical Review",
+   "snippet": "",
+   "date": "2026-12-07T16:56:34+00:00",
+   "tags": [
+    "Biosimilars & Generics",
+    "Regulatory",
+    "Biotech"
    ]
   },
   {
@@ -1182,6 +1598,16 @@
    ]
   },
   {
+   "title": "Denali's enzyme replacement therapy scales pivotal Sanfilippo test to climb closer to FDA filing",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1pTZks2dlk3OXQ2ZUhYelctdVdiQ0JRMExCWG82cXFlRmFXLWdXRnJJVzI4SlRYOERPbDUteHpFX3N3Y1ZBVWpBSTlHaWVxaV9xNzhUNmxrZGthd1FLSDJWMlV6Y0tiUVBfZ1ZKTV8yeFZ6dEdlR2lXV0F4dktUQ2J2N2dMN2NPeDRkSXFXQ25JOW1rSUJJWlFFOXVlQS16?oc=5",
+   "source": "Fierce Biotech",
+   "snippet": "",
+   "date": "2026-12-07T14:50:00+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "FDA Approves Arayhu as Oral Treatment for ADHD",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnbWhfM2lOTTR5Ylc3OUtRV2x3VkxFaGdCTEZDaDJWZWxjTXV6YXVFV3MxaUVqb0JtbFd1UHA1VTFjTjlWNHN5WGlQZ01TVjhCZElMcGxEMVBhUlltT2V1d3g1eHdPQ25fTEdMSnpjR21KUS1lMnNHc2F3?oc=5",
    "source": "Pharmaceutical Executive",
@@ -1214,6 +1640,16 @@
    ]
   },
   {
+   "title": "Zai Lab Receives U.S. FDA Breakthrough Therapy Designation for Zocilurtatug Pelitecan (Zoci), a DLL3-Targeting ADC, for Extrapulmonary Neuroendocrine Carcinomas with disease progression on or after platinum-based chemotherapy",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNaHpHVktaV1kzTlEwRjFrc3RsemFuWUVvNjRONDZvYUtfSnR4MFF1bUIwbWMyZC1nTGFGZF8wbDdaUkMyalJYM2dzYXJVTVlkWlhDcElzbktoYmY2eGsyRGZpN09fbWpmQWREbUlvX1hTTnNLYk1EYTZzUlhCOEJXXzJXNmZxRXNYdlpramlkUy1mZ0tZV1BLQTh0ekQyNGxTemc3bUt5SU1IaWQteXM1QklJdndCcWtUbFl3ZmpRRUFhLVVXSkFHenFMVExyQTRlMnFtNGlCSjJqczFyNkNONHFndHBDUFVyVjBjaDNHZjB6cHNJRzdkbHdZZnAyQ0ZtVHkyc1dIM29JQ1NNV05VOVZVY2hHWnJ0YmhPY0s5cTFtTTR5RkdrQ3NSeGlVQ3pMU0l6MUV2QUpaSWl0ZUxEZmlRYWk?oc=5",
+   "source": "Macau Business",
+   "snippet": "",
+   "date": "2026-12-07T14:02:11+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "Vistagen rounds off year of clinical failures, layoffs by mulling ‘strategic alternatives’",
    "link": "https://www.fiercebiotech.com/biotech/vistagen-rounds-year-clinical-failures-layoffs-mulling-strategic-alternatives",
    "source": "Fierce Biotech",
@@ -1221,17 +1657,6 @@
    "date": "2026-12-07T13:38:00+00:00",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Denali's enzyme replacement therapy scales pivotal Sanfilippo test to climb closer to FDA filing",
-   "link": "https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing",
-   "source": "Fierce Biotech",
-   "snippet": "A pivotal study of Denali Therapeutics’ Sanfilippo syndrome type A drug candidate has hit its primary endpoint, keeping the biotech on course to seek FDA approval next year.",
-   "date": "2026-12-07T13:27:00+00:00",
-   "tags": [
-    "Regulatory",
-    "Biotech"
    ]
   },
   {
@@ -1263,6 +1688,16 @@
    "date": "2026-12-07T13:03:46+00:00",
    "tags": [
     "Biosimilars & Generics",
+    "Regulatory"
+   ]
+  },
+  {
+   "title": "FDA Approves Tirabrutinib, the First Drug Specifically for Primary CNS Lymphoma",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDNPN2l5ZjBBM3ZPQ3FWZkR0UkhjZEVNZ2U0eVU5MGRjTHptd1BLcUp6Ums4djBmd0VmTVl4dnFzT1pPTm42RDRlWTBNSDZQUmZKdGVheGgwZUZSekFob2k1cWttV05QeXhFNVdsUjVKR21vTnkxSXk3NXFFYVZPeU5pR2d4Z01sMkdvWlFoN29iVndUNlNYMkhB?oc=5",
+   "source": "Technology Org",
+   "snippet": "",
+   "date": "2026-12-07T13:02:00+00:00",
+   "tags": [
     "Regulatory"
    ]
   },
@@ -1340,16 +1775,6 @@
    ]
   },
   {
-   "title": "Zai Lab Receives U.S. FDA Breakthrough Therapy Designation For Zocilurtatug Pelitecan (Zoci), A Dll3-Targeting Adc, For Extrapulmonary Neuroendocrine Carcinomas With Disease Progression On Or After Platinum-Based Chemotherapy",
-   "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNUVZUNHB2cGtXWWF2a3JvMzVacFJyQ3huWVdRQWlrZEpxa1RCd3lmbHBiVU1NNDVnZndIcFVxQ09aR0FndzR0Q0FXU3R6OWF1MzJrekNzYS1NaE5HVkpieDc4WjJpWThyN3RxdHhEa3ZpVHVNb2pEZ2hIRVJJMkVYV2ctQmtnYXJWZmEwT0lSM2FSbDBCSlZpRDE0ZEF6SmZIQ05WWl9sZHFTR0UteGVQYzVmLWstcVFnWjZ0dm0zV1Bhdk5LTEZ4U2ZGTDV4QzB1cDBuWFlxTTZtd2hiRVU1amVPaFVoXy01MV9CM0RQRzBMT3ByNC1oV1ZncVpDbW51bms2SzZUZjRkaEhLNHFkVUdWLWlRTG9Fb1NiTkFCSk84dVpseGhKaHduY3lrSEg1eGtBaFlGdl9nMzh0dUduTVJLZS1obWtkeEZDY3pYUDNhQURkTEVuZzlBbzlNYWxkdXltWUdSMTgxUGlwOEM4VXA4Rlh1WURhcC1UNzNtYzdRNzNMNmlBUFdNQzVjTU0wWGU5Rm9IQlZPTzE5cXlR?oc=5",
-   "source": "TradingView",
-   "snippet": "",
-   "date": "2026-12-07T12:21:04+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
    "title": "Most innovative therapies reach under 1 per cent of eligible patients in India: IPA-Bain Report",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWnp1YWlMZzlndGhsZlU3NU1XalJmN3haZjVDSnBnY3FHaUExNzl5dUQwWEhHQ3E2QXZ3LUc0ODhrZzBKMGo3Zll1bDBldHI2ZTg0dkdfeFhiRzZPb0V1MHc5LVJDbDZ6OW5zVlFMTDUyRzIxUGhPb1hPTTdiUHFOSE40bWRjSXAyblZhY3BSUkZ1cWcwZmlvcVhnYURQQnc0cWtxbHZQdmpCZzByaDFXTFk5aGhyc2tUUEY1NGpoa1Z3QQ?oc=5",
    "source": "Express Pharma",
@@ -1376,6 +1801,18 @@
    "snippet": "",
    "date": "2026-12-07T11:33:42+00:00",
    "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Zydus to acquire global rights to Richter's romiplostim biosimilar",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcUI1RlhpaWdWMmE3RkVPd2JJQndUSkhDUHJSQVpUWVAtLVhVM01XMUFmSV9keFpkWE5uZEthM3JpR1A5NWFQbTNfcUp2MElneXR4b0JZVnpsN3VneENmdEN4T1BTMjBMaWRSSnA5WERyR20xcENxRVloX3hFRFVKa1RISVpCX2JhN2FzeHp6WHI2UmZ6SVNiR2ZmWjZ2MXZZbk1lck1mZEJMeDgyS2tfNFRJVERuTHY2?oc=5",
+   "source": "BioSpectrum India",
+   "snippet": "",
+   "date": "2026-12-07T11:33:42+00:00",
+   "tags": [
+    "Licensing & Deals",
+    "Biosimilars & Generics",
     "India"
    ]
   },
@@ -1565,28 +2002,6 @@
    "date": "2026-12-07T08:35:57+00:00",
    "tags": [
     "India"
-   ]
-  },
-  {
-   "title": "Zydus to acquire global rights to Richter's romiplostim biosimilar",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kS3Y2NHdPMUEtUDJDMnMtUFNET1NOOTFEaXQtazE1QzRsSl80ZmdjcFI1bU5pQVBzVm43TWpPdmhFVl8tcnFraWFRWGUtUjUyc0dWelhZLXRvMEdHOFMxQ0pMZTBfRTl2MDdv?oc=5",
-   "source": "Pharmabiz.com",
-   "snippet": "",
-   "date": "2026-12-07T08:29:30+00:00",
-   "tags": [
-    "Licensing & Deals",
-    "Biosimilars & Generics",
-    "India"
-   ]
-  },
-  {
-   "title": "Algorithmic Biologics receives $499k in funding to advance TB drug-resistance diagnostics",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU25vdm1SRm5RWHlEUzlQRmlIVVNSWHdWU1Z0cUVsSjNKYW15TTRBWktwcEg1bkRsS3BFbDRyblI3czZWMzlqWU9kWHFmaWNnd1BmU0VldDZqVXJHbG5Mc19fM1NtWF9pU0hPejhKbG1nMml1WEhqYTVybGVUY2pBWlM5eWtZdVdpcXh0SGwyS0xQUUNyb0FWbjc1dlVVRW9NYlFhNktYRzZmNExwUVpuYzdEc1JRQlZNNkpjaG5MekdnMUtLVjVpWGMtNEE2WjBkX0RrM0RKdw?oc=5",
-   "source": "BioSpectrum India",
-   "snippet": "",
-   "date": "2026-12-07T08:23:34+00:00",
-   "tags": [
-    "General"
    ]
   },
   {
@@ -1837,6 +2252,16 @@
    ]
   },
   {
+   "title": "FDA approves first-ever drug for rare and aggressive brain lymphoma",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TUzFtYlBNeTFtSkxwS19xRWEyQWJrLTNNam5rYl9iNXJZb3hVNDdKWEtaV3p3elFxTkZya1ktZmprZ2s2QkdnVmZjUGJKUUdaalA0MWl0VldmRGQ2eTUxd2J6SEdDem04bjJraXpPcUJjd2xDUktwQnN1bUxEd9IBgwFBVV95cUxPSHJ5OVV0VlVSLWR6dE90N09uYlF2Q0QyX2pteGhLcU9ycUdKek1MSnR0RmswLUdVRWl6WkRZaXdmeEhpMzZJcm5TWjloV2poV0U5Qjh5RHVVNzVUZWlEMkQ1VDEwWnlqczczRHJSN2FINGMyYU1iWFVIcHBuQXp6MmZObw?oc=5",
+   "source": "NewsNation",
+   "snippet": "",
+   "date": "2026-12-06T22:08:05+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "Hyloris Pharmaceuticals SA Announces US FDA Approval Of Atomoxetine Oral Solution",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTkFWRWVNMldyekM1cWVUU0puTmhuR0NFYjRzSmNwbU5mT1QwbzdLR09SVzdvQzlpN3Z6ektYb1JfOTlGVUUxcW1tZjVjUkxLd1JtblRYdFZnUFNXRlcyVWdmdXpkdWtCM2pkbmRLLUdONWtkNDdUT0gyWjhXVG5uTC03ZnlkN3lqelRrZzlXaVVoOExHeEZ4WGxxSU5NNEpVR0U5cExZMDV4V2Uwd094RHNjSVhqSXprVW51dmp4d3MzdXRZYzNIMmQxOXdwaTFFLVdPNXU4cmRKLTRSNTV1aVpJWDVBQQ?oc=5",
    "source": "TradingView",
@@ -1974,7 +2399,7 @@
   },
   {
    "title": "US FDA grants fast track designation for investigational nanoradioenhancer JNJ-1900 for treatment of locally advanced and unresectable lung cancer",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oU3FXODhLWFBJaVo3SUs5Y2JsNVBDdjJaNVJFRzhWVjdDeE9LRDRnLUI3YVhNNFhlelVaeHdzdEV0SElWMTU3bUpsOWRTVno3OHNiNEczOFZTaWY0QUl2NHBTZVlfdEl5a2lv?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtXzgtNDdTUXpUazY3ZFpkd3BIZktRTUlUckd6aG5Ba1FyTkNFdkc2aUNzMmRsT3pPLWFxT2J3aFRTb0tpQWY1amVudXA5aDhmS0hvUVA3cnBBdElXY0ZRb0VxMk82RlFiZDlVdjJGbw?oc=5",
    "source": "Pharmabiz.com",
    "snippet": "",
    "date": "2026-12-05T13:42:11+00:00",
@@ -2043,6 +2468,17 @@
    "date": "2026-12-05T08:00:00+00:00",
    "tags": [
     "Regulatory"
+   ]
+  },
+  {
+   "title": "First national call for Rs 2,000 Cr BIRAC-RDI fund to boost biotechnology sector",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xZHJ6OXlEdmFDaXJMNXdBSzA5S1NFTV9FR2FQU0JGNWUzRm5odXotdUxVeFRNLWlMZ2xWRFRtd19KaWhDVFZRbXR3Z3JLQzloZ0R3ZGQ2NjN3Vlk3Sl9MV1pzN3VMZnRwbHhobGtXUzQzRzRuQ0phMjduRDNRUWs?oc=5",
+   "source": "BioSpectrum India",
+   "snippet": "",
+   "date": "2026-12-05T08:00:00+00:00",
+   "tags": [
+    "Biotech",
+    "India"
    ]
   },
   {
@@ -2224,6 +2660,17 @@
    ]
   },
   {
+   "title": "Teva Receives U.S. FDA Approvals for Biosimilars to Simponi®, Simponi Aria® and Eylea®",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMmR0SXBMSjJ0VXFRZUJfZEMtODVRZ192MHFaTVpWbUU5NXVHVjJfM3RYZFc0Y1h6aHRkMXAwNk5wblhLemhaMGI4SXFXN01VOVQ0c2NycjI1RDJxVklYc1pNalZHWEpCVE81S1NXbFZQTHpiLUN1Q2dYMUw3ZkloM3FXeXozOVZUTjNRdmpkYUdPN2Nu?oc=5",
+   "source": "Yahoo Finance",
+   "snippet": "",
+   "date": "2026-12-04T21:49:00+00:00",
+   "tags": [
+    "Biosimilars & Generics",
+    "Regulatory"
+   ]
+  },
+  {
    "title": "FDA approves larger dose of Novo Nordisk’s semaglutide pill",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblpaanQzekZPd1l4RDNuN2xRYTZia2tPQ1ZmVnc2SVpEUEItTjJWU3ZnT3V2YnREWUtiNlpIeGJpVDdCTDZjYTlkbkhneGZwM1FYczNEMkxMOHpaeUlTU3FsVE15YlhSLU1pd1FDTlNwdmcwalhUMXRPTjNJci16cHk3aXVWYlhUWElkT0ljNjhnUEJwU3dpRXNxVEtIbXA5ZXNKdTlKTzNQUy1LWmlweThveVh3UFRzWmVYSTA2SFIzc1hmQ0tibzVvWQ?oc=5",
    "source": "Cardiovascular Business",
@@ -2264,6 +2711,16 @@
    ]
   },
   {
+   "title": "FDA Approves Obinutuzumab for Systemic Lupus Erythematosus",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYXZPdzB4bUpock51bndiUmlnODBMU2RFUlRhZkxuVkVRYXdsNy1BQ1NhR0JfRHFTbFRvMHR4VThCc0RWeFVaWUtGRnIzQS1JOWoydG9wcGJPSzBGcHc1dnF2UWhHZ1Y0RnFzMXE2R3Y0VUgyckNlN2NjQ19LRDZhUnBpUGczNHg1T2QwNA?oc=5",
+   "source": "AJMC",
+   "snippet": "",
+   "date": "2026-12-04T21:24:44+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "Volume Restrictions and Access to Pharmaceuticals: An Analysis of Lenalidomide",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEY4Rk85dXFEM0lWTzEzdDVYdG1vZ2thWjBMTGhwOVhUZk5uZmZ6UnNSTEFleWJvRGlRZW9wN3prQzdNYjB5M1A1MkxOck81d1RNZVVuX1NqQWlCLU8tV1ZGTlRnZmJBeG1TSkY2T3I2aDB6dl9vSnowdGtud0JTakdRRGMtSVF0aEtSYnE0WEtjczdQNDhKZkNJUDFTM21HUGJfRTdn?oc=5",
    "source": "AJMC",
@@ -2281,16 +2738,6 @@
    "date": "2026-12-04T20:50:57+00:00",
    "tags": [
     "Biosimilars & Generics",
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA Approves Obinutuzumab for Systemic Lupus Erythematosus",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNWZRNWk5UWR4cER3VmFTX1I2enBXdjVUZjdpMXJmNWVQRnpZS3ExZlY2Y1JHX1dNNXJUTFlKTC1nZkNjRUE4Y3FMcWlSdXpabWZHYmZuWE5nVmxnbDJ4ZnNpaTBDbmpJNWMxc3REZkRpeFR4UTRtUl85Tks1TVlhQjFiUG4xZGtvRDlqRWxYRTBZVzFMcnhaLV9RUF9lem1qZUlfSkRDdw?oc=5",
-   "source": "Medscape",
-   "snippet": "",
-   "date": "2026-12-04T20:22:04+00:00",
-   "tags": [
     "Regulatory"
    ]
   },
@@ -3632,6 +4079,16 @@
    ]
   },
   {
+   "title": "Boston Scientific (BSX) Wins FDA Approval, Is The Stock A Bargain?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMi1BWU80aGhXcmZzSWFLUXpsUExFTmw5alRiS0Z3aXlsOWtLQ1EyUFB3ZDVVc0VMN3lOLWZFRnpnNUYzbW5XelhodTVxeC1tV1VkQm5UQTlTLXRxWEpXTGp5NnZUMkp6eFZYMEQxOXFwVWQ1T1NYSmdyRkF2WEQwSkNKTVd5bDQ3QjJMNUZNdVpad2UxaGxlUXF5NA?oc=5",
+   "source": "Yahoo Finance",
+   "snippet": "",
+   "date": "2026-12-03T13:11:38+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "Lemba debuts with RNA-silencing platform, plan for series of spinouts",
    "link": "https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans",
    "source": "Fierce Biotech",
@@ -4691,450 +5148,6 @@
    "tags": [
     "Biosimilars & Generics",
     "India"
-   ]
-  },
-  {
-   "title": "Logistics & warehousing sector considers pharma industry as a premium investment segment",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHUWtkcjFNWjFLMVEzYWhVcGpXLXR5ZTRqdnZ6ZE5zRGc3cTZtUExLYS1xbFpQcGdmTW5EZFh6UGp5SVRQLXVXQVUwdmx1RGUzaUFUamlHQ01HNFJXVTdidmZwSWFEcWNtOTdJ?oc=5",
-   "source": "Pharmabiz.com",
-   "snippet": "",
-   "date": "2026-12-02T02:30:12+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Biosimilars can significantly reshape economics of advanced care in oncology & immunology areas: Dr Cyrus Karkaria",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1dkh2cG53d3JMU1JNVlJGS0JSc2VpVkc0QjVjeEhnejNZaU5HMXQ5VC1aYWdNLTcyWk5hNFhoZENqbGtlMWk2MFk3aGNEbmF5eEFPTy1fSVdJdTkzZnIxZzlEZi1Db3BmN1Fz?oc=5",
-   "source": "Pharmabiz.com",
-   "snippet": "",
-   "date": "2026-12-02T02:30:12+00:00",
-   "tags": [
-    "Biosimilars & Generics"
-   ]
-  },
-  {
-   "title": "Centre appoints 43 government analysts nationally to test drugs & cosmetics",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KQXVlZ0VZOUdrOW1ERUFWQmhMOTBFMjREMEY5N3ZCY1JhTHFXdlJUWlQ4S1BaUUItOFJKVjFlVXJYZUhGQldnVklDZkxXMXNMX3hVMmJURnRMTmttY0o0dUNYUmtwbmlGd2xv?oc=5",
-   "source": "Pharmabiz.com",
-   "snippet": "",
-   "date": "2026-12-02T02:30:12+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "6 FDA Headlines You Missed in November 2026",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83UGk2WDU5NEdWT3oxMjRDcEhYaHJPTzJ4eWJORzNvc0xqMmxGb3V1WU1qd0tQV1NRTTBrNF9BUEFnS2E5ai1YTGZNU0Z1ZXM3RkJEZ0swSHZXWmRtakdKdWwweEc0YzJhTUdHcnQzMjBkXzNiYkNnc2dMOTQ?oc=5",
-   "source": "HCPLive",
-   "snippet": "",
-   "date": "2026-12-02T01:02:34+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors",
-   "link": "https://www.genengnews.com/topics/cancer/ai-uses-whole-genome-sequencing-to-predict-dna-repair-defects-in-tumors/",
-   "source": "GEN",
-   "snippet": "By combining four types of genomic changes, HRD-Fuse captures relationships that conventional tools can miss, offering researchers a broader view of tumor biology and platinum-treatment response. The post AI Uses…",
-   "date": "2026-12-01T23:33:55+00:00",
-   "tags": [
-    "Biotech"
-   ]
-  },
-  {
-   "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
-   "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
-   "source": "BioPharma Dive",
-   "snippet": "New study results suggest Icotyde, a pill J&J expects to bank more than $10 billion annually, could be just as effective as injectable biologics for the tough-to-treat autoimmune condition.",
-   "date": "2026-12-01T23:15:00+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Top 10 FDA News Stories of 2026: Approvals, NDAs, and Priority Reviews",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PSU82TWNKdTBkYlJaZ1p2VDdlY19CaC1kSzRxZ0RMN09GakNSM0sxQ21vQWNkTVJqM18yUE5Vc2hTSVRDY3NJNnJtX19mbS1ibFdUdWlVYW9EWTVYQkFFSHRLcW5fMFpT?oc=5",
-   "source": "HCPLive",
-   "snippet": "",
-   "date": "2026-12-01T22:30:17+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Kura Oncology Q&A: Why long-term thinking matters for biotech teams",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM0ZaWG1QUGVpYzFMak5mdDhfaWtTMTk0b3E1UlROejA2SDdManZWVVlBSV9WQlhqQktsWTZfbGNVNkFQd3dtcjVldl9MYWJlRlhZY1JwU3YzemhuSUZuTFFNa1FaNEZCVWVTbnlEdEJ6NUQ5ZmVuWHlGbFVwS20wOVMyTVdES1dYRDNydDluUkFkOGYyVWxVZklKa0IyU1gzSWp4Zng4OV9RZ015ZHVtRVg5T1lqMFJNaUNtRFJTWQ?oc=5",
-   "source": "Life Sciences IP Review",
-   "snippet": "",
-   "date": "2026-12-01T22:26:05+00:00",
-   "tags": [
-    "Biotech"
-   ]
-  },
-  {
-   "title": "Medtronic gains FDA nod for renal denervation wrist access",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0xSMkVyd1dxdDBRam9zbkoxT09DS1BuM0dBQ0d0bXFLMC1memVCYTJ0N21tS3otRjlpSHBiU3JlOFM2b1NPLThXc1NHMGZlNWRNNEhVdG5nX1lVam11bGUyOFdGbFczZ1BPR2JHT0o4c3VBSVVGSjlfZXhWblp1SlBQNngyRHNQUHlSdU9aMnZqaS12S01CUnlCY3VuYnow?oc=5",
-   "source": "MedTech Dive",
-   "snippet": "",
-   "date": "2026-12-01T21:39:38+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA news in pediatrics: November 2026",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS1k4c0pscF9wSzktaENMZ3R5SGwzREd1ZVVOOWJpMnVzUFhpclFLZHVfbElCTVBTdy1PczRlbS1NaXlZQ1JMb3U1VVh0ZHc1RFNMZFU0ekdSeTVpbG9zMDU3dmYyYnREenRkbXFIWnVWMlZWZWRuX3hTRmoyOFJ0bkVlWkw3RDQ?oc=5",
-   "source": "Contemporary Pediatrics",
-   "snippet": "",
-   "date": "2026-12-01T21:22:30+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Supreme Court Upholds Copyright Board's Authority in Interim Licensing Dispute — Clarifies Limits of Statutory Powers.",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XaUVscGZoU1c3ODdsMm1NNE9KX0tteS1JZDdkMk1CX2E3bWdCTThsVGNLVjFPMFFOVVdGQTluZnBUSkdTZk5pY1VWbEN6eVFKbzg0T3VhYnBUYi1DQVRWU1F6Vkl3Zw?oc=5",
-   "source": "Lawtext",
-   "snippet": "",
-   "date": "2026-12-01T21:04:13+00:00",
-   "tags": [
-    "Licensing & Deals"
-   ]
-  },
-  {
-   "title": "Rising Stars: PulsePoint’s Shannon Toal has a hand in the campaigns helping to ‘push the industry forward’",
-   "link": "https://www.fiercepharma.com/marketing/pulsepoints-shannon-toal-has-hand-campaigns-helping-push-industry-forward",
-   "source": "Fierce Pharma",
-   "snippet": "Shannon Toal pivoted to pharma marketing after years working in the broader media space and is driven by a passion for \"pushing the boundaries of what's possible in healthcare marketing,\" she said.",
-   "date": "2026-12-01T21:02:00+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "As Vyepti ambitions grow, Lundbeck CEO keeps faith in post-2030 momentum",
-   "link": "https://www.fiercepharma.com/pharma/vyepti-ambitions-grow-lundbeck-ceo-keeps-faith-continued-growth-after-2030",
-   "source": "Fierce Pharma",
-   "snippet": "Three years into a capital reallocation pivot, Lundbeck CEO Charl van Zyl is increasingly confident that his company can keep the commercial momentum rolling into the 2030s, even as at least one major patent cliff…",
-   "date": "2026-12-01T20:53:00+00:00",
-   "tags": [
-    "Patents"
-   ]
-  },
-  {
-   "title": "Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration",
-   "link": "https://www.genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration/",
-   "source": "GEN",
-   "snippet": "The partnership will apply Biolojic Design’s AI-based antibody platform, which is designed in part to engineer “multibodies,” standard-format, multi-specific antibodies in which each arm can alternatively bind to one…",
-   "date": "2026-12-01T20:47:29+00:00",
-   "tags": [
-    "Licensing & Deals",
-    "Biosimilars & Generics",
-    "Biotech"
-   ]
-  },
-  {
-   "title": "Ronde-Cel Earns Breakthrough Therapy Designation in R/R LBCL",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTHptQ1ZLQ1hYeFJOZlZCWHVPNmM0Y0MwRHA2cTBnek02dzlTTkwtXzl1Yi1pRUJua0UxSDJsWWNBOFZwV3IyUjAtbE04TmV6Tzc2WGxwYzBfYzBITjNjd0hLeFZSemN5WWJWLXJLYVFBWlB1aHB0NnNHY1U5c3ZyY2tkTW00Um9oVHl6bDNQZnoxSGo5QkxXY2JEQVhEa3RxLTF0NkRmYjg?oc=5",
-   "source": "OncLive",
-   "snippet": "",
-   "date": "2026-12-01T20:24:17+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Sandoz launches aflibercept biosimilar to US market",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORENaUWJ3RnZkaXAwRHQzMG5hRFIxekczT2c0RVBfTjl5MnluaXlidjZqRXhEMkw2dFB4ZG9lVDBsSndLd3dFek5mQ29HTXI3ZldYR2kwZ1NHWVpnMUlGaERHRy0ya3JRc2JtNWxtZzh5ekcyZml2cGluOGZZVzAwVnpGZ1BYUzVzcjllQXFaaXZmOUs1VHFmTnM1WnQ0UEhWLXM0LVVhUQ?oc=5",
-   "source": "Glance by Eyes On Eyecare",
-   "snippet": "",
-   "date": "2026-12-01T19:41:53+00:00",
-   "tags": [
-    "Biosimilars & Generics"
-   ]
-  },
-  {
-   "title": "Is Abbott Laboratories (ABT) Cheap After Its New FDA Approval?",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0lWWGFscUIyVm5OLVE1Sk1IbnZJV21fcndmR0JEX0NlNWFfSDlOSlFsWXNRNVZ1VGszMGpGQUZaOUhnU1o4OHJMRXJRUElhaVY5cDUxbG9MSkwxRWZlUTNIY1NJT19tLUlFeFhzTlpFY2YtRk5TUzFHWktaRldMMlhUdFg3WE8wSHdxOGdxS3AyRnFFX3U3ZWt3?oc=5",
-   "source": "Yahoo Finance",
-   "snippet": "",
-   "date": "2026-12-01T19:10:58+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Alterome picks up $140M series C to advance oral KRAS solid tumor drug through clinic",
-   "link": "https://www.fiercebiotech.com/biotech/alterome-picks-140m-series-c-carry-kras-candidate-past-early-stages",
-   "source": "Fierce Biotech",
-   "snippet": "Precision oncology biotech Alterome Therapeutics has raked in a $140 million series C round to support an early-stage clinical KRAS inhibitor for solid tumors.",
-   "date": "2026-12-01T18:48:00+00:00",
-   "tags": [
-    "Biotech"
-   ]
-  },
-  {
-   "title": "Oncology Drugs Fast-Tracked by the FDA in November 2026",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaklLZE9odF9oLVUzRDdIYzVuVUlUTVo3Rl92eFhCZXYtaFRHeUU3TVNISnpKZ05JUlhIa245VXJ2U1BZeVhVaFNJdkZkU29UVnE4a0xxeG12U051RFB0ZkNmcHZIUmYwXzk4N2tlX0M4RC1jM3ZIR3BBYlRrVllMdGNGNF9QaktLVXl2RE8wRG1pdnVrS0h0N2xRNVdyOW1RUHMycw?oc=5",
-   "source": "Oncology News Central",
-   "snippet": "",
-   "date": "2026-12-01T17:59:17+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Abbott nets FDA approval for next-gen Amulet 360 heart occluder",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU21QMVo1c013MlFNSXY1Q1dna281aU5tTFI4eVZfcm1YU0ZZUkxfN1VjcXgzM0l4aE5MOFh2aU53cVU5b1M3VURlNDQ1V3BWajNEajhBOFE2NnB3aUdPX1Blb2dKTXFKY29JcVVEdWpNOUdpUnk5MlZsRllwejRXUGhrOUZoTWo4b0YwbFUyZUN0TkpkNmc?oc=5",
-   "source": "MassDevice",
-   "snippet": "",
-   "date": "2026-12-01T17:51:06+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "IQVIA launches AI model to ‘identify and mitigate risk’ for speedier clinical trial outcomes",
-   "link": "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
-   "source": "Fierce Biotech",
-   "snippet": "IQVIA recently launched a new model to help predict clinical trial outcomes.",
-   "date": "2026-12-01T17:38:00+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "FDA approves Abbott’s next-generation LAA occluder for reducing stroke risk in AFib patients",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWHNaQWN6cDlRYm1OcEZGemZkNlJheGpHZDhJS2FlSWdMbmJZQ0xKVXlKN2x6VlpQMElqdWxkQ0xsTV9ZeEcybm1TT1RrTmJFd0xjNzFFNk5kT25lTFZXTTJYQjJSV0xfSmxmX2xpX2xoNTdnN3dkVFk1ZGlDZnBkSXlHaUJobkdSMXpMd3BrcG9lc1gzU3k2bF9sMk81UE5jQVQ5bTRRcWdPRWFUcEktSG52aG9RV244VGZjZlF6MnZlQWVldE4wd05MX00wNWhpdFB2bGdaLVY5MHRIbWVjSmxn?oc=5",
-   "source": "Cardiovascular Business",
-   "snippet": "",
-   "date": "2026-12-01T17:36:50+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "MLTX Stock Extends Gains To Eighth Session: Wall Street Increases Chances Of MoonLake’s Lead Drug Approval After FDA Accepts BLA",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVEhSR1Fnckd6djJrcWNtamxoYkdIOHVFaUoxUHRTNHczR29oOW9RU2gyR2RBM3RBUDU1bnM3UFlRVVFfQjVwSFFkeTNFNXZaZEVGZjk3WVNMaFh3V0Y3VXZCdkhGQW5UNlJ4SW92dnNSNkg5MW9nc1pLaVlwQVNfakRsMkhWTEpQTzV4M3QwdTF3TGFfZTczanQ1SWtKaWR6cTQ0MmNLWGdQa0dQYUw0LU1qSjF2alJ1WktKT0VlR3JNZ3BxSXlxTU5Gc2c5NUN5b21GUjBVYkZxYUJQaTNsSHk5Mi1QSUdMZFFQcllZaTlKZ2dDaUJQS3Z0TmVNbWxBeEhnMWtROERKa2phN0w5dHhkQTktU0U?oc=5",
-   "source": "TradingView",
-   "snippet": "",
-   "date": "2026-12-01T17:36:23+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Azurity Pharmaceuticals Announces FDA Approval For Bacfenssi® To Reduce Surgical Site Infections After Colorectal Surgery",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQcTJocWxBNnBGcmlMUlRReVpBUFpCTUh0bHdjQWpBemhZVWc4Y3BlV2lydTFjNFlSUW5xVG1qX0ZNNnhvMDJLWnV1em1YOVlST1pzOGtZZWwtQlluRFIxZEtlcWhaU2wzRTdIcVhXdWFuLW5TM1Z1NDBpanc2U2lMenNfcWRHeDZtcU00VjFaYlE0UzZrQ2h2RkhyOUEwTElXSmdJcDRpRFlweTRsd3lyaGw0YkxsUVVHTXhpWk8tVmdNZHdCaU94NDBiZXRpNm01LXpDQVhlNVdPeUhmNHlTUU5scmRMbWloT0NWejFRd1dSeEpBNUc3ajV3ZFNQQWxkU3pSRjZ5VVI3OVJjVVVBOTc4cWp0RzRBenc?oc=5",
-   "source": "TradingView",
-   "snippet": "",
-   "date": "2026-12-01T17:34:21+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "GRAL: FDA approval may ease adoption; reimbursement and guidelines remain key growth gates",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbXRIZG5fUVhJbTd0MXZLX2hEbmJOc01XeFYwZG5ta1diYW9qNm1ibVV3cnBlZGc3bkUzeUFmWkt0RWlvaVBSa0ppM3lzS2NJSG55WUxobVRTSV85VkZycmlaM1JuSkR2a1FCNElmRFpxTUNldXcyeDVGQlM5YTV1MHlNM3JrSW5WRE1NcHJ6U2ExVVhVcmd0QVAydzZVOFFOZks2ME40TWhsSjdxQXkzbzMtOXlIUVFjMVIxVnBkZmRBM252amZQQjRXUGN4TDNIb1Z6Ui1uNlo3RjB5dFFtM19PRi0tUjdOLVFDZkVqM2NzaE42OVdPRVU4TGVrVXUwRHlCS29B?oc=5",
-   "source": "TradingView",
-   "snippet": "",
-   "date": "2026-12-01T17:32:31+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Azurity Pharmaceuticals Announces FDA Approval for BACFENSSI® (doxycycline hyclate) to Reduce Surgical Site Infections After Colorectal Surgery",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUWV3NTdoMXBDb2R3bGJSd0NSV0Yxa2Qzc0xmUHhrSkZJY2lHYldFX1huZGN6eXp2UTN5WDZTMC1EbEdUcE5EUi1EYzN4cUxVZTQ5SElxMHNRN3R3akktWG9zU1M3cGtCeFE3c2JoSG5ncU81VlRuYXBQZUU3VGJZaWtuWU5kb3E1RUJqYTA5dnpVanJqWXU2Ni0tcGdtdUhPNEVvYVJwSkFfeDQ?oc=5",
-   "source": "Yahoo Finance",
-   "snippet": "",
-   "date": "2026-12-01T17:30:00+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA Oncology Roundup: November 2026 Approvals and Submissions",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRlpGU2JrVlBLN05mbXdma3RfaEk1cTN3M1lPZURfZnYyeXVIdkt6X1gwQV9lX2xZRjV2MU9WbFl3Y2Rsa0t4X3hYMVY0bUZPQXZZRHY3eDNfb1pKM1dnS08yWVE2dmR2eVdTcThhc05HbVM5REE?oc=5",
-   "source": "Targeted Oncology",
-   "snippet": "",
-   "date": "2026-12-01T17:25:51+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-   "link": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
-   "source": "BioPharma Dive",
-   "snippet": "Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies.",
-   "date": "2026-12-01T17:19:00+00:00",
-   "tags": [
-    "Licensing & Deals"
-   ]
-  },
-  {
-   "title": "Congress Is Being Asked to Rewrite Drug Patent Law on False Premises",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYXZKTlNTbzFtaGtldm9hLS04Y2xHV0kwazQtcFBJeVZBY09zQlJ3NU9DcWRKRldWNVNkVVZ5VVp5cS1RTEdoSjVtRjhzR0hmU3BIMHBoWEU3a2x3b2MzbHRfV3RaOVd1bnQwQ1lnRS1rMHRIbjRKZkNUalBuc3dyVWtHUnB3T2NJamhFcF9KMkVUODRfYWRQeVZoM3lVMWNsM0p1NGZn?oc=5",
-   "source": "IPWatchdog",
-   "snippet": "",
-   "date": "2026-12-01T17:17:32+00:00",
-   "tags": [
-    "Patents"
-   ]
-  },
-  {
-   "title": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
-   "link": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
-   "source": "BioPharma Dive",
-   "snippet": "The deal hands Shionogi full control of a medication U.S. regulators turned back in 2023 but has since come through in late-stage testing.",
-   "date": "2026-12-01T17:13:00+00:00",
-   "tags": [
-    "Licensing & Deals",
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA Accepts NDA for Darovasertib/Crizotinib in Metastatic Uveal Melanoma",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNkxOMDFKNi1VZ2tzY1NsMmdySE4zekdmOEsxbS11YmlHbEVhVkZEZzRmZmliSjhSbVJUSUJjVm12UW5mSHE3MWpRRW8wNkt6RlFwdi1RYWFPUXpvQjUwbFF6d3cxTTFEODJ1aFJXMTFLVDh2S1lFM3dBbHlQcEE2UG9SUWtpRWlHeEdUU0FkeDlVYU9SWE8tTlZUVnhjVUZMVElsd0Foa1JldUE?oc=5",
-   "source": "CancerNetwork",
-   "snippet": "",
-   "date": "2026-12-01T17:09:55+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Following Qulipta, AbbVie scopes out menstrual migraine prevention filing for CGRP blockbuster Ubrelvy",
-   "link": "https://www.fiercepharma.com/pharma/following-qulipta-abbvie-scopes-out-menstrual-migraine-prevention-filing-cgrp-blockbuster",
-   "source": "Fierce Pharma",
-   "snippet": "Some seven years on from the CGRP receptor antagonist’s FDA approval as a migraine treatment, AbbVie is laying out the case for Ubrelvy as a preventive medicine for women struggling with migraine attacks around their…",
-   "date": "2026-12-01T17:08:00+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-   "link": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
-   "source": "BioPharma Dive",
-   "snippet": "The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term.",
-   "date": "2026-12-01T17:03:00+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Medtronic Wins FDA Approval for Wrist-Access Kidney Nerve Catheter for Hard-to-Treat High Blood Pressure",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzViYzg3VUlseGVJSEd3TkJnbjVWUG0xdnd2NGtocVlLQ1NrRTM2UDFyTnJKSU0xZmZZTE5pS2JVQWdwRW5NMnhBRFVjVXZwUHNBMk4yZ1U1dFR4NVluYjVVTEw1R20zaDNkd0dmUVZKRF82cjgwRm5HQUdTRU94ODJEUl9vTlZyemVFUDZnVUw5VVNmb1RmWkdn?oc=5",
-   "source": "Medical Daily",
-   "snippet": "",
-   "date": "2026-12-01T17:00:07+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA Grants Accelerated Approval to Dostarlimab for dMMR Rectal Cancer",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcncyaHpmWGZxa1NoQjVOTk9pWmFkUUE0UExUbzFRcGFyM2xCaV90NkNGSEtxWnZhdDBYWnA1eHpIN3EzRVc3a2hTNmplMFhsYkh1d1JiQUJBN0tFc0xkVFdiVHFVX1drQjlHRWV6UzFlaEFWdTFYQ2ZHUGFaTm9UQm81aEo0Qk1tV3lMYzZGeHBHbWtuazRfTlFHNA?oc=5",
-   "source": "The American Journal of Managed Care",
-   "snippet": "",
-   "date": "2026-12-01T16:41:35+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Qure.ai receives two new US FDA 510(k) clearances for qCT Lung and qCT CAC",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVFd1bjhER2VCN2dVTTRaUlZoYXUxMnByWF9MSEdhNDMyNDRtY2pCdUZDMTRvNjUyQ1ZkNV96MnJrRFAtbVBJQUxwYlhmamZIMnlLQnlRRHBsTzlmRXlMcnF0YW45el80Qk5oOTI5Nk9idkN0OTg0d25jeGNCeU83NHFnd3NuOG45dy1vRU1jbzlWZTFjZ29wWFpJamgwNE83cnlKcHNMeXR0VzB4Z0FCODY4WUlZLWFQZEx0SGxLYUpCdw?oc=5",
-   "source": "BioSpectrum India",
-   "snippet": "",
-   "date": "2026-12-01T16:40:35+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "What Are the Cells Trying to Tell Us?",
-   "link": "https://www.genengnews.com/multimedia/podcasts/gencast/what-are-the-cells-trying-to-tell-us/",
-   "source": "GEN",
-   "snippet": "In episode 2 of our 3-part podcast series, Antia Veal, PhD (Senior Field Application Scientist, Molecular Devices) discusses how researchers translate cellular responses into meaningful biological insights using…",
-   "date": "2026-12-01T16:14:15+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "FDA Grants Orphan Drug Designation to Lisaftoclax for Myelodysplastic Syndrome",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5",
-   "source": "OncLive",
-   "snippet": "",
-   "date": "2026-12-01T16:13:37+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Medtronic wins FDA approval for radial-access Symplicity Spyral+ renal denervation catheter",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN292cFZiZTducFpicmZjV0tOcmRDZnRyRUQzLVJUdTVCeDl2Q0ljMGxPTE1Cdl9JZm9SNzQ2QVNFWVlaODRzR2Q1MGxRdGJkX0lmT284TmRxRnFUQnVPNjBNRF9kMGc4UFVZOE14aS10cTQ5c0xVbFFVdjdkR3VLaHlzVGRfNHpWLTFF?oc=5",
-   "source": "Mugglehead Investment Magazine",
-   "snippet": "",
-   "date": "2026-12-01T16:01:17+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "How Patent Linkage Shapes Biosimilar Launch Risk in Mexico",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMzNYUktfbXhIQ0FuMG1TVnBtQm16dzNYZ1NRS0U2cUlBNEZ6TFVUaDlOVUNSZFpWYklMT21LVUlyQzdBcXVfb3FlcE5VblBJQlE2NVJLSVNCOWRoTnZsVzdxY2JyTWlsS05TQS1fVnlIRGluVUZiZ3luSlJST1VXeXBoV2p3R0xGcURtUk9SVFNhYUR4aC1fY3dxOA?oc=5",
-   "source": "Mexico Business News",
-   "snippet": "",
-   "date": "2026-12-01T15:54:44+00:00",
-   "tags": [
-    "Patents",
-    "Biosimilars & Generics"
-   ]
-  },
-  {
-   "title": "Amulet 360 Receives FDA Approval for Stroke Risk Reduction in AFib",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMURGZ1d3M0hoY3FsM1VHUFdkUExpTFJTbktsQkpwT1BuQUhJaFN6bGdHSDdWaVo1TGFHTndINlNsQmd4QW4zOWNHVmEwWlhmZ1NfOXNvaENYUDZTdTRVUE9OQ29IYU04TzZ4TzlWVzF6emVsMERyVERYNDU1RTNMX3pRekpKdEhNWlEtWlNyazBmdGtxQzZpYWtHOA?oc=5",
-   "source": "HCPLive",
-   "snippet": "",
-   "date": "2026-12-01T15:50:47+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Symplicity Spyral+ radial access renal denervation catheter gains US FDA approval",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVUQxMDNhSm9pV1Z2ZFZpbks2bU81eEdZWlBjQ3o5NjhXcEJIRERQVEZFQXYwRU95aHl1c0MzSEFzeUlaVEl1MVBkTWQ4Sks3QTVrU21hNlJ4NlA5OEZXY2tqZ2JYZlFMdzZab2tIaFp4ZHUyeGIyRk5RT3hwT25IaF9xNV80cTZrUzd0Uy1teVNvTVVjTEJxQUNTdWdjcjJwbDlLOTRONmVzZw?oc=5",
-   "source": "Vascular News",
-   "snippet": "",
-   "date": "2026-12-01T15:50:09+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Sara Brenner Named as FDA Acting Commissioner: What It Means for Sponsors",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ3BCTXhZNW9jYl9iMTlodFp3a3hlT05aQ2d2cEMydXBDaVN4djA5dTAydnZ0dDJLbHBuZm9jSFJGQUNhTXdvOGxibmR4VHl2a2dnOGJ0ejAwZC1KNVVPdlRIWWdNYW5ycFAxNUUzODRjelEzU0pZcVhyVlNaUzgyTHBKWGU5cER4STZIR29SalJhUHZmSzhyVzdoWWFWMTA?oc=5",
-   "source": "PharmTech.com",
-   "snippet": "",
-   "date": "2026-12-01T15:45:39+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA Approves Radial-Access Symplicity Spyral+ Catheter for Hypertension",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZjhZWDNsZFlhb2lXaDVxUDBTUDllY3ZST3JaaGdkQkRBdEpaVWNHRUpiaE81UTJZbzlzQzM5cTN4TGYzV0tPYWNYOHZ3ZVQ2ckhLcTZZQUFSeFRnbnBWUDV3UFZ1QVFsc3VON3NWSnZXSFkyemF6VE9ZZ1R2ZHotWW9FbTdYRjZ6VnpaZjVoMnRRVk5EenotS0ZPYm9iOXdj?oc=5",
-   "source": "HCPLive",
-   "snippet": "",
-   "date": "2026-12-01T15:23:26+00:00",
-   "tags": [
-    "Regulatory"
    ]
   }
  ]
