@@ -1,7 +1,7 @@
 {
  "title": "Startups Pulse",
  "tagline": "Auto-updated news on deep-tech startups, university spin-offs, incubators and innovation funding",
- "updated": "2026-12-20T21:39:46.040712+00:00",
+ "updated": "2026-12-21T05:45:29.956437+00:00",
  "tags": [
   "Funding",
   "Deep Tech",
@@ -11,6 +11,71 @@
   "India"
  ],
  "items": [
+  {
+   "title": "AI deals keep VCs busy as investors line up over half a dozen bets in year-end funding sprint",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVldCaXkyZ2dqaDREcE5qRVJhbVZEU1pCYjlteWpmeHBnSkE0VE96aEFZMGVUbXFqVVpRazYwSkI3VzBWV2RtN3lPWVgtVkxqNzhzMUdFbHJOcmVnanZDeWJWUnFfWi1TaFJFdGdxZEkyZUFyNXExLWxwT3ptQ0RyWUE0a0g3MW1nRmg4NGFpYzktNlk2SXljUmI3T25VcWRWSUV3V2tVbUY5NWVDbnZDT3pXcEVjLXdwZ2lTUDZvNXh5ZEo0bEJnSS1ETF8ybmtYQWN2Rl9aamM0ZVVNQVR4ZWJnWm9DZmJVLWd5cWJkb9IB9AFBVV95cUxPeEdyaXZFYmNvejRLdHNTUkd0M3ZHYmNfcnhwek81ZjJnZFpVMXNGYnk3Tldad0s4ZnJQT1hNZ2c2bVFfazJWeGdOOEhHLThfOXphOG5YTkRnSkJwUkNweG0tOUxzNm5FNFVNckhCUnZKVDNaY0pJcEdDZGZMUFV3SGQtYnVSNW9UdGllYXI0aHJfTVRKTlN1WTdHRGV0RXNsS0FnSkhoVzFTQnpURFY5d0Q2OU5MS0c4VXl4TzliWXZ3Q082QmJNVVVOS1RLdUpBNm5PZmh3eFJBTm5HMmlHa1dReWNWWlNuLWdxT3B1bm05U2hD?oc=5",
+   "source": "Moneycontrol.com",
+   "snippet": "",
+   "date": "2026-12-21T04:35:40+00:00",
+   "tags": [
+    "Funding",
+    "Deep Tech"
+   ]
+  },
+  {
+   "title": "Blume-Backed Flash AI To Shut Down After Failing To Raise Fresh Capital",
+   "link": "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/",
+   "source": "Inc42",
+   "snippet": "Agentic commerce startup Flash AI is shutting down this month after failing to build a business that could fund its…",
+   "date": "2026-12-21T04:32:17+00:00",
+   "tags": [
+    "Deep Tech"
+   ]
+  },
+  {
+   "title": "Investors chase India’s AI startups as funding and valuations soar",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSEc4a1FCTUJfcmpvQlhkeDhUTmRxMHRXdS1DeVUzYWRhRmIyTkdXNVM3ZnF5eXB0LW10SC03NU5xSnJOZm5VX283SElLa0x3Qy1YQzNtRHpSVnYtUEIzYkg5Rm91bnJNT3dXaWVPRy03VFlicVMtaVNFV0tMeFJ0aHdreWlVRTNkeENfZUJ3R3RQck9ncVIzMTM0NjBPTmVFeHY1cjZ1dVF3RnJWZl9QQzFJSlNLY2Jwb01yX3BWZ1NHMUZHVUt3N3VIY9IB0AFBVV95cUxPVmRKSTBNd1JCUWtRNDMtTWFxWVVaSFdsUW1teTZvcG85M0l1R1hVdEs2WXdnSUg2bVV1OHNybU41a3BZREt3akMybVloRzlEc2t6d1RLT2dZR3NuZEpYUGQ0eDYydThFS2FIV0U5c1pfNFBYMVdpZzc4akdxMDd6TVJwZWxYZTBOaUVsdnBrUFpFdTkyejhQSk9kekdmeGZfX3FRNFRvTzVXRzJQdHhRUng0ZmtjQW5Rd1RNUkFqMEpWOElGbmhheE5UZzhOcGRw?oc=5",
+   "source": "Livemint",
+   "snippet": "",
+   "date": "2026-12-21T03:30:22+00:00",
+   "tags": [
+    "Funding",
+    "Deep Tech",
+    "India"
+   ]
+  },
+  {
+   "title": "Lending Tech Startups Tap Public Markets, But Will Investors Buy In?",
+   "link": "https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/",
+   "source": "Inc42",
+   "snippet": "Digital lending has found new momentum in India, thanks largely to a number of new public listings and their ability…",
+   "date": "2026-12-21T00:30:29+00:00",
+   "tags": [
+    "Funding",
+    "India"
+   ]
+  },
+  {
+   "title": "Petcare brand Nootie raises Rs 11.3 crore funding led by Kairon Capital",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcmN3Ym4tMUJ2TG1qQ0syU0RiclIwNXQ4cW1TYl9ETjFOMzdMYkpnZnpKN21mVnJqcTFDMHNUcElkd3pBTThaOU9laGJsTUJHNE9TNlZVdUNtQ2FQX3B5dE55V1Y0ZjJXaC10RkxEUW1mLTNNdFFXMHJmc3VPdkZLMEt2TEk4SHBOWkw1cU00R0VJbWxLczhXT2JSc1FIRndROXJUZnJiWGk2YUVWT1FtaW02V3BpbzJyRC02ZG5iSDVyeXhqZU1xWGxCMUR3ejhHTU1ndk5waVJsdmhEaHd6YdIB2gFBVV95cUxQNi1wQU5DVGZtVVNyUENMMjJyZlA3UXlzcjZ6ZVBMRVRBR0l0UVlSUEk3QVhsVkdRdW0ybGtNUUFLeGFCX1g4S2Z2d0lIQ24yYmhsSnpGTVFJYWpGWDdxQTd1eWpYWHY5QmVMRWNGR3poTlIwalRVeHczZnhsYnJHQmtlZDR0UDdGTEJ5Qi1LQjdscWY1eEdOOHBpRDZZdXBjS3Q5bDZhUFFKa3RoZzlyS0VDVGQydDZuR2JhaTRKeWg5ck8tWXB5YlpzRWYtcVZWM2l5aDRud0NTQQ?oc=5",
+   "source": "The Economic Times",
+   "snippet": "",
+   "date": "2026-12-21T00:30:00+00:00",
+   "tags": [
+    "Funding"
+   ]
+  },
+  {
+   "title": "Startup India, Make in India to be new buzzwords in next 2 decades: Pathania",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNE1jM1g5RGwyQWRYRGdwZkZ3c1VOOFRQWjBVa1ZUeDBua0lJMmlUUnc5NC1iY1FrN2dVc1dkaEJPTDktRmc2dExPNGpVZ0RvNmhxSWJqZ0NERjVmUWNBRUU5ZjREbHFYS1UwNnlzZDA5a1ExUExrbXVhQ2FETGdhVjBXbXdfLW9QTVpBSGdDS0tlc0sycURFN0lNRXkwZy1KUFFBUlphWUxLQdIBrgFBVV95cUxORkM5NjRodm9LcnZjcUhWR2dHcWtlcnZjQjBiVUlRVnBsWVI4d0Jfd0FwWXRUZWJXRjZaQ0w0dVc5RGNjMU9KVmV2MzN6dWhKdWZ3a01LeDIxWW94Mjgza0NMeFJzUGllRzRKN0NtdWpSQWR4WTdwTlRxWFphZ2VqMnZDVHhsTDFUZF9lQkRMYVZUNFI1bzd0dVlDRmJfWjJlODBLVjJCeUFocnZwY1E?oc=5",
+   "source": "Daily Excelsior",
+   "snippet": "",
+   "date": "2026-12-20T22:49:12+00:00",
+   "tags": [
+    "Incubators & Programs",
+    "India"
+   ]
+  },
   {
    "title": "Startups",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMZUVmM1d3S25UbXVtUHpYVl9mbjR1RlMyaWJRWkJFQUpESUg4Q3hYczdHT2NEUHVybV9TWk51LThYaUdYRjM4dHRWZTBucWlIdXFPZ01rLUNrUi13YWdTQ09vWjZrc3NR?oc=5",
@@ -113,6 +178,16 @@
    ]
   },
   {
+   "title": "Iim+mumbai+innovation+and+startup+centre",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWk5oZVEyWm1DMVJzM2xLV3NXSVhOYzBaS0lKWHFGUHdTTHpiTjVaUzVzR0JUalVBYzlFbjd6VUZDTEhRb09wWFZlMFJuaTlXRks1NVU1dXgweFNvblVlU2dkT016V0NzVTV3Ujh1Wi16YXpBb0l3R192eV9kck4wbXRMUUh3SkQ1VldMVTd6UQ?oc=5",
+   "source": "ET Auto",
+   "snippet": "",
+   "date": "2026-12-20T07:03:19+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
    "title": "Govt rejigs startup credit guarantee scheme: Eligibility, loan limits and govt cover explained",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYnM0ZUFaR1Q5SjZhcHNZS1BiZDlIY0JfR0RVMEI0R2hfTXh2Rlo2dWVEVjh0S3NYZndKOHdFeW9zbFlYV3ZaMnpKQWRwSW9JRVY3ZVViZVRFOVduTEZLM25oazZVbEROYzEtemVlVW5oZTF3VVYwU1gtdXRzdk9CelZhY0RMNHBON2VVNDFDMTdLTGdrdXRqbF9nbE44QnpSX3JMaTM2RWVlbWd4YjVQVG9ZWUhvY1VZMjFaRXlPOGZzNlRlSnprQnh0THJtOXhrN0JGN2NUR2VlcDB6VnRxaThLV3ZiWWJ00gHuAUFVX3lxTE1hckt5ME0wWW9XY3l0Nmp1YjVxeTNSOVd5eWdPVm1XQmlJMWM0UE9yNy1pUVVfaEphckE2T2NUZU5zTUE0bUM0YVh6MC1IZHItSU5kX2JzY3VKUHY4M2pGaVFpbm5VSmxIczVscVBrLXNYRXI5QWx5WEQtR044Vm1waHhRMFRqQWp1ZW16YUlKblhpdXdxemdYaGNrUklSZ0dKN2hacjhhaEdOSldaWEZaRHFFT2ZjSFdqV1dhc2o0OXNUN2JJazNiM1BBcGlIN3dsb0FDOE40bXJaY3M5V3lnRDJnbzBXR0hKNVpxRWc?oc=5",
    "source": "ET Now",
@@ -120,6 +195,16 @@
    "date": "2026-12-20T05:57:48+00:00",
    "tags": [
     "Policy"
+   ]
+  },
+  {
+   "title": "Startups+in+energy+sector | Tag | energy",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtdThtWWVWTFdSTFRaRmJudGs4N3BhMHltWVFVeXRobWR6cXVtdW5LQ21JYWo4WFRnbnJnNHM0dmJqczFhYTEtZFhRYU95N3Vqa0J3c0pNNzg5eDNuQUdieHFEeXNQWlZJbWRMdy1VNVlRSUxlTVMtN2o3ajBLdw?oc=5",
+   "source": "ET EnergyWorld",
+   "snippet": "",
+   "date": "2026-12-20T05:21:15+00:00",
+   "tags": [
+    "General"
    ]
   },
   {
@@ -431,6 +516,17 @@
    ]
   },
   {
+   "title": "OYO Goes Public, But It Is No Longer the Startup India Knew",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUlKLWxRVjk5eFlGUFRIQ2s1bnZFVnBZWEVyVHhJLUdVdVVQQWtHUFdoNnpCaS1TYVp5MkhORWk1bWxiVHdhOTl6ZVR2OWZKNHJZb19KUU4takwxc0t0RW5ZUG9USmh3ZWV0ZEtfQXM3SDlYOTM5WTJndG9BQUVCeUVvREh5ZU03MU5FemJGcVlLbjBlY1N0UFlkSzdVY0hHbnpRaFJ30gGmAUFVX3lxTE85SUotbFFWOTl4WUZQVEhDazVudkVWcFlYRXJUeEktR1V1VVBBa0dQV2g2ekJpLVNhWnkySE5FaTVtbGJUd2E5OXplVHY5Zko0cllvX0pRTi1qTDFzS3RFbllQb1RKaHdlZXRkS19BczdIOVg5MzlZMmd0b0FBRUJ5RW9ESHllTTcxTkV6YkZxWUtuMGVjU3RQWWRLN1VjSEduelFoUnc?oc=5",
+   "source": "CIOL",
+   "snippet": "",
+   "date": "2026-12-19T05:26:12+00:00",
+   "tags": [
+    "Incubators & Programs",
+    "India"
+   ]
+  },
+  {
    "title": "Indian+startup+funding+gap",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObDlhMXM3eEJnU3h6MklQb0lvREQtNllud0VCQVhyOG91RlhycGJJeW1qcENtdlpHWkh5OHRXaGcxdEZMVjhwU3dnb1ZJSHQ4T2t0UUxidVVkeHBaeEsxWFR0UVpWQWpGZktQalY5N29rSW9DM08xYlZ5OG5mcjFqVzFySDQ0Q1E?oc=5",
    "source": "ET Entrepreneur",
@@ -616,6 +712,16 @@
    ]
   },
   {
+   "title": "Startup+funding+challenges | Tag | bfsi",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByMHp3SF81SUVleUFHX2tJUkp3dHVmLXRBYWVTeG0tZzQ3alpFS3Y4NVlxZlE5NUVDbVBZOExiVmx6UlRBMEJCQjZwQ0NFMGN4eW00c1k5SGRKV2hJSDNyaUJjWkM5YjFjNlFuci1rOGdZUFJGSTJta0NiTWI?oc=5",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "snippet": "",
+   "date": "2026-12-18T16:21:18+00:00",
+   "tags": [
+    "Funding"
+   ]
+  },
+  {
    "title": "Hsbc+startup+funding+india | Tag | bfsi",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vblRCM0lQakZEbTFMWk15OXNVY1M1Y3FobVNaRUU1bld5UUZ4a1VvaUhfQnF6MHhZTG5wczFfeGpBWkdEUVd0NlpiRFh0T19SbFFBb2lkWno2RmR1LVJWYktzVkNQdkZlMk4zZjQ4ckppSk45ekp2THdHaHA?oc=5",
    "source": "bfsi.economictimes.indiatimes.com",
@@ -709,6 +815,16 @@
    ]
   },
   {
+   "title": "Tech News | Startup News | Funding | IT | Crypto",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDdVRzVDNFFTTHNiWTBlYy1yR1EzQjhxdml5LXpjV0JlQWRLc3M0N0NPRnA3b1ZPQlc1TEsybmNidG5RY1pmeTJhM2FkeXRkSTQtSk1FOEJ4Ym8wMzRBQmN6WUFaRGVGaUdEV3NoNWlmbVk2Zy1iQVoyYV9hTGFwV0M4VEZ5U0pWWUZsU2FfWQ?oc=5",
+   "source": "Moneycontrol.com",
+   "snippet": "",
+   "date": "2026-12-18T13:31:28+00:00",
+   "tags": [
+    "Funding"
+   ]
+  },
+  {
    "title": "Paytm’s First Games Gets Interim Relief In ₹704 Cr GST Dispute",
    "link": "https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/",
    "source": "Inc42",
@@ -746,16 +862,6 @@
    "source": "Venture Intelligence News",
    "snippet": "",
    "date": "2026-12-18T12:25:23+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "Tech News | Startup News | Funding | IT | Crypto",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ1lBT3RPVW1vTmR0NnJ4TjhLSG1GMnFYY2l2eF8zQmRFam9JcTlzaTBlcUNQZS1wZzNFTXV2YlBuMkpzVVRSMG5hS3dyX05yWEhNUnAycFhkTVdtSGo5UTlZRFRmcmlsM0s1TmtPMnZYU1ZEY3dqZGJvUWVVVXpmTEJoVlN1UUxmRU9XdmVIdE82OUZXRHlNc2MwUQ?oc=5",
-   "source": "Moneycontrol.com",
-   "snippet": "",
-   "date": "2026-12-18T12:02:10+00:00",
    "tags": [
     "Funding"
    ]
@@ -973,6 +1079,17 @@
    "source": "ET Entrepreneur",
    "snippet": "",
    "date": "2026-12-18T08:46:18+00:00",
+   "tags": [
+    "Funding",
+    "India"
+   ]
+  },
+  {
+   "title": "India+startup+funding+news",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3dKQy0zLXowa1o0VHAwY1NVN1ppZHpfOGw2SzJvY2l2UVFpN3J3ckY0cFZoZkVEa2tzeXB5Ull6bWNUMHVOSHE5cFZEVl9fOUtGaHVjbEtVWE82Q01hR3pBX2xGZFg4VzdsZnR2N0hPNVNodFdUOHIzOUt1VFFYdTBLNm5QME0?oc=5",
+   "source": "ET Entrepreneur",
+   "snippet": "",
+   "date": "2026-12-18T08:46:13+00:00",
    "tags": [
     "Funding",
     "India"
@@ -5063,120 +5180,6 @@
    "date": "2026-12-10T16:12:50+00:00",
    "tags": [
     "General"
-   ]
-  },
-  {
-   "title": "Frido raises Rs 250 Cr from Claypond Capital and OrbiMed",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYU5ZOFpESXU1a3lqZGF4NnhyWkV1aFZ2b1QyYnNOMDlqb3NvSHZ0LU9fdmlITFU5eW1xa2ZWNWJiLUZiX2kzSUo3T045Z0ZTZFQ0RUdoVk5GbHFQWjh4OXhXcWkweFgzVklrcjhLQkRMY0VpWFRlWERnY3FmNl9uYnpwLUtQNk1xUUpVUzVqcTJtS09Kb090U1huONIBmwFBVV95cUxQYU5ZOFpESXU1a3lqZGF4NnhyWkV1aFZ2b1QyYnNOMDlqb3NvSHZ0LU9fdmlITFU5eW1xa2ZWNWJiLUZiX2kzSUo3T045Z0ZTZFQ0RUdoVk5GbHFQWjh4OXhXcWkweFgzVklrcjhLQkRMY0VpWFRlWERnY3FmNl9uYnpwLUtQNk1xUUpVUzVqcTJtS09Kb090U1huOA?oc=5",
-   "source": "Entrackr",
-   "snippet": "",
-   "date": "2026-12-10T15:42:27+00:00",
-   "tags": [
-    "Funding",
-    "Policy"
-   ]
-  },
-  {
-   "title": "Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%",
-   "link": "https://inc42.com/buzz/perfora-narrows-fy26-loss-by-33-yoy-to-%e2%82%b97-cr-revenue-jumps-25/",
-   "source": "Inc42",
-   "snippet": "D2C oral care startup Perfora’s net loss narrowed 32.9% to ₹7 Cr in FY26 from ₹10.4 Cr in FY25. The…",
-   "date": "2026-12-10T15:41:33+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "AgentPhone raises $4.5 Mn in seed round",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjMxamM2X3Q4Wlk2Rm11VWIyU3QxZVJxbms4cU80cVNDOEFfN3FrdzAyamVGSi1Hd0VtVlY5WGRGb3BaWHhkTnRWdjRKZTY3ZF94WXQyWDJyQ3h4cFhJNGhqd1RmVDhFLTR1dzlpaXJhblBqODRzVTVmMTg1aDZUOUVn0gGCAUFVX3lxTE5CMzFqYzZfdDhaWTZGbXVVYjJTdDFlUnFuazhxTzRxU0M4QV83cWt3MDJqZUZKLUd3RW1WVjlYZEZvcFpYeGROdFZ2NEplNjdkX3hZdDJYMnJDeHhwWEk0aGp3VGZUOEUtNHV3OWlpcmFuUGo4NHNVNWYxODVoNlQ5RWc?oc=5",
-   "source": "Entrackr",
-   "snippet": "",
-   "date": "2026-12-10T15:27:55+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-   "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-   "source": "TechCrunch Startups",
-   "snippet": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-   "date": "2026-12-10T15:20:13+00:00",
-   "tags": [
-    "Funding",
-    "Deep Tech"
-   ]
-  },
-  {
-   "title": "Ex-Zomato employee turns IndiGo flight into a mid-air startup pitch room! Offers free snacks to passengers...",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQUmd0WmxxMDlENUpXY2tPdmJXU2dfdG5aWGpWNlJNTkttN3JKMi1jQmNib0ducDVidUFqQW1USGZPZm5fTVJINXlZUzljRFU1Q3FLUXVqdm1YN0Z1R2F0N3B0TGQ0ck1tcU1hSXpKblpsZ2JCVkVWUkhxN2RRTVNnOVVqNC1XYmI5WW9sUEpISEx0cGJDREJxQ0F4enpNN2t2Rl9RbHhUb2picDBYaFRUalkxVmlmMzVyaVlTaUdQb1preUxhY2t1TVVra1picFJVSVF2bk5zNHRqWnJRWGVGLWJSWXl6OGNoZHZWN3F0Z1hmTkw0MVZaNjRYeXV0WjlyWUwtV1JkWW5QQUEtR3B3bVRkUUcyMVZpb2fSAZ8CQVVfeXFMTzJyS3BJUlRCVkFWSl9Jc1NaTFZ2V0FldTIwNVRCSEE2dmRVcGE2MkRrT3RnVjlkc1RfVHlPSFJMS0JET3FFNldMRmJadzM1cWlKaHpQRXJBSkd2bGtSN3J2U0FuNlJEdktSX01VZVUzclJ1QWhIMzR4b0JuRmxuNGFPN05tQmp1ZmpYMEhiYW1mZ1lhZC1qWHNzUXEtTlBPb0xEOEZ5S0tsSHVYRHVSelRnQzUwVXBLSEJNWnl2T2lGdG5TTmladWVTZlF5bEdNTHRLSUZKeC1LbkRhSm11dU8tTGNBci1LUnNwVE1GNElZX1hHeF90SEtYZm9lMk96dEpRT1BkRW54QnB3dXRuSzJoWnlkV2h2V3NxRS1iZlU?oc=5",
-   "source": "Moneycontrol.com",
-   "snippet": "",
-   "date": "2026-12-10T15:00:12+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Ai+startup+valuation | Tag | cfo",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PNGJHNmZBOXRjVTdTUUtURjBhU0dfVTRGUUtIVE5TUTBRNDRveVgxelE1THNwUVJEams4VjIzWFZRcGItXzRtMGY0Ynh3ZDJfcG8tcC1ZTzJQUkd6VWxyU1NzVGdkRTF5SVBndzJoLWNDeEE?oc=5",
-   "source": "cfo.economictimes.indiatimes.com",
-   "snippet": "",
-   "date": "2026-12-10T14:46:07+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation",
-   "link": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/",
-   "source": "Inc42",
-   "snippet": "Ecommerce major Flipkart is set to double down on agritech soonicorn Ninjacart, investing ₹57.3 Cr ($6.2 Mn) in the startup’s…",
-   "date": "2026-12-10T14:34:16+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint",
-   "link": "https://inc42.com/buzz/frido-raises-%e2%82%b9250-cr-to-expand-product-portfolio-retail-footprint/",
-   "source": "Inc42",
-   "snippet": "Pune-based consumer health startup Frido has raised ₹250 Cr ($26.9 Mn) in a funding round co-led by Claypond Capital and…",
-   "date": "2026-12-10T14:18:56+00:00",
-   "tags": [
-    "Funding",
-    "India"
-   ]
-  },
-  {
-   "title": "YC-backed AgentPhone raises $4.5 million to give AI agents their own phone numbers",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeTFxRmttZUJ5QW9CZmM2WUNIcVJFX1lYN2c0OUk0aEYyVDRpUDN4TzBVdmJBSGpEbkIwNlFBRndiUGRXWVVCcmktZkxiaHY1VEtIZTdMMlpqUjdSdEEwWjNQa0ZwLThzQ3h3MF9OMzlXaVpsZ3d3ODZPb2syS05tMDhwTzN3VmMtQ241UDhUb2MwYzNtVUdBNWJxLS1HT0ZuX1dIeGJkd1Q4V2pWVW1Ea0N5VjVMRGJvZFpsa2hqVm5DQ0tsYUpMaE4xV1RUV0lIYzRmQTJKeGQzQ0xlU250U01tSGczTzlxMkxPZm1B0gHnAUFVX3lxTE1RYWJHWkRoWUFEZm9UVDNEV1gzQmJJT2lKemNEOG9pcmlPMEFiTTFnS2M5RW84azdUV1pQN0RvazlWeVJ3VzNvbG9NVFVXYjFoejAxcEgwV3RncjdKMXFLYXlIMjd1aGJYbVBteUxnU0JubThlb3VUNWJlQUg3X2tGb1JUTGVROHBXdThkUVJtV3loc0xyQmN3bm9HZEtGM003enF2S0ZsT1Z5WVhGUVE2Y3R5b0NhV1FGM0pxT3JtQ2dVWGdYNXZyUF9XN3Rpb0x4Yi1vY281RHNfLWRjamEzWW54cFVxZw?oc=5",
-   "source": "The Economic Times",
-   "snippet": "",
-   "date": "2026-12-10T13:56:42+00:00",
-   "tags": [
-    "Funding",
-    "Deep Tech"
-   ]
-  },
-  {
-   "title": "Curium, AtomCrest, The Healthy Binge, others pocket early-stage funding",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzZvSk5XQXY3b3ZTUW5rZlpMbnVXd2tmZHpyRFY4NUpoaUpkdXdRY3ZKMVIxSUFEY0VQWUV4MEgxdkVtODNPcTRzaF9Sd0UxbXNqWTNWTzNSQ3JCRGxIb01GTUNCbmlzNjJ6b2FLVFBUdC02bTRNQkNOVGotSkN4bGNWQ050MXNZek5nVkxuNHBlRzBCbUhJ0gGfAUFVX3lxTE9HTkxnRWpMLTFISXVqNS1TWF9yVWdma1pPWE1CYjNrNndlT0syaUpVVUR2MDJDTWV5T3R6bUg4UkJ4dzROWlBKc25vTU1LczFaQVp5SExjd3V5RDRpUTBzcHAtdWJ4dGlybmJVNXBaY0xGc1BfZmhvN1QtZmZRX2xqa0lUWExQLXZFa0hnZXRwTWI4WXJZb3pVek1IT3FnRQ?oc=5",
-   "source": "VCCircle",
-   "snippet": "",
-   "date": "2026-12-10T13:46:09+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "Latest Freshleaf Tea News | Freshleaf Tea News | Freshleaf Tea Funding | Freshleaf Tea Fund",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kODNZMlFHT2RSRVYwc2V0TFZPeDZrR2RGdVJXZlE4RVF1WWdiQVZJVGdic3l1ek03aTlaV3hoX0ZEanlRUlRyZW01a05CQ01oMmtyTQ?oc=5",
-   "source": "VCCircle",
-   "snippet": "",
-   "date": "2026-12-10T13:32:03+00:00",
-   "tags": [
-    "Funding"
    ]
   }
  ]
