@@ -1,7 +1,7 @@
 {
  "title": "Startups Pulse",
  "tagline": "Auto-updated news on deep-tech startups, university spin-offs, incubators and innovation funding",
- "updated": "2026-12-23T06:06:14.179548+00:00",
+ "updated": "2026-12-23T13:54:10.001432+00:00",
  "tags": [
   "Funding",
   "Deep Tech",
@@ -12,6 +12,255 @@
  ],
  "items": [
   {
+   "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
+   "link": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
+   "source": "Inc42",
+   "snippet": "Electric two-wheeler startup Bounce has raised $27 Mn (around ₹243 Cr) in an equity funding round led by Belgium-based investment…",
+   "date": "2026-12-23T12:54:13+00:00",
+   "tags": [
+    "Funding"
+   ]
+  },
+  {
+   "title": "After Record Funding, What’s Next For Indian AI Startups In 2027?",
+   "link": "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027/",
+   "source": "Inc42",
+   "snippet": "Indian AI startup funding touched a new-high in the first nine months of 2026, as the ecosystem is on its…",
+   "date": "2026-12-23T12:41:41+00:00",
+   "tags": [
+    "Funding",
+    "Deep Tech",
+    "India"
+   ]
+  },
+  {
+   "title": "Startup news and updates: Daily roundup (December 23, 2026)",
+   "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-23-2026",
+   "source": "YourStory",
+   "snippet": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Wednesday, December 23, 2026.",
+   "date": "2026-12-23T12:20:05+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Fewer focused bets, bigger cheques: How India's angel investing changed in 2026",
+   "link": "https://yourstory.com/2026/12/indias-angel-investing-changed-2026",
+   "source": "YourStory",
+   "snippet": "LVX Co-founder and CEO Shanti Mohan examines how angel investors became more selective in 2026, with bigger cheques and a growing appetite for deeptech.",
+   "date": "2026-12-23T12:08:53+00:00",
+   "tags": [
+    "Funding",
+    "Deep Tech",
+    "India"
+   ]
+  },
+  {
+   "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+   "link": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+   "source": "Crunchbase News",
+   "snippet": "Last year, there were four months in which AI startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.",
+   "date": "2026-12-23T12:00:37+00:00",
+   "tags": [
+    "Funding",
+    "Deep Tech"
+   ]
+  },
+  {
+   "title": "No strings attached? How quick commerce turned into a high-stakes situationship for Indian startups",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWlMM05HTUFqeXVNeHFmZlpBcnhpV3hFUVU1Yjh0RlRyWWtvXzMxVTd2RTdnS3RsUFl1SUJWRklRX09TeEZ5dmtodHUzNDY1MlZyT2ctNU1fZUtkR0Z0SWpvU3BqcVl5VkQ3SURPTFFTOW1oODJhRUVEeGJ5aERjR2VYeEVBNlJsT01MSmw0b1RvaU0wdmpCQTRn0gGfAUFVX3lxTE42Z21SR2lfdkRmVTFCVU1sWU5OWEI5ZXNvVUF2VmxWMnNJWVRGcTNxZkl6Q2ZmOTRaWVpWaThDWHRsaXFkdTJPcnJkdWxuQi1RTWJSakllVS1CWUZpWEduTURIb1lmM1RWbmVIQTFMbnRmcm54b0VuaTRpbzAzMG91bTc4UjllM21CY2JXSnJVa0VRLWJwN0RyU0lYSl9ocw?oc=5",
+   "source": "Livemint",
+   "snippet": "",
+   "date": "2026-12-23T11:30:27+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Khaitan & Co Advises Lead Investor Unbound On TBX's USD 30 Million Series C Fundraise",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSjZQWlhHRlhvdlk2YU1TY0dvNEJDbUJZeDd1aGlpZlhCbV9aV250cW54S05tLVFFaVpTZU5NYU1pVDBKUnBrc1JKb3BPVDlfSGxkY1NBWkxjR2R3NC1aWXJKVUJGVHNzUFhnc0hXc2N2WW80T0xENE5XX1Exd2thNVBsSlVhRFMzWUtvWW5lWkVJRnNuOGc?oc=5",
+   "source": "LawChakra",
+   "snippet": "",
+   "date": "2026-12-23T10:55:50+00:00",
+   "tags": [
+    "Funding"
+   ]
+  },
+  {
+   "title": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
+   "link": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts",
+   "source": "YourStory",
+   "snippet": "The average funding round size rose 62% to $7.3 million from $4.5 million. The ten largest transactions accounted for $3.4 billion, or about 29% of the total.",
+   "date": "2026-12-23T10:42:52+00:00",
+   "tags": [
+    "Funding",
+    "India"
+   ]
+  },
+  {
+   "title": "Bengaluru Tech Summit 2026: Karnataka outlines its next phase of technology-led growth",
+   "link": "https://yourstory.com/2026/12/bengaluru-tech-summit-2026-karnataka-next-phase-of-technology",
+   "source": "YourStory",
+   "snippet": "From deeptech investments and AI skilling to global partnerships and sustainable event management, the 29th edition brought together participants from 64 countries.",
+   "date": "2026-12-23T10:33:34+00:00",
+   "tags": [
+    "Funding",
+    "Deep Tech",
+    "India"
+   ]
+  },
+  {
+   "title": "A five-in-one electric farming machine for Rs 4 lakh: Meet the two Bengaluru students behind the startup...",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQUWtEMm1LQzRWRnZEUXJCUDRhQ1FMVkxXd1NfQXBuRktmZE1KVEQ0bVF3eFI5YVI0RXRHcmh2NlRobjZ1Ujd5YXBDOUw4OUdLLXI4cEZwc2l6Zm5LdkdDM2RSU0E5c3lFWllqREZvYzh0UjdMY1U3SVltUXZidVdzSDNTNGtEQmFnMmRsd1ZfMTlVdGNJWlRDakxkOE5sT0twSnBsVFUzNk1BNmoyZXFFOXo5QVBYX0d4NjhzXzhURVliLWpSM2lLWVlKV2FzQktRNGp6clBzYllnbEhBYmppOEhxTHIzZ0Q3TnMzOWVmQktESWl4aS02cGduSjYtaEhRaXRDUGVnVU1ydUptUG01cFZlTVppeEZIa1VvTWd1RnNRX2oyRmJsMGpYaVJkUGR2TmFtWHZzT1RjdFJOSEU40gHEAkFVX3lxTE84aHFKeTI2RjFXdmVXSGgxNGJUU2dLZ1p4X3E2Y1hUcE1rM21TS3lfdmJjOFdxaW5XTzROUkNSaTBDNWtCakk3ZnlXZG1ZZk1uaUxTV3pQTFNwYkg0NGJDUTNTOENNdTNBdEFDLUdiVTltZTJ0b1F2UF9WMG92cWlOeUN5cE5KU2VMWno2SEkzbDV6b3FEb0NLZFJwNWJEcW5NMHZKRUQwVlpFaTV4aE12c244MVQzbFdLMzJMYVF1cDFWWUxnNTc3aV9CY0NSY0lIQnlxVG5DbTd0UzIyQlhfREx4bXZhSnIzalhkeFdjbjR6WXRTLUtNMG45Q2NrWVZOTld1Wk5ESzRsdGxJdUdnVjJ3cWpKRktTdEgwV0VZS2JoWjdYUWd1eU1kTDJ3YkR1SWNkT2ZDQVB0WVdmTnRaNzVOag?oc=5",
+   "source": "Moneycontrol.com",
+   "snippet": "",
+   "date": "2026-12-23T10:16:31+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Over 2.65 lakh startups recognised under 'Startup India' initiative: Govt",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1FKd3A0N1pmamRIM3RwMXU0OS00aGRtTlBha2w3ZWJCbmVNem00bUxIcHBuY2RqWFJfMGhMRXZkd0o5djVJTEdSQXBiLUhKZU9JWUhaNUoyUjlQS1N2S3RfWWl1S0s4WUVXSEVCaTgzbmF2cUdkRXdacERxX010TE41ekp1WkF1MmRJcTAyRTNYeXFneGliSjhPbjlQMkYtQ0lEbEEtYlU3YkdhS3k0LTNLZzcwQmhGaW82anBITnM4VWItc2tV?oc=5",
+   "source": "The Hans India",
+   "snippet": "",
+   "date": "2026-12-23T10:14:04+00:00",
+   "tags": [
+    "Incubators & Programs",
+    "India"
+   ]
+  },
+  {
+   "title": "Over 2.65 lakh startups recognised under Startup India initiative: Government",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGJCQWxhTFQyM0ZzU19tX2hvUVFmX1RwVjZwWmtmY0otQzJtRFBjT19iZDNSaVZlV3pCWWpkbmg5S2NqWEg1N0doUVhXSXBnVE1ZSDZJdG1uRmpRYmN5b2JwZVVSUVdHdlFvSG1MLVJ1bHJVWWx4OWljVjMwbnVsRllfVjZ5TVpYN0JZS09LaFp5OUJ5RmxQNEdMYkU5eThSeF9Ueg?oc=5",
+   "source": "DD News",
+   "snippet": "",
+   "date": "2026-12-23T10:11:36+00:00",
+   "tags": [
+    "Incubators & Programs",
+    "Policy",
+    "India"
+   ]
+  },
+  {
+   "title": "Yu Foods raises nearly $7 million in fresh funding led by Capitar Ventures",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLUQySWxtR2RxUUJ0Nm1mV3lzaEVoSVJENHhSMDUta2I5N1ZHOUhZb2xKejNNRDRTbWk0Q2ZhbW1hdy0xRDEtNlFLZFpRaGpqY3dsd1ZuRjhJbkVMUlhabEc3QU5rQ1JfZFYyU0UyODBNRWFjSEJIQ0p2RnBUMDc5cWFKdlkwRHdiV2h0Sy00a3I3SGNnaDh0NE41SHJHVUJnbGVuRlhZY3pueVNaYUs2QVQzODRCZmlIa1JXeVBMeDktT001MzhmSlBoQVA2RTdlU0RpY1UwYmZrdkdHRHfSAeMBQVVfeXFMT0h0YTNlMl9BNmJrS1NzbUdsRGZmZ0RUenExdFdMb0ZrMDZPT2FLRGVzUnNJSTA4Z2lzQTVjbUd6Z2Q2ODhrdE40bUxIVDNHMlp4LThUcWt5ZmFMYmRIaFZlVWpqUEtDQWx6WU5yS1hnVEtHX0pVSU5DdDZBMnFxTmxtV1pkamtzdkpuTnlURFNvZ1B6S3N2NEQyRElLOGNDS21mTnVQWDN4cjRHSXh6b092dFRhem5yR0tiOFlEdE1sWFlEZDFLT2JmZUEySVpBNlJuLTNDNDJUX2g3anVJYVN6M0k?oc=5",
+   "source": "food.economictimes.indiatimes.com",
+   "snippet": "",
+   "date": "2026-12-23T10:07:05+00:00",
+   "tags": [
+    "Funding"
+   ]
+  },
+  {
+   "title": "India’s Startup Boom Crosses 2.65 Lakh Milestone, Government Fuels Growth With Funding & Rural Innovation",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOXZYb2ZnQkt1eE1DY1JQOGo5QkdXRDMteFczOGppS2diMXVJWjl4cGV2eVhaYjVXeHFKZGhndWwySVFvTEwzaFlRZkp5MEZPWEswUVVfTC1ya1QyNENHZ2llejZfNzFoNUJiLW9DMVB1VXh3TmFJbEJ3R0I3SWtzbFcyVWUwWTY0M1d4cGFDNXdpT2lYakdfbEMzajZoS212a0h0NWpiZE9MWnRFQmZjSmkxY1VXQ0MzOXBncEJrTmNHZ2NkVDJfYXBQTXIxc05ZSWdMOVpYUXjSAd4BQVVfeXFMTlFsV3BhWDFSRXZYZHAyRFRNXzI5QmxCNU43dUg2TVNlYjRfY1BvWG9BQmpHTnAwMVhMWnVITU82YUlxNVlROUVsS2Y2WTAyS2NMMnFCMXJVSXZ4dnAxY29MeFhacmJrdmZDYUZJUFBsa0JrRURrTlJuV093NkJJM1gxUVVVa1RyNG9Gamc5VWdJNG0ySVZJbWM1VjZVVXVPRGl6RGpwcUQ1Yl9zOWpvSkJBa05lMVZiWDFkU3pmUk5BRmVOZFJicTJQN2lZQy1KOEF5U1V3ZXpnTi0tWDlR?oc=5",
+   "source": "Free Press Journal",
+   "snippet": "",
+   "date": "2026-12-23T10:03:56+00:00",
+   "tags": [
+    "Funding",
+    "Policy",
+    "India"
+   ]
+  },
+  {
+   "title": "DPIIT Year-End Review 2026: ₹2.82 Lakh Crore PLI Investment, Industrial Expansion, Startup Growth, FDI Reforms and Enhanced Ease of Doing Business Drive India’s Economic Transformation",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPOXhZYmZ6YVlLdlcwcWtMS2ZIYi1LODZnNldoRGFvQ0oyS3gteG81aXp0NTZjUks1UkplRTVmNDcxUG9OcFRKMlhOYUt3SDg1QjRjaUNuMk56d001eUJLSkJ2a2F2WXdQZklGbElfZ3E4TUVvYW9jekdjTzNWLWRKM0otMW5DQ1l3a1A5aXhRdWNRRFQ3d3RHaTcwNC1sajhaV0FiVlB6aU9JTmczZnZaUXBNNlhPeWh3aEI3Tk1oYmtUMEM2VnBDTWR1REtNMThhcFUxT1pjLTFVRzYtSWwtLU1iV1c0NS1jZ1VQeGQ1N19neVp0WjlpZ1lMdkVjb0RPc3daT2k5ck0zYnNXM095ckZZaXRVMkx4b08xU0xrTnpRZGIwUk9iNkc1WU9PRnJzWjZvODBR?oc=5",
+   "source": "A2Z Taxcorp LLP",
+   "snippet": "",
+   "date": "2026-12-23T09:46:20+00:00",
+   "tags": [
+    "Funding",
+    "Spin-offs",
+    "Policy",
+    "India"
+   ]
+  },
+  {
+   "title": "Indian-educated founders power US AI startups to $7 billion haul",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW80c1pWYmFZYURNWXZDRFhHdTFFVEpkMm5mZzg4NHdFQkZiNmFLb2FYQnh2enY4RERLMUZwMXRBVGc4a2lza0xkVTIzaHhWSTk0aHI2T2psVzNOWElkM3BNR3QzVHI3bERFVGdaZGwzRGNPd2d1MGdFRUVjRk1QMS16bndkWFBfbV9MdEhDUkVDSjFua2k0ZjI5UEcyQ0hJYjVlVmZsb2pnZ0d1LWYta2ZYbURVcU8wTE1vVndZSVhGMXc3NXA4Z2pSTlM3OW1DaEt5WXI1dElwZ9IB3wFBVV95cUxNQ21xeEktS0xFc0VNR0I0TF9rSHlIbzVTR1Z1bVdWbi0xM3Jaby1yX2hwamlhOE4tTnFLa1oxOUdQU3IyZDIyaVdXYWpOQzdHbmJqTDRYcnJ3RUVoeVVISnpDSm0xR2dWUDQzb2V3RkFSNDlXV3Z4NnBCa25UVktvRm1qODBSdEtMaVVrSEZVaW94bDJnaGFuQWdZV3pfdXA5dXNCZEtYMml3QnJsaTZHRTBCbEI5SzZOX0NGWEhQRnM5UlctZFNmMnRBR0xYMEcwUks1MUpfZGJXRDN3SV93?oc=5",
+   "source": "rajasthan.economictimes.indiatimes.com",
+   "snippet": "",
+   "date": "2026-12-23T09:41:30+00:00",
+   "tags": [
+    "Deep Tech",
+    "India"
+   ]
+  },
+  {
+   "title": "AI startup Sarvam reports operating revenue of Rs 45 crore in FY26 but infrastructure investments widen lo",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOa255ZlJsTTFtUUtyb2tXckhRT0xtaWlvV1lDVEJyTUZXVDRkQzZVRDR1Z3Z2UXNTekdvcHZnZjJHbV9xLXk4M1hVOGxuRURHWUxsZW83RFVXMUFFNU9yZFZLTy1VUlBzUXdxNnZ3enI1VXU2WGFpV1RCSTFGY3k3NEozc2NaR3g4VS1CS1hXNUNCeENhSllOUmEzUnlBUjB2V3dVMEZickZzek1hSU5manRrMVEzWXh6ZFo4VUgyaUUtY3VuMWVQMFJrdjFFNlFLQVlBUDhycVNSc1FxUGRDT1FteXl3XzlhRmdHX1BxRWVGTkVJVzFqTEllejdaVlBLbW4ySlRET08tZ1JKd1d0RzkzRlRLLWliWU1uNkpHMlZDSEMzajFYN2N30gGjAkFVX3lxTE5STlJ3TWJLdVI0cGQ5Tkt4a0RvZzJtR1I0TGd2OGhETFk5Y1FUT0wxeE1Mb3o1NUdfR29vQW1tTmZEV05rTlIzUnRYNmJCYVh0RUZsdVhLV3BFUllzcXJONXVtUEJWNVBLdmhkQnpoNnVGenY5LUtNVGNydjZ6MktTblB6NndScnJvek9hV1UyRWpqMWNqbVFEU2FtWDNrNEhMQXdzTVc0ZTlqNUpnVkJoUHRhYkVpRFBzSS0tOVZrQ2RZYUMxTUtEM2ZTYzE2VlVfQlhlclZfcUdOWEhLM3RvY29UWk5qeE5QTGdzTFVSOXN0NkZXcmsya1pFSXV1WXhUNUZ4aE5UYkcyYnFOcDZJY1RGUmlXTjlTaVBlenR5UVJMUQ?oc=5",
+   "source": "The Economic Times",
+   "snippet": "",
+   "date": "2026-12-23T08:18:16+00:00",
+   "tags": [
+    "Funding",
+    "Deep Tech"
+   ]
+  },
+  {
+   "title": "Book Review | India’s Startup Story Was Built Through Thousands of Uncertain Bets",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUTdwcTQ3OHJoMDJnSUJ1andSX0gwNXdSTzRGVHhpclYxdW4xQ3VJalM0djdzWTBpUFJPcDlSUXJYT0RjUlpEb3AyNmN6Y0NPd1Myc0d6eERjSzA2Vl9UTXBuU1lkc2ExWHd2ZkFYMEtMZFN4Yk04UzVwelk1UW9OMHdFdktmUTFfLTNEck5BMHdONGdneHZ6QW95TXJ2bnp2TndXVGx4ak16MlJfOWxoZmZwN1duWlloanJnMmpibGFEdUZ6RUxQbWlua1lPclBBTmfSAdcBQVVfeXFMTkVRY0xMSFR1d3F5bWVWVDBKYTBQbUhXcXlrRmpzUWF4S0ZVbVpSM1Z0X1BWSGxYNHpmRzM5emEtWHdwVDMtR2k0XzZqTE5WMHp6QU9fV29DQnlOazdkczUtWGVkMXRJOVFRb0thQUt6d3loWmQ4enA1ZkdGNUZFdFhRV0ZSaTJpWW1ZWlNiRE1NNllubkl6Y1djYkdPUUhETVFiYm41Rk9YVFJhZ0p0ZnAxTS1OeGJjSTZRX3hCVmVVN3ZhSV9qNUxxYkl1UzAzQ1ZuQW9aTWs?oc=5",
+   "source": "Moneycontrol.com",
+   "snippet": "",
+   "date": "2026-12-23T07:21:19+00:00",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "The Power of Building the Right Team: Why People's Decisions Shape Startup Success",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbTRsQlpqWUVzU2tFUmV0SmJEaUxrZWxNZlJHVVVrQThNelcyZTVLMGt1QkhTamd5VmRhTTJIdkpRZXhzdk5OaW5JbXpHN3N5RmRSS2xnYzVtMTlJeEVaOVFsOHBoWkc4NWI4NHFaR21JNzQ4emZnOFE3QmZZOXNweUhiT1hXcjkxTGtHTDRHaEdtQ3dodkFJd2s5a285S0hSSy05TGFOb21HdnpXVkNjSUhWZ0NWYjVzbkhaakZLMG9tRmJLZ0tGUklJX2lwbDBieHhuNTZzcmI5ZDh2eGfSAeMBQVVfeXFMTklGbjVXdTNleldiTi00SUlmNlR0bGdrVUI1UVVMcWpYUEZ4WXk0dS1Ub0I3ek5NbFhyWlpxMWhsU1Zvd185OEdLaU90UXZCWmFZUFhzdWVxS0JjZ2JtS21YNWdXdmJua00tTTEtdE43WHF1Z3ZlNWlnYmhiWVh2cUd3bUkxdzJyOWJuRmZ4TUpBNlVyWVFmZnprVElOZ3hKeXlMTkE2RnprTVlhaVl3cHk4YUhQV0VSTG1TMDRGR0RTdTFVcTg5WG9Wb3FvQzRaWGhxaE9PWkNjT3h5OXI3aVR4N3c?oc=5",
+   "source": "ET Entrepreneur",
+   "snippet": "",
+   "date": "2026-12-23T07:01:01+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Gabit launches new health and fitness wearable, Gabit Band",
+   "link": "https://yourstory.com/2026/12/gabit-launches-new-health-and-fitness-wearable-gabit-band",
+   "source": "YourStory",
+   "snippet": "AI-led healthtech startup Gabit's wearable tracks fitness, nutrition, sleep and stress, and integrates with its AI-powered health platform. It is available for pre-order at an introductory price of Rs 10,000.",
+   "date": "2026-12-23T06:43:11+00:00",
+   "tags": [
+    "Deep Tech"
+   ]
+  },
+  {
+   "title": "Haryana to drive innovation, startups; roadmap to be prepared to turn youth ideas into reality: CM",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVmJZa3J5Nm9CT3RnN0dRNzNPR2FXTmQ5MjVYZWxXWnFNbXlqTGlrZ2JIeU5xRVFiXzE2a1gwNEpuZnFrU3poS2w1c19lZEg3aHJmNlBOaUkwYXFVLWQtdjZDb1BqalF3ZjF1ZkVUcXFPcG5yZ1BEelA4eU9yWVVXZExqaTVlX09PY0g1eXhXY2lhdkMza3h0YXkyXzBkaEphMTRoMExjamRDbEhoc0dSWnVjUkFwaWlOWjF5OGMtRFJpMVd0SWh2UUVFMXA2QUxsZ19LazBRbDZ4alp3bUNpaUlyVDRfS1dUNDdXTFNQSy1uWm83aTNZQ0hUaUdFZ9IBgwJBVV95cUxPQUJYM2pzQ1RETkFSX1RqSGl5WE1QQUJIUk5WSDJNQmJyUzdwTEdLUXRUQ2lfMDRmWUZoOEtzMF9aUFdNc3IxajlHWTBsX2lSRVNOMlNIZERDd0pVV2JzemRTSFlvblZud0xMOS1iaEhkV0Zoaml2OEV3LUc2NW0yaXZ0YjdyODQ2ZHJFM0o2VFhKQjFMdFREbDR5SkluTnhTREt3M2lJYVdJeGM2emMtbExUTFgyeW13OXMwQVVmdTJRUDlUTFpMamN3eEZsWDlSbXd3T1hPNVJUbUtSZHZjZTRZcnVJd3VvVHUwcF9Tc3BHR3RuaGtqOG9oZ0tnWXk2M2ln?oc=5",
+   "source": "ET Government",
+   "snippet": "",
+   "date": "2026-12-23T06:38:41+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
+   "title": "Government Backed Schemes Support 4,163 Startups With Rs 778 Crore In Approved Funding",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0FlXzhuY1MxSFVPUFJGOTFYdVA5ajhmVjc3LXVXeTVGMm5lNnlLT3ZIVWY5dUlSdTI0RG1lUGJpUVFpQ196OXJraThuOVljazRmODFVSTI5eElvbFpKSmQ5T05yZlFqUDZBN1p1TkFzWUxSN0NZNF9IUWhndkx2ZHZ0aGV3eGFxQXdjSmIxcDBkV3kzWjVNdWxuRGkxWmNlVkNMSkpQT1FrN3FaNTBpY1dlOWRxYVdBUGFKLUw3SnNBamc?oc=5",
+   "source": "BW People",
+   "snippet": "",
+   "date": "2026-12-23T06:18:25+00:00",
+   "tags": [
+    "Funding",
+    "Policy"
+   ]
+  },
+  {
+   "title": "Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV",
+   "link": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/",
+   "source": "Inc42",
+   "snippet": "Jio Financial Services (JFS) and German insurance major Allianz have infused ₹200 Cr into their 50:50 joint venture, Allianz Jio…",
+   "date": "2026-12-23T06:16:10+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
    "title": "Peak XV Partners, Speciale in talks to invest in electric tractor startups Moonrider, AutoNxt as EV bets...",
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVkx3SjQ3U2RDY0phOGtxQklKMHZRamE2T3ZKc0E4SFA0Z281TVpGWHdncHFWY1Q2TlRvYzhtQWUyOXZNeXVOQXZtRnBUMnJWZlJjbkcyU2pnenBPYnM4NEp6eGw0TkFVaUxkREV1Y0FPUjBkNF9nY1RwTktScEJ2cTNtVTg0c0dLV2VzbUNvYTFfcmZsU205bXZMSFVnbWZwVmQ0WEc5SHZXcEtibGxyMHhRQ1VKT0phV1dDSWdSeFQwT19OU0R6UkIxNThKTE1OR0hSX3hfTFpoN0lXOE5QMmh4WWlnM3VQYlpQSWZUQ0JCWEQ4dERBTzhmWlJqZThNZW5N0gGIAkFVX3lxTFBfZC1hOUdKMzVEcV9NWXZEQ2J4QThsVERoNU5KeWtMdWR0Ykg4YU5iZGQtWGZ4elRPMEZDVTB3Ym1zLURnZjlhcE1mR0UtekV5SEhrdmJaVmVoR1dKYkFvYk54QmthLWt0SUI5cE9wQ0lXWGFzZlAtVTI3bWhFWVpJWHdxUm1MOTdScjFXZVJrMWtwRElucy04cVlfUVdLb2ZtampYMU1GXzlCY3d4SURwN2VzaE1FYkFGVV9zYzhHVnk4RHV2T3RkT1pMNU5KbTJnMjdGR3lHbm9VWDBUWmdBQVNhX0ZsbzlnbmN3RERVTWpxcXF1ak1IZEw1Y21yVDd3bGdYU3QyWg?oc=5",
    "source": "Moneycontrol.com",
@@ -20,6 +269,16 @@
    "tags": [
     "Funding",
     "Deep Tech"
+   ]
+  },
+  {
+   "title": "Ice cream brand Hocco raises Rs 460 Cr from Sofina",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2EzWFlJYllUSjYzVkdCbUJiem1rdzdyWVJNNlR2SlFEZnVDdmZjc0MtSzRWa2VlVThXUlJwd1ROa1lvTThzcjFTdDJzYVFsOWN2cHBWYUZieDB1ckpwSEQ1ODRTU3BSZkc1NkF2bHhZSDltWkFKZVB2bFNJZWNpejRwVnk5SVRsT0d1Y0dB0gGOAUFVX3lxTFBTYTNYWUliWVRKNjNWR0JtQmJ6bWt3N3JZUk02VHZKUURmdUN2ZmNzQy1LNFZrZWVVOFdSUnB3VE5rWW9NOHNyMVN0MnNhUWw5Y3ZwcFZhRmJ4MHVySnBIRDU4NFNTcFJmRzU2QXZseFlIOW1aQUplUHZsU0llY2l6NHBWeTlJVGxPR3VjR0E?oc=5",
+   "source": "Entrackr",
+   "snippet": "",
+   "date": "2026-12-23T04:55:08+00:00",
+   "tags": [
+    "Funding"
    ]
   },
   {
@@ -44,14 +303,13 @@
    ]
   },
   {
-   "title": "Indian-educated founders power US AI startups to $7 billion haul",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW80c1pWYmFZYURNWXZDRFhHdTFFVEpkMm5mZzg4NHdFQkZiNmFLb2FYQnh2enY4RERLMUZwMXRBVGc4a2lza0xkVTIzaHhWSTk0aHI2T2psVzNOWElkM3BNR3QzVHI3bERFVGdaZGwzRGNPd2d1MGdFRUVjRk1QMS16bndkWFBfbV9MdEhDUkVDSjFua2k0ZjI5UEcyQ0hJYjVlVmZsb2pnZ0d1LWYta2ZYbURVcU8wTE1vVndZSVhGMXc3NXA4Z2pSTlM3OW1DaEt5WXI1dElwZ9IB3wFBVV95cUxNQ21xeEktS0xFc0VNR0I0TF9rSHlIbzVTR1Z1bVdWbi0xM3Jaby1yX2hwamlhOE4tTnFLa1oxOUdQU3IyZDIyaVdXYWpOQzdHbmJqTDRYcnJ3RUVoeVVISnpDSm0xR2dWUDQzb2V3RkFSNDlXV3Z4NnBCa25UVktvRm1qODBSdEtMaVVrSEZVaW94bDJnaGFuQWdZV3pfdXA5dXNCZEtYMml3QnJsaTZHRTBCbEI5SzZOX0NGWEhQRnM5UlctZFNmMnRBR0xYMEcwUks1MUpfZGJXRDN3SV93?oc=5",
-   "source": "rajasthan.economictimes.indiatimes.com",
+   "title": "Govt recognises 2,65,855 entities as startups - People Matters",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0ZEcVpvSUM2OTNSZU9VZVFtSTNBTmlUQlJ5SUIwdVRrdUlYTjMwTlFqbFc5dGx6LTFlMzVqUjV5M3c3S0FOd2ZyVmJSckhBRzM4Sjl2MzRQY0p3S3N5cXRuUTYzZGhYZ01HVDZGX2dLdWJlRW91QXhwUVo1YXhVclFjSV9QYlZ4SXpqdkFPMUx2U2N1NG84?oc=5",
+   "source": "People Matters - HR News",
    "snippet": "",
-   "date": "2026-12-23T03:55:56+00:00",
+   "date": "2026-12-23T03:15:04+00:00",
    "tags": [
-    "Deep Tech",
-    "India"
+    "General"
    ]
   },
   {
@@ -203,16 +461,6 @@
    "tags": [
     "Funding",
     "Deep Tech"
-   ]
-  },
-  {
-   "title": "The Power of Building the Right Team: Why People's Decisions Shape Startup Success",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMkgxYjBVbWU0MWpnSE5taFdZcWxqZzNGR3dQMmI4Z1ljVl9Fa3ZXNXlMdTY2bHBHSGhRek5OTW9pY0J0RS1SSjZ4SXlrSFNzN3d2UVdmRUx2Z093WGpiZWVzbzE5S0JDWHhibUtjQWNKOXNwUHFtYkFBWk0xaGFsd0lNS3lQSWJZb05xb1NVNTlMVC12RVNRclQ0TTNUZlYxc1k4SGF5M2NFVXlaRTNqMklfcTBTcnZhQ0xSbGVqTm4wQk5wY1FySVR0WDhVTjBRd2NwTGJUbXlWVTNSaVHSAeMBQVVfeXFMT3NNVW42bXloa2c0LWptMzNMUFZSTjlrUFh5cFNFUHhUVVoyWDFVX1lENXhmaHQ0aFdJYWdQbWduM0ItZjVERzdZdHBJRjJWUlBmVmIwR0tOWXM4d2RTRUpkOE9jUU1oUU9qczQ0cGQ3X3dRSzVSYTdmUlZtN0pWT1RwMGpyYXlLdzFlbTVfVlhMMS0zbk5HczQ1SDFva1RPbUNMOHZYemhPVXgzdDdWbGFyVGs0c0VjZ1pPSDFyb2RLUXd0a1ZFYmZNdVEzaXV1eWtyc1V6ajNiM1lDR1VmbWhFWWc?oc=5",
-   "source": "ET Entrepreneur",
-   "snippet": "",
-   "date": "2026-12-22T12:44:19+00:00",
-   "tags": [
-    "General"
    ]
   },
   {
@@ -665,10 +913,10 @@
   },
   {
    "title": "MeitY offers up to ₹7.5 crore funding for deeptech startups under ADAMYA",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbTRmUEZwQ1pqampab1FQVkNaSE1aVUw5XzhsdEVHRlB0dE5iNnNaVFBWVXlLVzh3eVRIRE96Z0gteVlfbTlrZTlobC1MeW9TeV95bmp0VnRGLS1IYm9JZkMxMk5TRFJQdmwwMUJ5MGg1WEw2dDEyaXNjczlfMllwT3BYTGdzMjRRMEg3d1g2ZWNoRzFhRzJZX2k2ZC10dHRJdEVTV1VtZVlJLVJELTdpRTRPV1ZTNjVEMUVoUlhDSVlMRnpGbkpVOG1SR1RLWHM3TENWNnZyRnBvZlo4RGFUczktSGExTmMxSEJJUUJzY294Vng5UGFZTEFILTM2bzE1dzFucFktOUV0ZVRHQlHSAdcBQVVfeXFMTUVWa2Y2Z1NhcVBuY01NWklaRmM3Ymk3NlB2MzByWEJoNlVYd3Vxc3Q1U19VNVVsWGwteTAyc2hiVlhKOGdaMmw4NmdwbTlCSkJJX1NCeXlJVGpib095TU1QWDZwUnZ4NTFVUkJ4RzRRT04wNWotVmQta3hRUXNqczRjS1VTNXhmYi1hanp0R09xaVNjclg4NEo2WEMwLXFRb1pHUGp4VVZ0eHVHaGNEUjNZVXluTUZ4eWtwZTdiTk1UUkxsWDJjaUhwSnZLWU1BVkVsQXgtakU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRVZrZjZnU2FxUG5jTU1aSVpGYzdiaTc2UHYzMHJYQmg2VVh3dXFzdDVTX1U1VWxYbC15MDJzaGJWWEo4Z1oybDg2Z3BtOUJKQklfU0J5eUlUamJvT3lNTVBYNnBSdng1MVVSQnhHNFFPTjA1ai1WZC1reFFRc2pzNGNLVVM1eGZiLWFqenRHT3FpU2NyWDg0SjZYQzAtcVFvWkdQanhVVnR4dUdoY0RSM1lVeW5NRnh5a3BlN2JOTVRSTGxYMmNpSHBKdktZTUFWRWxBeC1qRdIB1wFBVV95cUxNRVZrZjZnU2FxUG5jTU1aSVpGYzdiaTc2UHYzMHJYQmg2VVh3dXFzdDVTX1U1VWxYbC15MDJzaGJWWEo4Z1oybDg2Z3BtOUJKQklfU0J5eUlUamJvT3lNTVBYNnBSdng1MVVSQnhHNFFPTjA1ai1WZC1reFFRc2pzNGNLVVM1eGZiLWFqenRHT3FpU2NyWDg0SjZYQzAtcVFvWkdQanhVVnR4dUdoY0RSM1lVeW5NRnh5a3BlN2JOTVRSTGxYMmNpSHBKdktZTUFWRWxBeC1qRQ?oc=5",
    "source": "ET Entrepreneur",
    "snippet": "",
-   "date": "2026-12-22T06:09:21+00:00",
+   "date": "2026-12-22T05:54:07+00:00",
    "tags": [
     "Funding",
     "Deep Tech"
@@ -1108,6 +1356,16 @@
    ]
   },
   {
+   "title": "Upgrad+first+venture+investment",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVoyNHduQ2tUQlZ1cWR0WlJ0LWV6UDRVUzhiVnJvQUtKRmhsMDZGdXBGRjJ2M0lMdDFRdjFYVlpnQmZYTXJyS21pQzk1R1JvUEFJbmIybHU0VlZUYnJ0cDNLV3RMbnRkQVRMTUJfNktJeEVwU19VaEFXUDNpUUc5TEtsRGVDdlFqeUVqVTJB?oc=5",
+   "source": "ET Entrepreneur",
+   "snippet": "",
+   "date": "2026-12-21T10:13:53+00:00",
+   "tags": [
+    "Funding"
+   ]
+  },
+  {
    "title": "From paid pilots to enterprise contracts: What will it take for India's AI startups to prove their value?",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMjh6ZThFLTE3VnlqSEpwcWpmQXh0bU9yT2xxNVdpTV9ocmJBZUUzdDBjTFh5ZDc3ekVwV25xZjBCdlhaXzFJOUhCYko0c0owYnVrekQzbWZYc2tmbGJWRE5mZThqMEN4akdjeVRlaHNlcktqYnJ1aWFYcnFUdW50UnVMWUN5ZzY2TWFrekRQcFJUTkNHRkxJTTB3S0psYlRNbFoyTnY1Y1NIcEpzU3JBRTgwMzduYmVsXzBQOTBoclR2WXRtWEZOemJ1NENOSW9yd3lqQkc2MDFaWjZucTZSNW9nVU9MRzBtVzRZZlFoc3hCY2hIcGVONTRCRS1MZlY0emJaY1p30gH_AUFVX3lxTE1yM21tZUJmSmp4ZHo2NkR2Ui1MMzBBZFUtcHA4ZjJvdVBuNzFGN2E4VDRGVl9YWGVYZjA2QWFrTGJZZDBQN2xEM2lKdHdweXhBTXVtNExla2ZMRUhnVFBLUTJoS0p2SmZOOFE5STNaODh1T1FDcWhiazNxcWhYTng1XzdYU0lBdExkUURtSU05WVJwY0NvaGE1czJvZEhHUnFUY0pvWUFtQWpNSjZzRzhUdl9HWkpXY3RpSnJRd3dzdmoyYXZxYy1KNzJWdVgyY19fYlFqRkp5TWt3dVNPWS1GMVEyMkdGMmJ4Z1AwaW9XbGxoSXpocUV1SE13S1k4WQ?oc=5",
    "source": "The Economic Times",
@@ -1273,6 +1531,17 @@
    ]
   },
   {
+   "title": "upGrad invests Rs 38 crore in medical AI startup Lymph Labs",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNczhnZWdoUElDZ3JTSDZSX3U2RFNUdmdQOWtSQURmNFNtM1FxdXFXZmFBUm1tWVg2eFFBbzlHbTRvaUNFOEVwRm5OeW9FVUY3eGhVaEptdU1CVExCWnFzNm5mWXkzdmtmRlZ3N1ZtVDYwSUlTcElqOVhqREIySEhfMER4QjNfaXN3MGx6SVFwY3M3cmZsREppLW5ScGhMX2VXMzVhbFFYZnpKeEVkTGs2UnBRV1BDYWJxbnRkeE9WaTRJbHRoMURodDB3Q2FIYlZaT2tBTExHaTEwZEVnNDN0a2RMd9IB3AFBVV95cUxNM0s0R08yMXI3ZzhtRVFveHAzMEZ1M1BDX0l1OVVoTEJMZE9NdU9PQVRhRG9fYVJOc3RhZmFBT0pLWS0ydHJFcm9ZSkN2UE42N2g4cFFkMFVPVV9PQTlrcmhKNWhhUzVBbTFLVUpveVNIOWFGMG9xbWVjMV9Fd3F5cTFQNEhGLXEyQjQ0OENoY25HT3dMMk5WX1l6S2Z5LUdZek5uelhXQU8zLUx1SUdzNmJqb045Q01mTFhYN08wb1l6SUNjM245M0VvemxMNUhrQmFERjk0LVQ3QzZQ?oc=5",
+   "source": "The Economic Times",
+   "snippet": "",
+   "date": "2026-12-21T07:14:44+00:00",
+   "tags": [
+    "Funding",
+    "Deep Tech"
+   ]
+  },
+  {
    "title": "Masters’+union+student+startups",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeUE3T1loTWRCRW5JZW9YXzlxV1B6TFExNGplN1B6MDNwakhwTU9kX1dpR2Z4YzMwRzZhWGlRYXQydnlGSGZZNFhMdG1udzdacllNNUZldkFrOEs0YW9jY1pPVFpJMk1Ub0hvN1dybGt5dHdiWEM1dmw2dDhHSk1hNmNlVTFId2w1cG1HaF9LSHpkbVBZ?oc=5",
    "source": "ET Education",
@@ -1331,17 +1600,6 @@
    "source": "YourStory",
    "snippet": "The investment will support expansion of Lymph Labs' engineering and clinical teams and development of the proprietary AI models and software.",
    "date": "2026-12-21T06:27:32+00:00",
-   "tags": [
-    "Funding",
-    "Deep Tech"
-   ]
-  },
-  {
-   "title": "upGrad invests Rs 38 crore in medical AI startup Lymph Labs",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMDk0azdMUzdNTWhNZWtqamczNGgybkNWb2dPckNsRDI5WjBuZTM2dHNTN2o3SEZiTlhwN3J6dnA3ekx0S3I0Unpyby1JMHZNWGNkY0dod3dDUUNJODFxd0dWNlRwYy1feDd1QW55eDFfQXF1MUFDQlJkV0MxNHJXejR6eTBSZVNoRGxkNVVsREZDRW1NYXlzWm5nSlR5cDh5eDhJWkN4RENRWmoxY0N3MG8yekU2Sk9ETVozQnZBdkR1cGxqTlhaR0hLQVJzUEI20gHKAUFVX3lxTFBHdXNtdU1ZT1Vpby14SjBfMERyd1VKYURUM0xJRDQ0czkzc0F0aHpwNWZkQk9aVEtudkFZYlRFVGRYVElVSWM2X3NBM3BlWGc5NW45dm5Ka0pwdEdPVWo1Z1JuNXhSekxCVlBQaUcxQTBoMUk4Q3RLRnJBcHFvRk8tZ1A5bkRIWWdiNnlPUlBkdG5ib2xqNGRXUE1Wc0ZnWDVsMWFzY3l5MnpJUExFNjZaT2ZqZ2JlYTJTazZSYkpCakpaSE9peTJzWUE?oc=5",
-   "source": "The Economic Times",
-   "snippet": "",
-   "date": "2026-12-21T06:21:18+00:00",
    "tags": [
     "Funding",
     "Deep Tech"
@@ -1517,16 +1775,6 @@
    ]
   },
   {
-   "title": "UP's youth empowerment push: Yogi Adityanath cites 25,000 startups, tablet distribution and education expans..",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPOUM4NDE4VkJ4SlVmZUxNRXVxQ1pBRDJiY0ZLeEdKb2xEVjdwX0lLSDhVYXltWG1DY2RuTFlaMDROT2ppVFdUUlFhd1VKRVdxd0h5NU5RakV5cjF0b2IzZHhzTjk5UHZCZTZGNjIyVXZ1alZLaHM0TFZTRnFnSXBEV3IwY2xCZ0N5VXBNNDd5Y3FwVkxQdl93RjUzaTJWaWVwb2RreU5IbFNRWWpCMFptV3hXV3hkblFrOVlFQ1ZDMGZlZW1rRTVGbEwyaExyNkZ4QkRvOEppdi1Nd09yeFpXYWJaTXJwSlNINXMwS2hUTW9kUS1ER2dZc1lvWUpUX3gzTDl1Tlp2LWljMDB4RE55WGszUHd3Y0o20gGeAkFVX3lxTE9aYzR4N1RScjlUTGZGaThFX2JxNWZMWkZaSnRjQ1pxVnd3MDV1dzA3bVpJVk1uN0xLU19McVplRWJWVTBPYXNLaG11R1ctSGczYmZzT0JCb0ZXUVpyYlZUcVE5bmdoM3JtSTdidTAyeU5RNVE0SVNfSDkwQkdmYllyRHo0WDVMbWloU1paZUh6MnR3ejlzb1gzNFF0eG1KV3RJXzQ0TUhsZEFjV3N0Zk1MUEk3amJHOS1GVTVFVnhwbm44SThpVkhxZGRYOTE4VTVzTmM1NVd2YVoydFVzc3RtSFBEcFJpa3QyQ2EwdHZaZDdIQlFrTXZIaDVIZ1pHMUYyZnAtZ1hoaGZqSm12VlpyMW1qWjEwUUhCSlM1aFE?oc=5",
-   "source": "ET Education",
-   "snippet": "",
-   "date": "2026-12-20T12:19:41+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
    "title": "Bengaluru+startup | Tag | bfsi",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoRlo1dnRuQWNfUEVEY2lWcHBUUXMxU29vcl8xS0FaTFV4b0tNSWRDZU5pQVJ6TTNWZV9UWEpSQ1pHZVZUT3p4ZmJBaE9lVElCTEt6RXZsNzhHV0hOZHh2cjNJS01NbFBFUkxkV3dfWWg?oc=5",
    "source": "bfsi.economictimes.indiatimes.com",
@@ -1564,6 +1812,16 @@
    "date": "2026-12-20T08:00:00+00:00",
    "tags": [
     "India"
+   ]
+  },
+  {
+   "title": "UP's youth empowerment push: Yogi Adityanath cites 25,000 startups, tablet distribution and education expans..",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPOUM4NDE4VkJ4SlVmZUxNRXVxQ1pBRDJiY0ZLeEdKb2xEVjdwX0lLSDhVYXltWG1DY2RuTFlaMDROT2ppVFdUUlFhd1VKRVdxd0h5NU5RakV5cjF0b2IzZHhzTjk5UHZCZTZGNjIyVXZ1alZLaHM0TFZTRnFnSXBEV3IwY2xCZ0N5VXBNNDd5Y3FwVkxQdl93RjUzaTJWaWVwb2RreU5IbFNRWWpCMFptV3hXV3hkblFrOVlFQ1ZDMGZlZW1rRTVGbEwyaExyNkZ4QkRvOEppdi1Nd09yeFpXYWJaTXJwSlNINXMwS2hUTW9kUS1ER2dZc1lvWUpUX3gzTDl1Tlp2LWljMDB4RE55WGszUHd3Y0o20gGeAkFVX3lxTE9aYzR4N1RScjlUTGZGaThFX2JxNWZMWkZaSnRjQ1pxVnd3MDV1dzA3bVpJVk1uN0xLU19McVplRWJWVTBPYXNLaG11R1ctSGczYmZzT0JCb0ZXUVpyYlZUcVE5bmdoM3JtSTdidTAyeU5RNVE0SVNfSDkwQkdmYllyRHo0WDVMbWloU1paZUh6MnR3ejlzb1gzNFF0eG1KV3RJXzQ0TUhsZEFjV3N0Zk1MUEk3amJHOS1GVTVFVnhwbm44SThpVkhxZGRYOTE4VTVzTmM1NVd2YVoydFVzc3RtSFBEcFJpa3QyQ2EwdHZaZDdIQlFrTXZIaDVIZ1pHMUYyZnAtZ1hoaGZqSm12VlpyMW1qWjEwUUhCSlM1aFE?oc=5",
+   "source": "ET Education",
+   "snippet": "",
+   "date": "2026-12-20T07:16:14+00:00",
+   "tags": [
+    "General"
    ]
   },
   {
@@ -4963,256 +5221,6 @@
    "date": "2026-12-15T04:58:06+00:00",
    "tags": [
     "Deep Tech"
-   ]
-  },
-  {
-   "title": "Beyond mapping: NeoGeo is using geospatial intelligence to solve complex problems",
-   "link": "https://yourstory.com/2026/12/beyond-mapping-neogeo-geospatial-intelligence-solve-complex-problems",
-   "source": "YourStory",
-   "snippet": "From urban governance and infrastructure to natural resource management, deeptech company NeoGeo is building what it calls a ‘system of understanding’ to help governments and businesses make better decisions.",
-   "date": "2026-12-15T03:42:44+00:00",
-   "tags": [
-    "Deep Tech",
-    "Policy"
-   ]
-  },
-  {
-   "title": "From ₹10,000 security guard job to US startup internship: BTech student’s story wins hearts online",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUms4RmJaNU5xdmhsWjFPY3BITjNCdnVhM24wSGtXQUYtT3F4STZEa0w5OTdxSnNTN3ItUEQtbHZ6ZVBYME5TOVZyYnROM3Z0MnlhcG0zeDBxMmd3YjYyQ1ZQY3Z2RjBKWmNCZDZTdlh5M29rV2FKQTdteENOUTR4dHVuLVZFQVN3aml0U3UyZ3pGOFpFS3Z0RE4xMk9Uckg4djBHNmdmR0djbENfUGh4RWdvWmg3S0F1Z21tNkhWX3U1T2Nkd0pGMDd1Z01zZXJvQjRKTDdreC13OVI2SW5EWFlYcmxJSVZi0gHuAUFVX3lxTFBHY1hySnJWTUpTby1IMGI1UlBxZ0pqMTlKdnkyMkZBRVpUNXh5MS1HWU53Rkt3UUdObldvR2hsZXNiLVpCczM1aWgyemh5V3BLYnRVRXhFNGZ1cS1BTUhsbHo5dE45bDE0U0RMNlFJRzM1aVdsdmxUMUlZQkhlbDZ6cGJvMUl3cmlkUmtwb1RTb05mMUFQTDZfV2F3d2tJYVBJUmFoOXZOUVFyaFp5VXFzUnRqUjlOR21KRkEwd0dkNExfREUyQTE2X0dQWHMzdkllVGljQ3hwX2UwMGV1eVljSGN0VmFvNGExUUVCdFE?oc=5",
-   "source": "Livemint",
-   "snippet": "",
-   "date": "2026-12-15T03:36:55+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Indian+dessert+startup+funding",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcklrLWdrckh2elVOYl9qN0pyWTF5SzhNYzhGYTlheGFmWVRUZWtmR01kU3VzaFI3UnctX1ROSWRpMXp5N1dkN1JYTW1ydHllZGl2dmhTWTNZZTRfM1pESm9iZHBfZlc4Qml3cVJFS0hSUkFESHBUZEEzajhORkR0MnFEUmI?oc=5",
-   "source": "ET Retail",
-   "snippet": "",
-   "date": "2026-12-15T03:29:19+00:00",
-   "tags": [
-    "Funding",
-    "India"
-   ]
-  },
-  {
-   "title": "'I’m deeply sorry': Indian intern apologises after ‘go do dishes’ remark, quits US startup",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYTVkczFJYVR2UGhDUy13QjNfWk1TSGE3bzdNT3VDQ2FCdVctMng3TGpodndVMkNMTnZfckNfTFpWNzI2bXoyMUJGSGVCcS1mNGp0eHRlYVB4ZDQ0VjlLRUhyMDZVQjBJd25sTFlSMnBiR21uS2Z6cUVDdGttSFhFWnl1UE1kRkZqa3pOY21FdGFmWml2V0hFMUlkOEVfYVJFTTB6WVBuWWl5cmo1eVdDaEhKdXNRa3o4VGYzclprdXcxN1JkdVJBV25GaDNsc2g4amp4Ty1tN2hHY0ZiQnpPVnBhV3NYV3MxWnRyZ1luSnJzZTVT0gH6AUFVX3lxTFBVZHJBTjhHWk8zcFdHYW55cXBROHV5V24xXzlkejM5MEtwY0U1M2pxRzNmNDFXWGJNazlUdlJ2Z2tVYWQzQmNodWhMWERxWFJrYWp1MUdKVmRkTEVDSXFJNTBzMHRkdXh0elNQMHlSSHZ5Vm1UTDVER1VScUVXSGFINllSdF9sZ0t5RHJvcUN2Y2l2djZwU24wNV9sTVgyaG5oa1FYMTZuLWxhWW9FSTNVYk5TdU0xV3VWaWgyemxTT3JoYjRVUDBCY1VSYkwzN19rSEFuMERLSmZWSGowR2tMRXJvdXdQbEdCdnNmeFljT0dBM1Iyd3FFUnc?oc=5",
-   "source": "Moneycontrol.com",
-   "snippet": "",
-   "date": "2026-12-15T03:21:40+00:00",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "Digital India’s day of disruptions; Free AI for all citizens?",
-   "link": "https://yourstory.com/2026/12/digital-indias-day-of-disruptions",
-   "source": "YourStory",
-   "snippet": "From a fashion startup staring at an estimated revenue shortfall of Rs 1.5 lakh to airline staff preparing boarding passes by hand, Monday’s technology outages exposed the risks of India’s growing digital dependence.",
-   "date": "2026-12-15T03:00:00+00:00",
-   "tags": [
-    "Deep Tech",
-    "India"
-   ]
-  },
-  {
-   "title": "Latest OneCap News | OneCap News | OneCap Funding | OneCap Fund",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JdlQxcnZCaFJVYmtxcXpfUmwzMU9fanZjNldjN0xZOWxMQ25hdkFtMEJEY1lYczUzR2F0ZXVRaUxFVUkzM2xFaTdLNA?oc=5",
-   "source": "VCCircle",
-   "snippet": "",
-   "date": "2026-12-15T02:26:05+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "Latest Melento News | Melento News | Melento Funding | Melento Fund",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tSVdBQllIM0RVRmZDSzhrQmpGVW1FYkdqN2ZCdVNuNXFzWG9DdFhReHBOTEsyTEhqQWlQQi1vTk5lb1NOZXZjaHB2VWw?oc=5",
-   "source": "VCCircle",
-   "snippet": "",
-   "date": "2026-12-15T02:26:05+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "Latest FreeFly News | FreeFly News | FreeFly Funding | FreeFly Fund",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16ODdBRlV2YzU5UlZ0cVg1dnhMMkh5a0RjWkNpakY0SkpUQTZ4RUJHTXU5NnRENGtGdnV0TUd4YWdOUzRiZElxMXZpbUg?oc=5",
-   "source": "VCCircle",
-   "snippet": "",
-   "date": "2026-12-15T02:26:05+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "US-India trade agreement: PM Modi says pact will open new opportunities for farmers, workers and startups",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQb3M3ZmRsVERuU0pNYy15QTJnOVdmYS00a1NjSFAzYWdUdTNtNnRob1VqLW9mN1RsOGY1bDFURDVkRTVGTlNwZkdhN2o3U1FOenpuZTVnOG5Ec3JSNjB4ZXhoaEV6c3RyclFOVWVweFB5dUI1NmhpNjJpZGpXUm1XU2ticjFzamR5cWpWRVJSWm5MRjR1bkFNVE1iWjVXcG5jNEYxanhFZHRrVlFFODFDRFYzM0ZFX2xfT041djdibXRubEctNkgyazhmNHlRZU9FbzFYRWFXYmtDN3h2SXVsa2ZBSkxhMXU4TVpzMllNTXhXcWZDNGxodFdrNGNGaUthY0NrcmlTZ2QyMnhEQ1pIcG8yVlpyMGVTSUZpOUN30gGXAkFVX3lxTE5zVGVlYllxUGkyTHdZTEhGeGRCS2VFblAxdkZkTEZubTdLYXdYZGZNdTFUNjY2ZnRlVG10bzUySHFjY3VpSVNxWG9qQ2dsS1BtZzVrd2hRbzM3SFI3bGVURE0wdkxCM0F3M3kxRXdUZFBlWDVOdnNvRWxtbXQ4THVZVWxQQ01mWVpOMDVjMENCQ2h0NGlQdWRRaDJ5ajBRR2VPaGxOajNBTWgxaG41OVNHWFNEWks3ZW9Wbms4cDNjWFREVXB6U0xOSVI4N2FCTTh6aWhBeGNKS2IxOThJai1TZDJqTkR0NWttaGJRaVNIek9nbE5MN2o1cnNCWmNtTmsya25ReDZqSllGRTJxbGlOV2MxV3M3QQ?oc=5",
-   "source": "The Economic Times",
-   "snippet": "",
-   "date": "2026-12-15T01:45:54+00:00",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "PM Modi approves four major schemes covering Women, Agriculture, Accident Care and Startups at his new office at Seva Teerth | Akashvani News",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSGZDdExaRFBUTWxKQmhGX2pKNzlyT2d5d0lsLWtHWDVZTTJWQS11LWp3MVRNMko4cXZxenBGckJKOTQ2QUpGNmdQWU5WUlc2R29OR2ljeURWMnNQcGU0V1UwZ3RESEFpREwyRWVXLUtvNkRJTDdZM2dIQWFYdEF6enB0UEZJMGRNbEN5eXZ2RmpKXzVldHlBV0hUZVZxbkgyMGZMcDljNzU1UHB6N3lWdldFYWtIRlNReW85NEEyd0p3UHVYekMyOHhKRW40aFVHcDdwWUVoNkJCU3BPTGtidjdR?oc=5",
-   "source": "News On AIR",
-   "snippet": "",
-   "date": "2026-12-15T01:03:18+00:00",
-   "tags": [
-    "Policy"
-   ]
-  },
-  {
-   "title": "Sharrp Ventures leads $5 Mn Series A round in dessert brand Creme Castle",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVDlRVlNNNF8xd09PYlBCNnFfaDF4MjdLMkRpRlAtRzRzTzhGQXdJMDF3bDBvVlEyMXpNUzZyMnBfSThVSDFzUGNSeVJLaU9FWjU2NTJxSHY0Q3l5cnJ0eDBoR1lKOUo5VjJwMzFaUlBpak1QSGZYcG81a2dtV0trOC1VcWR0dmlsallYODVfazBRbnROTk1MTlFGclRMb0JWYTBaRWtZcjBJeHdrX1RZ0gGvAUFVX3lxTFBUOVFWU000XzF3T09iUEI2cV9oMXgyN0syRGlGUC1HNHNPOEZBd0kwMXdsMG9WUTIxek1TNnIycF9JOFVIMXNQY1J5UktpT0VaNTY1MnFIdjRDeXlycnR4MGhHWUo5SjlWMnAzMVpSUGlqTVBIZlhwbzVrZ21XS2s4LVVxZHR2aWxqWVg4NV9rMFFudE5OTUxOUUZyVExvQlZhMFpFa1lyMEl4d2tfVFk?oc=5",
-   "source": "Entrackr",
-   "snippet": "",
-   "date": "2026-12-15T00:30:37+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
-   "link": "https://inc42.com/buzz/creme-castle-bags-5-mn-to-build-a-multi-city-dessert-brand/",
-   "source": "Inc42",
-   "snippet": "D2C dessert brand Creme Castle has raised $5 Mn (around ₹46 Cr) in its Series A funding round led by…",
-   "date": "2026-12-15T00:30:28+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "D2C appliances brand Solara raises $27 million funding from Faering Capital",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeUIxWjFQZGdQUnRFVnBwNDV6VDRGTUZYWHpIeVl4MmRUTTFSSUVsdjVOcnVpd3o3OC1aa3lEdzJaYTBxYnVuczQ5MmRBNE1jT2t0c25lckpPWXU4ajVRQmFYdm5ROTBMdDhtUW1JVG5rWUhGdE9uS2pFcDByYUVtdDU5aDI0QlpXb1VYSXduMnhubjNFczdxOVNZZmxEamhnTHQzME54c2Fyd1BzV1B6R3NmYnI4b0RyQzVpRVNIbVZMNnBaaHowSGFGMDlsa0dhU1pKX2U5WTBGWTlEVjNrRXR2cXTSAd4BQVVfeXFMTXh5UnJpaEwwV29uMXFJOVR1Y2pMY0t0dFZzWTBTMGVaRGRKd0cxSDlFZTdfNW1HaUg3UWtLT19SMy14S01MeXh4dmlUSE9QMHpHVnJvZ0MxZjJkOHFMdl90elFnVFhxUFRnd1dWS0JJYzBxQjVGV2FqMDVvWjZySk9mSkFxcTJtQWlZMFJRZXNUUzN1SE5mOEZDR081aXN5UFRlNVFJY1RQbGxaZldjRUttMy02VDRVSll3RDI2S2RPWjZJLUItcnNMcTA2UFlVUXdfU1JPT0hTUWdFVWtR?oc=5",
-   "source": "The Economic Times",
-   "snippet": "",
-   "date": "2026-12-15T00:30:00+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "Meta’s AI assistant ban on WhatsApp raises concerns for Indian startups building AI agents",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNU2EyU2RiZEg1emFKektVbzExZm50N1N0eGV1anh5NkNlbWdJaENkczI1N09hbG5iOGhJeXg5TE50alRSV3laZndueDhPbTE5eDRkM2xSXzZRak5VMmJBbngyUkMyRC1KcVUxaVVPYlFqTUhIdERUQzRBYXdHX0trRTdQd2FGRVI0VnQtZUNlME01VW5WLWRwMzR3NUFqek1LbHhrcnI3cFlETzdSZkpMTk9ETEZfZWxnQXNVZUVudnd4eVdJWnBlMU9NU2xsSThub0cyaGNPWmxBNGRZS3FPRFhsR090cEdIcjFsenNnVjR1alVtNzhvV1l5VlFLWVZ0MjdqYVZpalAyMldHSFHSAYcCQVVfeXFMTzI5UkVCaTRfZVc3Q29vcF9CQmNLNnVYclZSelJXNGx3b0lOQkhvRlloa3ZIOFRYSXBMd3YxQW45X21hdk92LUZfdmxUUmhxUWthaVJfNHdjUmFQYXdfamRuRmZRbDlPREZiTnNuNWtUQ0ExRFIydkptLVRnREQ2QjlCQUtZdGRLN2tGVmR5MHNaSTNDaGJEMzZwdDNCWWphVVlIenVjeW9BN1VaeUdHaUdtTXFHZDhzcS1rOHhFMDIxOFBwXzE3SkV1SDZJd1IzV0x5cmtLNTJNZFZMcjNEU1Y5R1B1b1RNTWJXMFdMVFNsUDZCRnhEUVh2MzFWTXF1UWRtNnM4WFE?oc=5",
-   "source": "The Economic Times",
-   "snippet": "",
-   "date": "2026-12-15T00:30:00+00:00",
-   "tags": [
-    "Funding",
-    "Deep Tech",
-    "India"
-   ]
-  },
-  {
-   "title": "Year in review: Who’s in, who’s out - the biggest executive moves in India’s tech & startup sector",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNUY0dnNQZlRDUFFOWnhjQmItQ1FVRC1JX1lMa3JxR2xyTmVCOENQal9jMEhITG5SQnBKZDJkRXV2dmFyc3lHdlMwYTJ4WnFOLVJjeEJUeGRXbjQ3VDFnNXl3NjZTaW1XTlBCYlJzZzJ0QVdQQ2RRWkctcDExaWVEc2xKcTdYMng5ZFlxQ1NjazBhbmxpX29ZNEFiaXJzZVZCUF9HYXE0dDFfTXZUVWd4UGFxM2ZVN1ZKXzN6bFdBZWZMMFpTR1hLUWZOM0JNZ2YwOHFoeUJ0N3NYQzM0UWJUdTNqaXdSQ19jOGR3STAyekprT0U5czNfenNR0gHzAUFVX3lxTE1jMUM3OVJUQ1Y4RTFHN3BtZk9XTEE3VXhOMElJZmVPZUFrbEdFMnhrdlJxSXRuQzdyV21YSlFhaHVnV3VSbFNFZUZUVHpaaUVLWkRFdHF0ZFQyTWdTTVU4SEJQaFY1UXQ0SGJxRkFRWVE2THNubHRkNlRXc1NDcDM5RnRNZzhwTmNJd3E5LXJJdjNIR0tzemxrMGFoNnk1bG03LTNWbm1kSjNQUEItOEFtT2l2MzM3MkhfcTdCOHdWMkVxcDFVRnR3TVpsT0xIV3VzM2NnYzV4ekRaaTlSZGRaX3loeV8tLUl6enpNZUlYbWMzaw?oc=5",
-   "source": "The Economic Times",
-   "snippet": "",
-   "date": "2026-12-15T00:30:00+00:00",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "Karnataka welcomes ElevenLabs' first India office in Bengaluru; signs MoU to support 1,000 startups",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNa1BSMlI4d0xEcDY4LTFZRE1jR21pMUhSUGJvX1BJazZRSWVvYmZKMThqQ0xYb01NNHZTOFJOaWdFdk0ydFNnTjYtdll5cEstMkxSSkV4WWhIOHZUMGh5VnBST3UyVjZyWTVnazBMcWRaQmszdUxadWt0MG5JajRaQ1ZVNzVKblY0cUVmZTNkU2NaXzZvSW5qMDlDZ0xWRHE0bXhZV1F5WVpmVDU5M3c1S216bXZVbWVEc3VSa3hxejhTUGhuQmR1WlVpYjBsTXliZTBkamJ5LUtPOGVCbG9Pb1FBZllqOHc0UC1pYXZCMWNOMHNpc3p6X3BIUFR0N03SAYQCQVVfeXFMUHlTV2ZDRDdHTWdPSUlmaGZLcWwzZHJMWGZ1YlQ1SEdtbmVIOUxyNWg3cmhNU2F3NjhtdVJJRy1UV3NuSWlIanRraXVZX1p5YUpLUkFBVmhVRUJfUE9OdG83M2E0S3BGeTZlWUMyX3dOdGJaamJmYi1wbGpDUEpsSGo0ajJDS3NOSU5iS1VnSlVZWDRfYkhDRXNlaXVGV1E4V3dSenVkNTdpQWJLTk55dmI4aVA1OGhZRjdnVEM2bGNWZHFSRHU0ZnlQd3ctZFEwSXZBa1RPNUtfZENiclpMV3JENXQyNXRob3dHbmgwMkR1RDdISjBPODJnZVZKUmxZOHZfcW4?oc=5",
-   "source": "ET Enterprise AI",
-   "snippet": "",
-   "date": "2026-12-14T21:29:47+00:00",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-   "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-   "source": "TechCrunch Startups",
-   "snippet": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-   "date": "2026-12-14T19:20:57+00:00",
-   "tags": [
-    "Funding"
-   ]
-  },
-  {
-   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "source": "TechCrunch Startups",
-   "snippet": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-   "date": "2026-12-14T17:00:00+00:00",
-   "tags": [
-    "Funding",
-    "Deep Tech"
-   ]
-  },
-  {
-   "title": "Indian+ev+battery+startups",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfcG5oajlVdVRzeWg1VmVPZGNReVJCM2x5ZjFER0pYODZmLVpBMTZBa0FEcHl4WUVWeWtILTJmbU1xWHFFNkU2UXZIQ3lLR2gtaDFxQmdaUXRIYzE5OGZaVnc4R05TY19xSTVrTk1ZLWgteTJlajVwb0RDd0k?oc=5",
-   "source": "ET Auto",
-   "snippet": "",
-   "date": "2026-12-14T15:44:03+00:00",
-   "tags": [
-    "Deep Tech",
-    "India"
-   ]
-  },
-  {
-   "title": "Connecting resources, supporting startups.",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PdlhKRDRHd0M5TUVFODI0VmpnUEpycVR1Znl4SzFzZGEtLXNzdVcxUGN3cDRnc3BGRlZCU0JsWjI5RkQ2czJiUkxnM2FSMnNweExVMFpseVRIWDdiVVdJYlU3blZ2ZjFlNFVlN1ZZSQ?oc=5",
-   "source": "Vietnam.vn",
-   "snippet": "",
-   "date": "2026-12-14T15:38:13+00:00",
-   "tags": [
-    "General"
-   ]
-  },
-  {
-   "title": "Nexus Venture Partners Sells Delhivery Shares Worth ₹254 Cr",
-   "link": "https://inc42.com/buzz/nexus-venture-partners-sells-delhivery-shares-worth-%e2%82%b9254-cr/",
-   "source": "Inc42",
-   "snippet": "Venture capital (VC) firm Nexus Venture Partners sold 53.44 Lakh shares of logistics major Delhivery for ₹253.9 Cr through a…",
-   "date": "2026-12-14T14:56:12+00:00",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "Deeptech+startup+exits+in+india",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3B3NmJ4bzNxVjhYZ0FHSTFDRUs4YUN5V01aY2tMaXBVNV9TNlQxZy1URWV3Z0J3a3JtOVZFZzJIUWQ1c21vcUxsVkpobGg5WHE0RmhDdlpsR1Z6QzhMVUtmNkpxOVJjLWxYVnU0MzNja28xRE9wX1hMQjVkQnlSNG9ROTZTQ3BNNU0ybUVR?oc=5",
-   "source": "ET Entrepreneur",
-   "snippet": "",
-   "date": "2026-12-14T14:48:51+00:00",
-   "tags": [
-    "Deep Tech",
-    "India"
-   ]
-  },
-  {
-   "title": "Hyderabad-based Trefoil Packaging raises Rs 300 Cr",
-   "link": "https://yourstory.com/2026/12/hyderabad-based-trefoil-packaging-raises-rs-300-crore",
-   "source": "YourStory",
-   "snippet": "The company said it plans to deploy the capital towards expanding its manufacturing capabilities, adopting advanced technologies, strengthening backward integration and investing in research and development.",
-   "date": "2026-12-14T13:43:44+00:00",
-   "tags": [
-    "Funding",
-    "Spin-offs",
-    "India"
-   ]
-  },
-  {
-   "title": "Nabhdrishti Aerospace, FreeFly raise funding; Melento acquires OneCap",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZEM3Sm50OVhNbF9Rejh1Zy1Qdml0V0xRbWpsTUxpVnZjUk5BODFtNFNMZXdoWm9CT291RGdDRU1VdGxOZXRVTm1ScnVYc05ZTDB1VWw1Mlo2bHpxM2RSQUVlNmJpQ2tiSzQyN204blh1ODZMRkZaX3YxRUxreXU3bmM4U1dfUHFWdUU4dDUzekV4bU0yX3c?oc=5",
-   "source": "VCCircle",
-   "snippet": "",
-   "date": "2026-12-14T13:39:23+00:00",
-   "tags": [
-    "Funding"
    ]
   }
  ]
