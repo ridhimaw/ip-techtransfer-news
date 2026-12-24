@@ -1,7 +1,7 @@
 {
  "title": "Pharma & Biotech Pulse",
  "tagline": "Auto-updated news on drug patents, licensing deals, biosimilars, regulation and biotech innovation",
- "updated": "2026-12-24T13:57:59.447147+00:00",
+ "updated": "2026-12-24T22:58:56.961984+00:00",
  "tags": [
   "Patents",
   "Licensing & Deals",
@@ -12,11 +12,54 @@
  ],
  "items": [
   {
+   "title": "FDA revokes approval of solvents used to make food colors",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWXFtWjVEbzJzbWQxMVJmNzlWVkZ4UXVJcFF2LVlVbU5fd0dobHo5cjB3TGVuLXJTci1uTkwtNFcteW13WTBtOTlXdTRINkx5VU1yUHBMclpOVmdkbUVFNXV5bTJoWEJRdkxmRHRfNmk3ZlJ2bEhMS1lVejFWTWJaekMxMmxWVEFYd2I0em4tdktjWGRvVkE?oc=5",
+   "source": "Feedstuffs",
+   "snippet": "",
+   "date": "2026-12-24T15:53:22+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
+   "title": "CDSCO Panel Asks Hetero Labs to Enroll at Least 300 Subjects in Phase III Tofogliflozin Trial",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM2xQMkxKczQ0LUpyM0hBN1hZZVE5Vlc0SlFCWEJDOVFKWmVtNnBqU0RXT3ZwTkpYZUhNSkgzcnZLTGVjZGFoUGN4ZWUxTWJlZTFmTjBwV01NTnRsT2owUE82NjdWSk1jLWJ2ZEJoT3JRZDJNZHpGVEUzWWctVFNzSTc2ZHB4dTZFbGlrWmU2QUd3MGJvNWptenZGdERENk9JNVA4OU52NXNGNFRXaGkyaDlveGJjblRYUU96d1loaHNqRUoyRVdJRlBmN1NOaVlmLTE0RHh2Vjh0eUU0eVduV1dJdy1KQjJMcDdN0gHwAUFVX3lxTFAxcFA5TURMUG1jTjNTOXBPNHdPVGVSd1RtcFkybmdsdG9LQ0NVbUdQaW56WGwwVVhvZ09RUU5oZXhLZEVxeHRFT3JCTmRnQnNjYW4xTFAtLTZ2RkdUWklZN0NGSEFRdXIyLWNiSTBMc3NueWUxNEs0dlJvRmZQbWd4VXBOcU9iVnh3cW9LaHp2NlItRTM1YVBlQlpHQ3Utb3VBZUUyVDhVSU1sRGxSMWlrNktGaXplRHRuUVNEcmJTakFhaV9yUUhZd1JvZW9YWHlBR3d1ZkNRSlRIR1d5YWNHendxcWQyd243Q2FlZ1d5ZQ?oc=5",
+   "source": "Medical Dialogues",
+   "snippet": "",
+   "date": "2026-12-24T15:08:42+00:00",
+   "tags": [
+    "Regulatory",
+    "India"
+   ]
+  },
+  {
+   "title": "Nanoform converts first biologics exclusivity agreement into global licensing partnership",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wc3B3Q3ZHXzdQekpUZVRHMUVTUko1dDJxNXhRRHF0Wm9ERzZENkdndy14d3FVWWhyOWxhOVVGQUpaRkUtMTRLdzJOc3ZjeUZYZ3BjWFpWUzR5ZWV4ZHdGLTRSUVhWeUlQSEtV?oc=5",
+   "source": "Pharmabiz.com",
+   "snippet": "",
+   "date": "2026-12-24T14:39:51+00:00",
+   "tags": [
+    "Patents",
+    "Licensing & Deals"
+   ]
+  },
+  {
+   "title": "Pharma MSMEs push for relaxation in Manufacturing standards, Export approvals",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLU5lS0RGQ2RhWDUxMTM2VFd0bXpCTkZfbTVxZUFseHdjWWU4RXlLUFlTVmRtWDR3M2RSeXRyWWRra0laaUpzdjdHUXM3VWNCNm5OQmhEQkZYMWJiWFpfRmxRMXpidl92ZzBsVElxQ1RoR0hMczVnSnJiLWR5cElHYXhWdDhUSUtTV2gyUFJMZFNFeEJvZ0pBeldzQ1NRZU9lb1UwRzdWVDZXTThkaFlSLUVvQXlFT09TVllGQjNfMmhOa0stZ3F2Q3pFXzB0TUZNUVd0WVZWcG96WVZTNUJsRDdzMEhFZ9IB6wFBVV95cUxOaGYzdWY2ZDRUc3ZSZG54MzZocVRPcFNzSXQ3V01RYWRmek9VNldJVUdsSFZGaWZOZEExaGxFM3I3YnVETVFIbWdYNVFJRTM5bXNSOEVES1BoV0hlLUJ0eXhSSERMdGlKOS1hOVhuYnI2cGdLQjNYR2dmMlJ6cGp3ekxfc0hVblItX084YVNnVWRlcUJqcWpIYW8tN1BNNV9XQk5Rc2g0V2ZZdlNpQUxpNDF6QTFwME4yVnhMMklNOWxuOUZOZG1Ldlc3a19XdjdveWtxZTV1czhWRWg0THQyMmNQeDlPQ3RZbi1n?oc=5",
+   "source": "pharma.economictimes.indiatimes.com",
+   "snippet": "",
+   "date": "2026-12-24T14:09:16+00:00",
+   "tags": [
+    "Biosimilars & Generics",
+    "Regulatory"
+   ]
+  },
+  {
    "title": "CDSCO NSQ Alert: 305 Drug Samples Fail November Quality Tests",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZmtDcjJraHBMU3NwNkl3cnNOV216M2FnSFVJVEQxeURoNVNiX1BBdWV4bDh0aDQyN2xVcTRKYzQxY0ZhaGxCNW9tblNEbDgtWmtWOXFYSjcxQ09OcE95MndqMld6a1dvaFItNGdUVmtpSkt2OTFkVHQ5cU1sV2xSc2ZHT2xWTEc3ZHdxZjlIWmlfN3NkUTllMllyRGxTR19fTHJV?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uZ2RUR3A4dF9qMkk4eldMWENHcjBoVmtobEF6VmlDNy1DYktwVW9HOThROUdPS3JCbVlSaEwxSEhhZXlETlE4ejBiWm85MlFZeWppV2hzd2N3QTU3d0NackF3U1lkUU9fcTd4amR5aVBERHBUQ1Z2VXFB?oc=5",
    "source": "eHealth Magazine",
    "snippet": "",
-   "date": "2026-12-24T12:48:52+00:00",
+   "date": "2026-12-24T12:54:07+00:00",
    "tags": [
     "Regulatory",
     "India"
@@ -37,7 +80,7 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2NXVubHZaSTRnX0JvQ3JNX1ZIbGRvcG1QMUc3Mi0yV1ZaaVJVQ0RxOWRmVmZMN3ZoZ3F3Q2RfQTZ2bVR1YlZEOGNlRXBieVdkUTE4MTNyaVJYMWQ0YmtiSkJjOU9fUUtJNHhZT2dwYXRwbkhvN1J2RXR6UU1jT0U?oc=5",
    "source": "YourStory.com",
    "snippet": "",
-   "date": "2026-12-24T11:39:47+00:00",
+   "date": "2026-12-24T11:50:33+00:00",
    "tags": [
     "Regulatory"
    ]
@@ -63,14 +106,14 @@
    ]
   },
   {
-   "title": "Nanoform converts first biologics exclusivity agreement into global licensing partnership",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wc3B3Q3ZHXzdQekpUZVRHMUVTUko1dDJxNXhRRHF0Wm9ERzZENkdndy14d3FVWWhyOWxhOVVGQUpaRkUtMTRLdzJOc3ZjeUZYZ3BjWFpWUzR5ZWV4ZHdGLTRSUVhWeUlQSEtV?oc=5",
-   "source": "Pharmabiz.com",
+   "title": "Centre announces first national call for Rs 2,000 crore BIRAC–RDI Fund to boost biotech sector",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnAzXy1LR2dyblJkbzV3YlQ2bi1rdmJwWEFXQ2ZpSkUzQ1BSVVlJUmprSjRweDFYc1pva1pOT2lPNml3bUpVSXluU0hTN2RTV196RExFeXA4ZnFnYkQ3RFlfVHo0ZTNaMzVpZ211TVBZcWd5ejg3T0RsODdoZnAwWVpUc3hkQ3hQTDkySzNfd25vXzBVd0VwTTBsUC1zVjdhckNCbjNUTDZtY2RTTXJxQlJlSGtTRnhBNGtv?oc=5",
+   "source": "DD News",
    "snippet": "",
-   "date": "2026-12-24T10:31:12+00:00",
+   "date": "2026-12-24T10:20:05+00:00",
    "tags": [
-    "Patents",
-    "Licensing & Deals"
+    "Biotech",
+    "India"
    ]
   },
   {
@@ -98,9 +141,21 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUkpYVHRNc0dZTmZxYko1d3RoeE9LZ254VWpjMUlHQkVJbmd3Uld2ZWhYQmY4R1VRUDMwMUFCWHRUQ3U1QjE2TkJzdnFQbGYtclZSYWJyS0I2NlE1RVFlZk10eTFCWFpPa3Jv?oc=5",
    "source": "Pharmabiz.com",
    "snippet": "",
-   "date": "2026-12-24T08:00:49+00:00",
+   "date": "2026-12-24T08:27:06+00:00",
    "tags": [
     "Biotech"
+   ]
+  },
+  {
+   "title": "Lupin’s partner I’rom receives Japanese approval for Denosumab biosimilar",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xNGZONzY3OXRIUHpNYlI4bkYzZi1XbElOYmlGakFUUVhTMUJCbmZIalJ6aGoyVE5RYm5maENIYU43dmE4TUw5Y2p6OXpoMUhVems3alc5TlZLMjlhRFNSZGhMdldVRjlxb3hwVA?oc=5",
+   "source": "Pharmabiz.com",
+   "snippet": "",
+   "date": "2026-12-24T06:56:30+00:00",
+   "tags": [
+    "Biosimilars & Generics",
+    "Regulatory",
+    "India"
    ]
   },
   {
@@ -115,18 +170,6 @@
    ]
   },
   {
-   "title": "Lupin’s partner I’rom receives Japanese approval for Denosumab biosimilar",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ENmtRdjU3ejQ5cHhJN0VtS0tQR3JCdktMNXppLTNCMFBNcUxQc1JfQjRsWmhQaEd2SlFwX19oeFZqMWRJSzNYNV9nQ2FGeXh6WTRXNVQ2WUJNTGwwcjBkaGJ2RDE0cnpXZWNr?oc=5",
-   "source": "Pharmabiz.com",
-   "snippet": "",
-   "date": "2026-12-24T06:36:13+00:00",
-   "tags": [
-    "Biosimilars & Generics",
-    "Regulatory",
-    "India"
-   ]
-  },
-  {
    "title": "AstraZeneca discontinues clinical development of experimental cancer drug",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OR0VLSFJLYlpUdEFUQ0JONWF0ZnBwLUZDTmxvSVZvdUhsWVZaU2pJZUZ6Slo3YW1NTmsyWjdXd0MyaDlzOUNoYk9XaWw2SzQ4TE1mLWZZcXYySzV4SUhfODR0TWljeHlZMVh4TQ?oc=5",
    "source": "Pharmabiz.com",
@@ -134,6 +177,16 @@
    "date": "2026-12-24T06:06:15+00:00",
    "tags": [
     "General"
+   ]
+  },
+  {
+   "title": "This US Rule Change Could Lift 5 Indian Pharma Stocks. Is Yours on the List?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUWdFN3FyUXEwYUFsOVgyajN2eHBLRjd6RXp6ZG9Gb3ZtUFgzd09SVG1YbXdhVGNTNjlrMDVpNXdBUkY1aElIdDVpc2ZQa2JlakdoajRtdHk5Y0MwQ1IwbEUyX2otUU9VLTVJamZEQXp0cWpjVHhYZy02TzlnWklTN3VIOEw0R2RfT2NqMllyUG1jbnVKYmN6U2x5MHI?oc=5",
+   "source": "LinkedIn",
+   "snippet": "",
+   "date": "2026-12-24T05:30:22+00:00",
+   "tags": [
+    "India"
    ]
   },
   {
@@ -177,6 +230,16 @@
    ]
   },
   {
+   "title": "Lorundrostat’s Clinical Evidence and FDA Approval, With Luke Laffin, MD",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2tQNXhuOXFLYkFyZ2p4Y19WQ0hXNnYwMkMtMWZWTEdOTk1fazgtSXI2RWppMGdBZGJMN2wtUDdOS21reFFQWDNDRHBfdXQ0SVlEUTBnREwyX280Yk95Y3ZNdHNlLVhnMjBkX0dYbE1MM2pVZE9qYTlGSXlNZEwyVXFHVjVPM1daejNmRWVZSzZsaVFVX2V6eGFZVWZuQVk?oc=5",
+   "source": "HCP Live",
+   "snippet": "",
+   "date": "2026-12-24T00:02:17+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "India Biotech: From Building at Scale to Owning the Science",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzNtWk0tN1J1anVBN0p2OFdOUEY0U2RhNGFKM1BQeTByWG9fbmd5OXZfQWRlNGtUOHJzbjIxYmd5U3NvSWlkRTVadnlBX0phR0l5a3VYdHhGY1RRU296MlpuUDlfaVFJd19IV0xJV3VuSHNaQjk3STBVZUc0Smxkc1FCbEJ2Nm1ySG96R3FjNHpYdXZ2el9lMkM4Y0IxM1FDZmZCcjY0WVFKbVZITHV4OQ?oc=5",
    "source": "BioSpectrum India",
@@ -185,6 +248,16 @@
    "tags": [
     "Biotech",
     "India"
+   ]
+  },
+  {
+   "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUTJxdTNQQkM0a2lGM2thWVVDcmh2QW5ocXNodjd4Z2c2a2cxYlJPRHBnV3g2TzJqQmRGczlHZFI0UU5XZDVQRmZYbTFtUHpNSV9Yek1ZSHpPaVJFZWFRaTBTcm1VNXFfN1NFRk5leHJBQ0hUMWxnZjAtdnZqVHp2emxTbmVDZ1lqQ2NuU2dTdUZ6UVJRUllSaUtTdl94dGNjTXRBUEdPYkFRb2ZPOURSaFlrUVMwbC02MndqQWdteUdHcmgz?oc=5",
+   "source": "PBS",
+   "snippet": "",
+   "date": "2026-12-23T20:54:59+00:00",
+   "tags": [
+    "Regulatory"
    ]
   },
   {
@@ -315,6 +388,16 @@
    "date": "2026-12-23T15:08:48+00:00",
    "tags": [
     "Regulatory"
+   ]
+  },
+  {
+   "title": "What's Next for Pharmacies, GPOs, Distributors and PBMs?",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSk9FLW5SSDhaMUROY29tb1kzekdLbnIycDlIR2lVQlc3V29mTFF2cXNCNlhZd001QlJnaFdoU1NRRDRuX3UyQUlpaFNRQUFibWd6d2NHNENVcHBUbTRrYnN2c3Bzb2ktYzIwdG1zazlUaHhNcXNTdTFoMW16MmdrbW9SYldUaGlGVmhBR01ySXBfTHdsa3pzSng3VHhRY2s?oc=5",
+   "source": "Pharmaceutical Commerce",
+   "snippet": "",
+   "date": "2026-12-23T15:04:45+00:00",
+   "tags": [
+    "General"
    ]
   },
   {
@@ -588,7 +671,7 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5",
    "source": "Reuters",
    "snippet": "",
-   "date": "2026-12-22T22:08:00+00:00",
+   "date": "2026-12-22T22:46:53+00:00",
    "tags": [
     "Regulatory"
    ]
@@ -765,6 +848,16 @@
    ]
   },
   {
+   "title": "Maintaining Drugs Standards",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYS3Z2MXNZV2FnUUJ1UTFVUEtjX3FxcHhQTmVYekxyRGNvay1MdUg0N18xNlE0cXZBeTY5Tk0xNDhValJPSUxtbGI2WmhVdE92VC05aUpwTEhPdzdkeWJoLW9VOHowMTZmcC1VWVQxek40cG9rU2RV?oc=5",
+   "source": "Press Information Bureau",
+   "snippet": "",
+   "date": "2026-12-22T17:28:00+00:00",
+   "tags": [
+    "Biosimilars & Generics"
+   ]
+  },
+  {
    "title": "U.S. FDA Grants Accelerated Approval to Anitocabtagene Autoleucel for Relapsed or Refractory Multiple Myeloma",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmFjMjk4b29wc1RlQV9Ial9OQUhUMnZjQjNmRF9la25Sck55X0k4X0YtTVc3WjBSRGVLLXYxc0JFeWRNX1BHb3N6R0ZQZUhZazl2RGRSTDVwSW9JektieEpFT1p4UWxXdmVzMXFYRmhUblRfRGJvYWE1UjMzMkYwR3NqVVBER21tQnptb2JObEhpUXJtWl9qZ0t6SjlfbE12NVN0djhyOU9JN3E0RUs5bUhZRjBrc201X25QcFlEcUVyeGFaVVZHLWFTSHJiUEU?oc=5",
    "source": "Onco'Zine",
@@ -896,6 +989,16 @@
    "tags": [
     "Regulatory",
     "Biotech"
+   ]
+  },
+  {
+   "title": "How Clinical Trial Wins At Pfizer (PFE) Have Changed Its Investment Story",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOODUtcFhiME1rOUJNaEwwZ0tjNVBrdGNyZktSdDBhREgxMmprN0tiS0RmSW9OU09WOUZVbDNDc1ZTVzZOWDdjdU5iSGo4TGxjTndNLTNWMjlmRTAxZkJJNEFCanh2dTloUHZORDBfVkNjMWE3cXRkZnF0ajVySFZYYWsybmR3ZnBpaHNBQ3dRZHlBZGNmMHloZjBCV0dLX19na1dJV2dDQ2J2cHo3YlFuSU1wUGZUY3k5M3pYUTM3VGJacngxcXJHaHE1T2c3MHVRcTVV0gHYAUFVX3lxTE43MlltbDJuYmxVM0w5MENZb0V1VTJuMlE3TWNqbDh1dGp3VXUtVUQzQ0hEb1JTZF9OdVZuZUxOV0FhOENHR3dQYU1naVNXdUVMRkJkSzhHcnBlV2R0NVJfa2RfSUllWURsaG5jNFNhNGEzNlI1TUp6dnZNX2xFVUxIcWw1RVNMWVdUR0xZQkVYRW1uZ2xNNl8tSzBkdlpZWE1zREhEWnVvVGp3a1ZzcmprSG1oZ1RzTkgzeDkwcDM5Z3U2VWQxNngwdldQZDdfeE15dVEyb3VVdA?oc=5",
+   "source": "Simply Wall St",
+   "snippet": "",
+   "date": "2026-12-22T15:10:23+00:00",
+   "tags": [
+    "General"
    ]
   },
   {
@@ -1031,6 +1134,17 @@
    ]
   },
   {
+   "title": "Takeda Wins CDSCO Nod for Colorectal Cancer Drug Fruquintinib",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUROZHNjMDg2Vk5SalhKbXdxbUU3RlhoSGh2eEVQNjZZd2laWEN2cHdQV21jQWlwU2FQankxRUxmaHU0UnczN05JcjJXVlBmZF83UGIxMm94Y1ZWLTFRY0hfMlNfQjh1YTdUVk5SMEZqSTZmZEVEblFDbE8tQWtwZQ?oc=5",
+   "source": "eHealth Magazine",
+   "snippet": "",
+   "date": "2026-12-22T12:52:02+00:00",
+   "tags": [
+    "Regulatory",
+    "India"
+   ]
+  },
+  {
    "title": "H.C. Wainwright keeps Buy on Mineralys stock after FDA approves LOHYPTO",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRzBEWmEzYzFMUEM2NWpCZ0pQb3ZUbUhFcWJncl9OYWpuNUdtVW80Rll1N2NSOVI1bk9ERHZtcmdpUU4xeXBmdVZac2hKX3ZBSVNFWkFpX3Jja0JrWlZ2TmRJZHhJd3pscTNBWGJBM2xVZWpYLXBHVVRIQ1QwMFVXSlFXcG1Meno3ODBqa0JZNnN3WlRVZTFFVFlHekdsN2M4YnhiSXF2LW5ERm0zQjQzaUxvR3pMTkNWellYNnpZUmVzRVZCYTFJZWpR?oc=5",
    "source": "Investing.com India",
@@ -1157,14 +1271,13 @@
    ]
   },
   {
-   "title": "Takeda wins CDSCO nod for colorectal cancer drug Fruquintinib",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQW1Jd1B4NFNXcUowOE80VDYyUkh3WUxwYzdveWh3bXZZTWl4Q0tXa0kwV2Y3MFVkQjFEa0g1WWktd3lGUGZCRXZySWV2cURZb19MejBubDZnVmpjZGpuVXc0OVRBMGUyMExuSWdVa2N2TGZkQ0dSaWZEc3dpM3ZEWDNhYlU5UTM0eXdKVXRac3ZEWVRpVzJUVW5odzZYTDFiT1dWYWRNT3BxTVJnMEpyX2VtSVh4QVkwdHNKY0dlQ0pDODBQODBjcmlYSU5KZm9pQjNNdFRwSjMyYzNDbk1GVVFR0gHnAUFVX3lxTE1kMWpCN3RuY2ZiVzFqTUc1ZGlRREJ6SXNESDE1WU1BXzluWVdsZzFUNGFWUDkxU29YLW1hS2VJWnJrTUU4QjAxa0J3bkZtS0VDd1h2MzFUVFNUUi1aZ19tcUtuSTRja09GSl9XOGhNdjUwbE9LaV8td3F5OGhVWmRkcHAwcGhyWmdZOUhpSHpiR2dmZVVVblBTM0JReVIxcnh2UXJ6d3BWTFgzTkJ0NzUtX3ROeFhqdXIxa2NmYllKbWdHbkEwMkM1WHhRRHFESVEyT3FxQUxJTV9XYml0ZDdhV19DdnU1TQ?oc=5",
-   "source": "pharma.economictimes.indiatimes.com",
+   "title": "OssDsign Gets FDA Approval For OssDsign Catalyst",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRy1LTmlTWHR4cHA3RkxSdHF3ZUpFS0piYVk1NHFoWlRTeXVTQ3hxVDdscnIzM1BydElsblViNzlPdFpnLUtiNU4yR3pSLXFTRTVLVF9kNHo5SmcxdTRuWURPWWVubXBLVVJfdnhESEM5NjlpYVh3YmZmMVRTVnZMNURwQmhpRjVRM1VTVVdXX1kzYTZkOG9RcUQ3dko3a190eGpZS29QeWNvRDJCaFg5ek9Zd3o3WWlma2c?oc=5",
+   "source": "TradingView",
    "snippet": "",
-   "date": "2026-12-22T09:00:00+00:00",
+   "date": "2026-12-22T09:02:25+00:00",
    "tags": [
-    "Regulatory",
-    "India"
+    "Regulatory"
    ]
   },
   {
@@ -1195,6 +1308,16 @@
    "date": "2026-12-22T06:31:08+00:00",
    "tags": [
     "General"
+   ]
+  },
+  {
+   "title": "One blood draw to check for dozens of cancers: FDA approves first-of-its-kind test",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaV95NkF0bGdkM2p5OEJXXzNiN2M3LVFDTjBYYXI1QnVIb2pUVW1LV3lYTFlNd242TExFQWpzQW1KY1FFRmdTUW91V1ZOZ292eXpJOU8xSm4zNTJOZUV4TVBZNVdyb2tXeVRkZnpmRUhFX21iRVRhWXhINkR0ci1uZmUyaXlCWVhyaW12VUtjZEpkTmVfeHFRbW1kNlJIQ0pXT2hZTWtVVW8yWm1wblR1RHYtbTlxNm5xeWZKQVhBMjl1V19fbGNMUDNWdw?oc=5",
+   "source": "Korea JoongAng Daily",
+   "snippet": "",
+   "date": "2026-12-22T06:13:47+00:00",
+   "tags": [
+    "Regulatory"
    ]
   },
   {
@@ -1557,6 +1680,16 @@
    ]
   },
   {
+   "title": "FDA Approves Mineralys Therapeutics' Lohypto™ (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOeWlvb3gwS0pPbzJJdnRTY0s5VmJFbXNPOFZDVzlHdTZaNlNLdkpUb2xTbEVZcWdQbVNXUzhTT01mVWJBeXZMOTJJeklqdERFS3pfdVhrYnB1cVEtUENHTXRCdC10SjVVYjJfVXpuekkxZ0pEVktQOUd5MTJZbmlxMUpmMTd0M2dodGs3blN2WHloZDVjTTU5OTVFRFNGMGdaUlFXMUdEdms0N3UtanFtLWtCLThJYi1jbWhTaU1sRkowbWhobnFBWmtaT25zV21tM1duR0JmWUE1c2JrX1RjUUJpMVpjNTVUN0txUm5mMzBqa1lxMFFBSUJMaDVnUUtjWHRpcG90UXUwa2g1WE9mMTVFNW5vS3Ry?oc=5",
+   "source": "BioSpace",
+   "snippet": "",
+   "date": "2026-12-21T16:22:06+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "Samsara Vision receives FDA IDE for SING IMT study",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQczdZZnYzRmkzYlhEYUViekhGd3ZKS25Kd0UtMzRBdWZ2dVJDTWZsMUlPVS13eWYySFZsRWVjaHNCTnhrUmJEeTBmVjRMS1dEUWF0Q2ZTbVY2U3lBV1UtQmZXQ3lxVWlOUE82eW5WMHlGZkxEdHB3cWpwLTJJcEF5VGJ1aw?oc=5",
    "source": "Medical Device Network",
@@ -1728,13 +1861,13 @@
    ]
   },
   {
-   "title": "FDA Approves Mineralys Therapeutics' Lohypto™ (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications",
-   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPdGVnTFdfQ0lQOEtraVZjVFNLeXFXakhPc0IwQ3JIa294MFZjdE9TUUctcUN0VHVzWF9XOThDT3JWRzZlSHBNVWVRck9WUC1hVTdfTFZyeUp4OHFYM1ZmbVlXOGlkNjBiY0lSUUIwX0hoUnlYWDFaTmt2UXhQWGxxczZHWGRQVzlYZmpjVmFCWkNYUk93X1FaUXRweW9Ub3dXU0ZBWWsxYTMyT0c1RVNRQWFwWTA5WGd2akU5OUZHRVpsZzdPeDdXMzloWkFvNTc5ckJxYXZNVnRLOTEyakVWMnFZODRHVmFkM2hYMURHVUxfVDRCb2VvZExsNGhJb2puTkU4VU0xVEV3NWZUU0xkNGxjekwxVmYzY0xDTTRWMEd2NE5GNEoxWll2b1JxbWEzekZOQXJfUTI1MXpwdlNBTkJ4Zw?oc=5",
-   "source": "GlobeNewswire",
+   "title": "“Divergent drug rules protect the big players”: Alexey Ivanov on why BRICS must clear the path for biosimilars",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSE9TUzN0Q2M0Q3Zvd1JsakVMZTJUa0hVdEZBWVhKWURfMDBHMkZ5TnF4Vng3X2N4YUZhWFY2akpnYS1kaWJsYXJKeDdhS29NQnh0TlJnVkZxUzJPNFlNM3JsNnhydnRCV2FCbHE0bzRRMDhZZHhMQTdZS3N0MzR3d3VXQkhuTk1VNXZ1cE5WSDdNN2tCWlhPSEZDMDlGSXdwd19DLVU3XzNDSTlsVFVnWVo2ZGU1M2dObHg3N09LanZYVDJtVG0xNWJ4bEJUakRPeTBjUTl2TmVWNEdtaFdqbWNndWdGNHVPdHBabA?oc=5",
+   "source": "ET Edge Insights",
    "snippet": "",
-   "date": "2026-12-21T12:00:00+00:00",
+   "date": "2026-12-21T12:05:45+00:00",
    "tags": [
-    "Regulatory"
+    "Biosimilars & Generics"
    ]
   },
   {
@@ -1779,6 +1912,16 @@
    "date": "2026-12-21T11:24:47+00:00",
    "tags": [
     "Regulatory",
+    "India"
+   ]
+  },
+  {
+   "title": "India has established a distinct global identity in pharma sector: Om Birla at 75th IPC 2026",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53Ukx6aVFMTWF1UFMtOXZseGxya3h5dEZZeGxxSHp0ZmZERzRPWVlJMTIzWGVUVUVtY2dHTmhWbE42NV9iRTZFMV9lR1l2cVozd2hqWWlvVGs2bGVBTzVSakkyUklLeGtJQ0xN?oc=5",
+   "source": "Pharmabiz.com",
+   "snippet": "",
+   "date": "2026-12-21T11:12:28+00:00",
+   "tags": [
     "India"
    ]
   },
@@ -1932,16 +2075,6 @@
    "title": "Weekly Recap: Alcon's lens wins FDA approval and CE marking and analysts set mixed targets",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSzF0OFprY3B6UVNCWVJ0enowTlYyWjNrSm5RYTl4TV9Xb3NoUHNoZTR5MWRKU3FwaG9XRE13b3ZnX2cwNklWRzVhYW0tLWVGNWlKYmxMODlvU0pFNkd3X19JOXpDazRJZzRoQzFuY1g3VVd0TlRUZUo0YTVaSUMtQ1A5OW5BRlh6bF9qM2tIOFRrQjYzd1NKQ0xaM1RFeUhDWVNEcmNkVTB1a0hoSF9oX2ozR0gwWEdsTTFXU0VnaEVtcWRVdUZGaFRWR2o1RnNELS15enlnWnFMVVhRMjVsNHRZRllHZw?oc=5",
    "source": "TradingView",
-   "snippet": "",
-   "date": "2026-12-21T05:00:00+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA Approves Khondaya for Severe Sjögren Disease",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHBiR0lHakZ1aktuN0RfLTc5enpPYXRVVGcweW5TcThZM2tHQTFhcnd3TURnUUphUUxqT29HQkJQcXN2d0FKakowb3E2OS11MExBekNUdS14VUVRamlIbjBFZ19KaXNKRU5tenhqajlhQjFHZDNRRjJZcW0yeld2dmtGd2lqQ2FBempkSUx3c0p6Zl8wa0E?oc=5",
-   "source": "Ophthalmology Advisor",
    "snippet": "",
    "date": "2026-12-21T05:00:00+00:00",
    "tags": [
@@ -2120,7 +2253,7 @@
   },
   {
    "title": "India Moving from ‘Pharmacy of World’ to ‘Global Pharma Powerhouse’ ; Pharmaceutical Industry Must Partner in Next-Generation Healthcare Innovations: Dr. Jitendra Singh",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYcnRSVmN6MlFMcURuOEhVYjl5YkxpVFpwRzB1SktReWdBT3hKakRtdklJcWJGWk5HQWVsbHlxSk92ZjZNWHFnazBfNXFseUJrcFBxM1JPTklXMm5PeDQ0Ul83OUtPUmlnX2hBVlRzVXFFVjBZcE1IbDV1Yw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ca0VUUGh4NHE3YVo2T0dmc1k5cXhlbXhfZUZzZjh2cTVlVmNxX1lPTkVITDAtdlFGTGlNYmpweTgyWV9COFcwYlE5NkkxSnRrTFBjcUhQc3dFbUtXMnd6TmpkZDRBWUFlb1VDQVZUQndacTg1bHdPSVpB?oc=5",
    "source": "Press Information Bureau",
    "snippet": "",
    "date": "2026-12-20T10:07:00+00:00",
@@ -2213,7 +2346,7 @@
   },
   {
    "title": "Aurobindo Pharma acquires 70% stake in US-based supplements firm for $115.5 M",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVS1tVlV6YThYZGRINTBySEpFNWtCQjZlVGdpTk0wRFVIZ1REOE9JQVZqV3VhYlBCOXVtOXlXbHMtT3pKc2lLVGI1Tjd2a1dPbUY1T2VLNTllRkQ4eGNBNVBVa0VyRFp2OGVnRUh6UEtWQnd2TmlZNWc4a1lBaUwyaWowUVl6a192NmxtbjBtMm53dTFZQm90NENsXzhMOUU4MVpuaFVYVi1mZEJNeE8xeVB1SktWVkpBaEh6ek9uak8?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMGZkaVZMRDRaOGZJbzFPbTJUZkZqZXMwUGJ5eGNvSVhKRkFGcHptQnhOMHZoUmQzQzlNN2dMbThHMmY5OGZHNVNoZERoZEpHbDIwUnV4LTJfdzg1cjBHNEhUdExaZ1lTYnZodlhuUGhrZEZzQ2xZMWlYMzlYS0FrR3E1LVVLdnU2aDZDa211QndKd29sZEVPYVVFX1F6WHJzX3N1a1ZwWS05QkU3UXB4dlF1NHJBSnpzUHNoZnhxY3hDR1EyN0E?oc=5",
    "source": "BioSpectrum India",
    "snippet": "",
    "date": "2026-12-19T14:07:52+00:00",
@@ -2353,6 +2486,16 @@
    ]
   },
   {
+   "title": "Harmony Biosciences to Buy Neurelis, Adding Seizure Drug VALTOCO to Its Portfolio",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUmFzaEtvLU5JeFRCWE03cUJXRUphcXJVSjhBLW5IVWxXb091TFZYaW9obGV2X21YeTFqUkYzVUk1WWRvTktyZ1VhN2V3ZzEyZGRPaC1FaG11dEFpS3dab0gwQmk4TVFJMFhma0VoOGtLZXpGLVB5aEE1Yjd4QkJaSnZoRjZScGMycDUtZG9jZXhTR0dVeHEyN0I1S1ltNDlrVmdwbHpwZ25OT3o5Rl9ENVpvT2xfREwwMjVvVndjdVFyVFZRU3lHVHZSMGMyS09jUFZwZGFHdVQ?oc=5",
+   "source": "TradingView",
+   "snippet": "",
+   "date": "2026-12-19T01:12:00+00:00",
+   "tags": [
+    "General"
+   ]
+  },
+  {
    "title": "The FDA Just Approved Glemway, a New GLP-1 for Obesity",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUZHT2R4dXMwTW1FLVJyZFI3QjlpOERuQUNGa3lob0hJeTB4UHQzUWllLVdmVjZ4aDNiZXBmZjF4MWNBTm1oMk9YckYyRmlHWkRubnlSMWVicWtZZ0p4NWdKWVo5a0tBaHI5RkFpNE5QSEV2TV81TUFjNUhzTWstbm9aNzEzSU1UdUE?oc=5",
    "source": "Everyday Health",
@@ -2405,6 +2548,16 @@
    ]
   },
   {
+   "title": "'Relax even the loss rules… Don't let regulations stifle new drug development'",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ReUxCeWpISTBYRGk0ZzJZUEl6THhQQU4wNVlFZG5yU1NfOFJrODFqYXhaYk52Z1N6WmVkUzUtUGxYRWpsYUl3Wkt4Vk55RlM2NHFLOHdkelRhLWwyNUk5a2pXdHZJS05WTkxvb0tB?oc=5",
+   "source": "머니투데이",
+   "snippet": "",
+   "date": "2026-12-18T23:50:00+00:00",
+   "tags": [
+    "Regulatory"
+   ]
+  },
+  {
    "title": "A patent cliff golden window is here… Why is K-bio tech licensing in shockingly negative growth?",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aUVM4MnY5SUtndlhVTTNLY3FSTF9zd0lTZXhVZno1UTVaWHBpOE9oaXBDNERLMm1iSXlwNW1qRTZ5SVFSOGpyeUx2WENYNHpXaUpNbXRiTGIzSE1SSDU2ZnJ0RE1HWmZRbjRiaHdR?oc=5",
    "source": "머니투데이",
@@ -2423,6 +2576,16 @@
    "date": "2026-12-18T23:05:00+00:00",
    "tags": [
     "Patents"
+   ]
+  },
+  {
+   "title": "FDA approves Khondaya for severe Sjögren disease",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFVid3cwTVVVeXZCM21CbEFEMzZiajNjN0xxY2lBT00tbVlFSGRpUElGR09VNk1wS2dJZlJXckllYWJzR2F3eVkyVHJYT1JnLVY0TDJ5UTVMSVJhSVV0X25MVmhpU2lHU1VlZDYyUUM3ZTV0TU1Qd2NGWENoaXpQaEJHNjA?oc=5",
+   "source": "Medical Xpress",
+   "snippet": "",
+   "date": "2026-12-18T23:00:03+00:00",
+   "tags": [
+    "Regulatory"
    ]
   },
   {
@@ -2963,6 +3126,16 @@
    "date": "2026-12-18T06:39:00+00:00",
    "tags": [
     "Regulatory"
+   ]
+  },
+  {
+   "title": "The future of biotech: What 2026 means for 2027｜Beyond Biotech",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLYlNYc1U1emJVZWRaT1lnZmNuUFpUYmxTSzB6dDNHdXdET0UxMExpQkFiRm5mVzVCR3drdUMzT2NFdjlXV3owSDhKREhxZ0ItaTJuM21RQUhHXzhITlNz?oc=5",
+   "source": "finance.biggo.com",
+   "snippet": "",
+   "date": "2026-12-18T06:15:46+00:00",
+   "tags": [
+    "Biotech"
    ]
   },
   {
@@ -4946,176 +5119,6 @@
    "date": "2026-12-16T00:00:38+00:00",
    "tags": [
     "Patents"
-   ]
-  },
-  {
-   "title": "GRAIL's Galleri wins FDA approval as first multi-cancer detection test",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTW1rR1JtSGdEbmM4Z2owci10MVBYSTJrX1hUOHNqVE5UUV9UX3paTV9wVlNUMTlCVUl2VFZaaHBOZ0lQSHdIYVBXVnN2TUFsQjFybzB6b1lyRWRHNmNGejRSLTZfNlJsTVhiS0hFV3pWSDBoemdSZXR2NVRqS2puTlZiSzQ?oc=5",
-   "source": "Mugglehead Investment Magazine",
-   "snippet": "",
-   "date": "2026-12-15T23:52:06+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "US FDA declines to approve Praxis' epilepsy drug",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGVrTy1NUkhyTVctei01eTRRNXNVdVNCX2g5X0hFSWN6YkthcnNjQkE3YksxZVVxMk9yOUZxbzRlWml5R0ZRUDcybWhDYnlaeTdYb255Si1mZmNobzBjZTlIdEZWX3lEYUxTRXJOTzNiWVJ6YW91cS1HSU1tVVl1dUlVN0hIX05aM3lfbnJrWTZaVGUySHp2TnV0ODFFUQ?oc=5",
-   "source": "Reuters",
-   "snippet": "",
-   "date": "2026-12-15T23:41:06+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORWFnN2hJdDVLdk8wQ3FQZFZWOXNGZTVfcnliUG5BMzl6WUFzUXc1VGctVmcyQ0xLeGZvZzBGUVhNaW5tUFY0cWltTjVTejlhX3h6NkxKQTNHMGhwNV9RZVFzTDZOcWF2NktkXzNILTBMUW02WEFiRXZ5ajV3Sm9YeVYySjZfdWxobEV2QWJVM0czbW9OVS1DSUNUbXNaTjRobjZBa2pXOVRWdw?oc=5",
-   "source": "Ars Technica",
-   "snippet": "",
-   "date": "2026-12-15T23:33:33+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "U.S. FDA approves first multi-cancer blood test",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaFRqc1NyMTFpN1ZBamM0RWp6SFFXWEI0OTZlcVJoNWVTYV9YLXQ4aVlPLWJQVmNxTUZjVFR6WGJhdGVFdnZoYm5uWXpIOGxra203VEI5cFpZVDZFRlBwMXM0Ul9oWFY2SkJaLWdxNEh1bWttSFU2SWp0LUw0OFpYTkxmU1FqdDRyWW5uN2Z6TUhiN0otRmtsOXRpVQ?oc=5",
-   "source": "CBC",
-   "snippet": "",
-   "date": "2026-12-15T23:10:20+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "An Obligation To Compensate A Patentee For Infringement May Not End When The Patent Expires. For The First Time, The Federal Court Awards Payment Of Profits Made After Patent Expiry",
-   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPUWhOYVYxcEFYTUFkclpmWExPTDlvTHJSRWlDbXF4VzQ3Tzl2a1dRRTRpUFFVV1Y2S29NamV5QjZxRi15WWFMRmhkZHNaMkItS3VQNEN4REJKMFAzOVlXeWU3M090ZnUzZEVCNFF1SjZJeVNnNDZOZVpjdnFoMEw5YlZ1OHRuUmtFYWRLTzhvdzRRUU43SkJTYVNHY1JLWGdWU0U0VDhGSFN4WjdwNjMySjBFM2JEUU9HM1FYRmhuVDlfejJ5MElpcHhoc2tZZzdSTXphTURHcTJ0dk1WUGNHLUpuSWZKQ2VXeVlfQi1JZ0Q1aGlrM1dPVlJ0YlhoNnp3SEpHdENURWZoUS1FWHhZRURJcXktWjdBLUhPMXBPTnhuUUNCajBFNUs2OEtELUFkbVZxYzZXWlVxRzNlemRweEdkYkQ4V0VTR1lUWjdBUFo3em14V0x6Sjk5Q05tOTZidzBvQw?oc=5",
-   "source": "Legal 500",
-   "snippet": "",
-   "date": "2026-12-15T22:23:43+00:00",
-   "tags": [
-    "Patents"
-   ]
-  },
-  {
-   "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkYxbFc1VzJlSEVOS2ZJajFUNkNUbFc2VlFud3BGZ2dTZjJ5QkphVUV5X1hVaHhzY1dETUcyeVdydnN6enNSVE5qQTF4UDBXam1RaFpNa2tTS1dxZWljbXozMnhtMl82amIxSjFiTXZKY2kwNHhZYWc4R2JkOV9HMHF0RWxTeDVhOVU0UkoxbUc?oc=5",
-   "source": "AP News",
-   "snippet": "",
-   "date": "2026-12-15T22:21:00+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "The FDA has approved the first multicancer detection blood test",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlBkX20tWWh0WXpETFFwRDhyYlZPQUR2TE4yNnAyQTVPUGV4MGdnemstTlN1clJlNmFhMW1nRjlxZGZKVUlWZlFWZXRDekVGVUZ6TEVOZmV1QVh1bnR5ZTg5dlU1YWRUOERPSlRNRnBfR25fMnNBX1BVRm1iVG15ZkxhUExQczg?oc=5",
-   "source": "Science News",
-   "snippet": "",
-   "date": "2026-12-15T22:15:27+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA approves Grail's multicancer blood test",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjRmajRUbXl5MGY2OUhEN3NTeG4xVHhNZkg5OXJHdG5ZcFI5VlBURE1wajBiVGUzVGtSdmt6SnQxVm5DYWFXNjVuWWM3cG8xbmNKc0tudjMwLUJsTEMwMHBSOVlpWW1yNFRtR0NXVDZvaDFyTzk3aXpqUzhWajZRYnRHQ1hMSGp3Z2YwV2NoOUU?oc=5",
-   "source": "NPR",
-   "snippet": "",
-   "date": "2026-12-15T22:07:00+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "The FDA just approved a blood test that can look for cancer. Should you get one?",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdUJBWngyM2YwRzc5Y2VFdkdONG9fSS14VUZRWjVZeWVpN2kwM1dIbUU4ZVFQMEprdlVGbXAzX0MzdjNIQmI5SFc5SU9MN1oyRi0tXzkxSHNHanp5NjVweG1QVGlmdklteVdtaWtSU0llU3RKbHg5SzBUMTV6QWFCN2thR0thdw?oc=5",
-   "source": "NBC News",
-   "snippet": "",
-   "date": "2026-12-15T22:03:28+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Grail Wins FDA Approval for Galleri, Cuts Price to $799 and Updates 2026 Outlook",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDZUcXk3STVqV2pTWmtLeEdCY3R4Y2h0Z0xTSkJnUkdPMmZTb2Y1TVZMb1Z5WFk4REJPYjRCTXRmUHFtWGpkaXNON0tWanJpOFBFSUxFQ3VxblR6aS1ndm8tNnN3c29ZeDFIOGU3SE10cWppNHRSZ0lWZ2syTzV0QmFFYmJaUXZjajFHU0pIN0JNS0t2bEwxeGxRWENOUG5nZVRCSjF3TDhBM0k4RUtwbmdqZ0wxd1JRRnhBYlIwNHMyX1dKdGdjOFdQalpRUk93LXhPSXRtaw?oc=5",
-   "source": "TradingView",
-   "snippet": "",
-   "date": "2026-12-15T21:43:01+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Galleri Becomes First FDA-Approved Multicancer Blood Test",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1MyM1NaM0hwR3dqNlhXNEstbEdma0pWSXFMU1F3UGRGamhiM1dGeVBnRVp5dVRBRnR3ZTlFdnA3ZTU4c1NZZkYxbWFROHJmTGVkU3lfSjdWZE1YcU5CSkFNQjc4TUM1dU5tNVpHSkhJeFJxb0h5REVFQTNXbVVORE9KaXdSaklsTDMtUm5TZW5sMHlBZnZmcFBPd01KWEN4TTU3dVhkZVpRdw?oc=5",
-   "source": "Medscape",
-   "snippet": "",
-   "date": "2026-12-15T21:18:51+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Galleri Becomes First FDA-Approved Multicancer Detection Blood Test",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1MyM1NaM0hwR3dqNlhXNEstbEdma0pWSXFMU1F3UGRGamhiM1dGeVBnRVp5dVRBRnR3ZTlFdnA3ZTU4c1NZZkYxbWFROHJmTGVkU3lfSjdWZE1YcU5CSkFNQjc4TUM1dU5tNVpHSkhJeFJxb0h5REVFQTNXbVVORE9KaXdSaklsTDMtUm5TZW5sMHlBZnZmcFBPd01KWEN4TTU3dVhkZVpRdw?oc=5",
-   "source": "Medscape",
-   "snippet": "",
-   "date": "2026-12-15T21:18:51+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "Pfizer Is Counting on Late-Stage Pipeline Success To Drive Growth Beyond 2027-28 Patent Cliff",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV2d3X0FOVVV2VDdsRE5HaDk3WmNxRTJ3aXM1azFvb1NUNXFoaVFZS2NBMlBFbUQ1N0pyWDAySThhV1RaR21Ga1M3dW1SU3BxM0JiTVFFTWdJVndoUDRSeEF6NDdfNFNYakNkS2RvRVpsUTlud3ZNLXR3REsxZ1VGS2FvN0pmLVFLc1BhQm5RRVlvOWQzcEp2Uy1waVBhRGhZZm1NT1NoUDFnSFFFeHhORWEtRmROQnBPSW9mV19pLXFOREdzOUJuWks0Z2VvS3h0TVFQdk13enBGUUFHRkE?oc=5",
-   "source": "Morningstar",
-   "snippet": "",
-   "date": "2026-12-15T21:18:08+00:00",
-   "tags": [
-    "Patents"
-   ]
-  },
-  {
-   "title": "FDA approves prescription blood test that screens for multiple types of cancer",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWEhMWHZtSnNBaWt6bVZEVzRIQ0JBdEJrT1U4NVlENVl1aWgxMlJYODlwMW5OaVd1V0NxWG1ibVRhZ2o5ZDVKQ013T05OWkVHanV5TUhPOTFkd1Z5WVYwbTM1NGI2WUVFaTkzVllDNjZDZVo5RWhQN0NCbDIzMjA5TWw4R3pKZGN3Q1BKWW1fbl9Vb2tCVWdmX05jUkxsSWZyN21MS1NXWFVUelJSY0JkRW4yaGdwank4ekt5VFhOU0kweEE?oc=5",
-   "source": "NBC News",
-   "snippet": "",
-   "date": "2026-12-15T21:07:59+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA Approves First Blood Test to Screen for Dozens of Cancers at Once",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ2Fhamhld0oxa0VMLXhoLWZwa1hNNGxoTHBDb2F0Tl9yUG5CeFdraHI0NDBHUEFaOEc3ZlJvelRfSC1OZG93UEdIeFptaVoxNmpxM3VFamJtMlljaUhJbTFfQlhiVVBGclpBZk9hSWZpNVVUR2tPZC1JQTNNTnZtdTdzN2wwUEVTdHlCU0JqWlFnT2puQ3hQbzQtazBiNy0xLWdnUEJyUlhqd2RSODFadDRtVzhubmlwRjlj?oc=5",
-   "source": "Medical Device and Diagnostic industry",
-   "snippet": "",
-   "date": "2026-12-15T20:40:12+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA Approves Galleri for Multi-Cancer Detection in Adults Ages 50 Years and Older",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWxIRWNMSlVDNnR1TE9OWkNsbjRMNF9RajBGSTZMWlpoNWZFcUhaX2l6VVVlRGVVRmNtTHhaYVRfd3AzWTNfY2lhejNZa0VQODVGZ1VxQjlFM21IZkh3a3p1TjF3M3RfUXJ0ZkowQVlqaEEzWmJsUjVqMHg5NGhQWUpNYWZLbHZwYVBZcXFJVGhibEFwRUM2Y0JNVFNvQlIyS0ZRcl80Z1FaMW1yV25F?oc=5",
-   "source": "OncLive",
-   "snippet": "",
-   "date": "2026-12-15T20:38:41+00:00",
-   "tags": [
-    "Regulatory"
-   ]
-  },
-  {
-   "title": "FDA Approves First Multi-Cancer Blood Test for Adults 50 and Older",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeHZsbG16djhEWGlYZVNYRUpxekM0ZHBjWlg3Um1UeXZ6VGxCdG45Wk9hOFAzcFBJemJYcE0yNG1UZF90ODJqQzNBOG9sTDVVZE5pSmh3UC1xRl9MLWZ0SnpRWm1wWjZpeUNZenJpRERobFp6S09id2EwVHhHVzhJa3c3OGFPT01SSThtWXNtc3haTFZjeWotaURxUDdkZ2c2?oc=5",
-   "source": "DocWireNews",
-   "snippet": "",
-   "date": "2026-12-15T20:37:32+00:00",
-   "tags": [
-    "Regulatory"
    ]
   }
  ]
